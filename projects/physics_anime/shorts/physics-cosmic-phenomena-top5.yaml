@@ -1,0 +1,65 @@
+id: physics-cosmic-phenomena-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 宇宙の不思議な物理現象 TOP5
+  subtitle: ""
+  narration: 宇宙で起きる不思議な物理現象、トップ5。
+  duration_sec: 2.5
+  stock_query: deep space galaxy stars nebula cinematic
+hook:
+  narration: 宇宙には、私たちの常識がまったく通じない現象があります。最後まで見ると世界の見え方が変わります。
+  stock_queries:
+    - spiral galaxy rotating deep space
+    - starfield zoom through cosmos
+    - black hole accretion disk glowing
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 宇宙の加速膨張
+    caption: 銀河が遠ざかる
+    narration: 第5位、宇宙の加速膨張。遠くの銀河ほど速く遠ざかり、空間そのものが今も広がり続けています。
+    stock_queries:
+      - galaxies receding expanding universe animation
+      - distant galaxies clusters deep field
+    sfx_prompt: soft cosmic chime
+  - rank: 4
+    ja_name: ニュートリノ
+    caption: 体を貫通する粒子
+    narration: 第4位、ニュートリノ。ほとんど何とも反応せず、今この瞬間も無数の粒子があなたの体を貫いています。
+    stock_queries:
+      - glowing particles streaming through space
+      - blue energy particle trails dark background
+    sfx_prompt: airy shimmer chime
+  - rank: 3
+    ja_name: 中性子星
+    caption: スプーン一杯で数十億トン
+    narration: 第3位、中性子星。物質が極限まで圧縮され、スプーン一杯でも数十億トンという密度になります。
+    stock_queries:
+      - neutron star pulsar spinning beams
+      - dense glowing star core space
+    sfx_prompt: deep resonant hum
+  - rank: 2
+    ja_name: 重力による時間の遅れ
+    caption: 強い重力で時間が遅れる
+    narration: 第2位、重力による時間の遅れ。強い重力のそばでは時間がゆっくり進み、これは実際に観測されています。
+    stock_queries:
+      - clock distorted warped time concept
+      - gravitational field spacetime grid bending
+    sfx_prompt: slow warping tone
+  - rank: 1
+    ja_name: ブラックホール
+    caption: 光すら逃げられない
+    narration: そして第1位、ブラックホール。重力があまりに強く、光さえも二度と外へ脱出できない宇宙最強の天体です。
+    stock_queries:
+      - black hole event horizon light bending
+      - swirling accretion disk black hole closeup
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '宇宙の不思議な物理現象 TOP5、1位は光すら逃げられない… #Shorts'
+  description: |
+    宇宙で起きる常識外れの物理現象 TOP5。
+    1位は光さえ逃げられないブラックホール。
+    膨張する宇宙から中性子星まで、30秒で。
+    #Shorts #物理 #宇宙 #science #ランキング
+  hook_caption: 1位は光も逃げられない天体

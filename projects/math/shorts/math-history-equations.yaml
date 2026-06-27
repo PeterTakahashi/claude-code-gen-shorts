@@ -1,0 +1,65 @@
+id: math-history-equations
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 歴史を変えた数式 TOP5
+  subtitle: ""
+  narration: 歴史を変えた数式トップ5。
+  duration_sec: 2.5
+  stock_query: chalkboard equations writing hand closeup
+hook:
+  narration: たった一行の数式が、世界を作り変えてきました。文明を動かした、伝説の方程式トップ5です。
+  stock_queries:
+    - vintage chalkboard physics equations
+    - planets orbiting sun solar system animation
+    - nuclear explosion mushroom cloud distant
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: ピタゴラスの定理
+    caption: 建築と測量の土台
+    narration: 第5位、ピタゴラスの定理。直角三角形の斜辺の二乗は、他の二辺の二乗の和。建築や測量の基礎になりました。
+    stock_queries:
+      - right triangle geometry diagram drawing
+      - ancient greek temple stone columns
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: マクスウェル方程式
+    caption: 電波を生んだ式
+    narration: 第4位、マクスウェル方程式。電気と磁気を一つにまとめ、電波の存在を予言。無線通信やスマホの源です。
+    stock_queries:
+      - radio tower broadcasting signal sky
+      - wifi signal waves glowing animation
+    sfx_prompt: electronic shimmer
+  - rank: 3
+    ja_name: 万有引力の法則
+    caption: 天と地を結んだ式
+    narration: 第3位、ニュートンの万有引力の法則。落ちるリンゴと、回る惑星を、同じ一つの式で説明してみせました。
+    stock_queries:
+      - apple falling from tree slow motion
+      - moon orbiting earth space animation
+    sfx_prompt: rising sparkle
+  - rank: 2
+    ja_name: イコール・エムシー二乗
+    caption: 質量がエネルギーに
+    narration: 第2位、イー・イコール・エムシー二乗。質量とエネルギーは同じもの。わずかな質量が、太陽や原子力の巨大な力に変わります。
+    stock_queries:
+      - sun surface solar flares closeup
+      - nuclear power plant cooling towers
+    sfx_prompt: bright bell
+  - rank: 1
+    ja_name: オイラーの等式
+    caption: 最も美しい数式
+    narration: そして第1位、オイラーの等式。最も重要な五つの数を一行に束ねた、世界一美しいと呼ばれる奇跡の数式です。
+    stock_queries:
+      - euler identity equation handwriting chalk
+      - glowing golden mathematical formula dark
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '歴史を変えた数式 TOP5、1位はオイラーの等式 #Shorts'
+  description: |
+    ピタゴラスの定理から、世界一美しいと言われるオイラーの等式まで。
+    たった一行で世界を変えた伝説の数式をランキングで紹介します。
+    あなたが一番すごいと思う式はどれですか。
+    #Shorts #数学 #数式 #オイラーの等式 #math
+  hook_caption: 1位はオイラーの等式

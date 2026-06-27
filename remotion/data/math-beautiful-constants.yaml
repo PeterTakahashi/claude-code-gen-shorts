@@ -1,0 +1,84 @@
+id: math-beautiful-constants
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/math/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 美しい数学の定数 TOP5
+  subtitle: ''
+  narration: 美しい数学の定数トップ5。
+  duration_sec: 2.5
+  clip: stock/math-beautiful-constants/title/v_envato_49aa3897.mp4
+entries:
+- rank: 5
+  ja_name: オイラー・マスケローニ定数
+  en_name: ''
+  caption: 正体はいまだ謎
+  narration: 第5位、ガンマ、約0.577。とても基本的な数なのに、無理数かどうかすら、まだ誰も証明できていません。
+  duration_sec: 5.5
+  clip: stock/math-beautiful-constants/rank5__q0/v_envato_87fa7558.mp4
+  clips:
+  - stock/math-beautiful-constants/rank5__q0/v_envato_87fa7558.mp4
+  - stock/math-beautiful-constants/rank5__q1/v_envato_6ff80a60.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: 虚数単位 i
+  en_name: ''
+  caption: 二乗するとマイナス1
+  narration: 第4位、虚数単位アイ。二乗するとマイナス1になる、実数には存在しない数。でも電気や量子力学には欠かせません。
+  duration_sec: 5.5
+  clip: stock/math-beautiful-constants/rank4_i_q0/v_envato_db5e2130.mp4
+  clips:
+  - stock/math-beautiful-constants/rank4_i_q0/v_envato_db5e2130.mp4
+  - stock/math-beautiful-constants/rank4_i_q1/v_envato_292621b1.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: electronic shimmer
+- rank: 3
+  ja_name: ネイピア数 e
+  en_name: ''
+  caption: 微分しても自分自身
+  narration: 第3位、ネイピア数イー、約2.718。微分しても変わらない不思議な数で、複利や自然界の成長を支配します。
+  duration_sec: 5.5
+  clip: stock/math-beautiful-constants/rank3_e_q0/v_envato_bcf1d9b8.mp4
+  clips:
+  - stock/math-beautiful-constants/rank3_e_q0/v_envato_bcf1d9b8.mp4
+  - stock/math-beautiful-constants/rank3_e_q1/v_envato_bc0ab615.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: rising sparkle
+- rank: 2
+  ja_name: 円周率 π
+  en_name: ''
+  caption: 終わらない数字の列
+  narration: 第2位、円周率パイ、約3.14。円周を直径で割った値で、小数点以下が無限に、しかも繰り返さずに続きます。
+  duration_sec: 5.5
+  clip: stock/math-beautiful-constants/rank2__q0/v_envato_2f135ee7.mp4
+  clips:
+  - stock/math-beautiful-constants/rank2__q0/v_envato_2f135ee7.mp4
+  - stock/math-beautiful-constants/rank2__q1/v_envato_1c6db801.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: bright bell
+- rank: 1
+  ja_name: 黄金比 φ
+  en_name: ''
+  caption: 自然が選んだ比率
+  narration: そして第1位、黄金比ファイ、約1.618。ひまわりの種の並びやフィボナッチ数列に現れる、最も美しいと言われる比率です。
+  duration_sec: 5.5
+  clip: stock/math-beautiful-constants/rank1__q0/v_envato_49aa3897.mp4
+  clips:
+  - stock/math-beautiful-constants/rank1__q0/v_envato_49aa3897.mp4
+  - stock/math-beautiful-constants/rank1__q1/v_envato_e82a91f1.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: たった一つの数字が、自然や宇宙の形を決めています。数学者が美しいと呼ぶ、特別な定数を見ていきましょう。
+  duration_sec: 4.0
+  clips:
+  - stock/math-beautiful-constants/hook_q0/v_envato_d2911c04.mp4
+  - stock/math-beautiful-constants/hook_q1/v_envato_5c47c325.mp4
+  - stock/math-beautiful-constants/hook_q2/v_envato_87fa7558.mp4

@@ -1,0 +1,84 @@
+id: love-lasting-couples-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/love_psych/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 長続きするカップルの習慣 TOP5
+  subtitle: ''
+  narration: 長続きするカップルに共通する習慣、トップ5。
+  duration_sec: 2.5
+  clip: stock/love-lasting-couples-top5/title/v_envato_d6bc0f0d.mp4
+entries:
+- rank: 5
+  ja_name: 小さな感謝を言葉に
+  en_name: ''
+  caption: 「ありがとう」を口に出す
+  narration: 第5位、小さな感謝を言葉にすること。当たり前を見過ごさない関係ほど安定しやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/love-lasting-couples-top5/rank5__q0/v_envato_aa09eb7a.mp4
+  clips:
+  - stock/love-lasting-couples-top5/rank5__q0/v_envato_aa09eb7a.mp4
+  - stock/love-lasting-couples-top5/rank5__q1/v_envato_cae20039.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: 一緒に新しい体験
+  en_name: ''
+  caption: 新鮮さが絆を保つ
+  narration: 第4位、一緒に新しいことに挑戦すること。共有する新鮮な体験が関係を活性化させる傾向があるそうです。
+  duration_sec: 5.5
+  clip: stock/love-lasting-couples-top5/rank4__q0/v_envato_f24283a7.mp4
+  clips:
+  - stock/love-lasting-couples-top5/rank4__q0/v_envato_f24283a7.mp4
+  - stock/love-lasting-couples-top5/rank4__q1/v_envato_aafcbc70.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: bright sparkle chime
+- rank: 3
+  ja_name: スキンシップを欠かさない
+  en_name: ''
+  caption: 触れ合いが安心を生む
+  narration: 第3位、さりげないスキンシップ。手をつなぐなどの触れ合いが、安心感を高めると心理学では言われています。
+  duration_sec: 5.5
+  clip: stock/love-lasting-couples-top5/rank3__q0/v_envato_bec43a29.mp4
+  clips:
+  - stock/love-lasting-couples-top5/rank3__q0/v_envato_bec43a29.mp4
+  - stock/love-lasting-couples-top5/rank3__q1/v_envato_988e1805.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: warm soft chime
+- rank: 2
+  ja_name: ケンカの後に必ず仲直り
+  en_name: ''
+  caption: 修復力が関係を守る
+  narration: 第2位、ケンカの後にきちんと仲直りすること。対立そのものより、修復のうまさが長続きの鍵だと言われています。
+  duration_sec: 5.5
+  clip: stock/love-lasting-couples-top5/rank2__q0/v_envato_6f3b8bde.mp4
+  clips:
+  - stock/love-lasting-couples-top5/rank2__q0/v_envato_6f3b8bde.mp4
+  - stock/love-lasting-couples-top5/rank2__q1/v_envato_9ab299a9.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: gentle resolving chime
+- rank: 1
+  ja_name: 相手の話を最後まで聴く
+  en_name: ''
+  caption: 傾聴が信頼を育てる
+  narration: そして第1位、相手の話を最後まで聴くこと。否定せず耳を傾ける姿勢が、信頼を最も育てる傾向があると言われています。
+  duration_sec: 5.5
+  clip: stock/love-lasting-couples-top5/rank1__q0/v_envato_813dc84f.mp4
+  clips:
+  - stock/love-lasting-couples-top5/rank1__q0/v_envato_813dc84f.mp4
+  - stock/love-lasting-couples-top5/rank1__q1/v_envato_4f2f1870.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: うまくいくカップルには、心理学が注目する共通の習慣があると言われています。あなたはいくつ当てはまりますか。
+  duration_sec: 4.0
+  clips:
+  - stock/love-lasting-couples-top5/hook_q0/v_envato_59c34778.mp4
+  - stock/love-lasting-couples-top5/hook_q1/v_envato_f96b2f00.mp4
+  - stock/love-lasting-couples-top5/hook_q2/v_envato_2044bc3c.mp4

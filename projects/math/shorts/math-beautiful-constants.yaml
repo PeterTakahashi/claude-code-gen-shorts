@@ -1,0 +1,65 @@
+id: math-beautiful-constants
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 美しい数学の定数 TOP5
+  subtitle: ""
+  narration: 美しい数学の定数トップ5。
+  duration_sec: 2.5
+  stock_query: sunflower seeds spiral pattern macro closeup
+hook:
+  narration: たった一つの数字が、自然や宇宙の形を決めています。数学者が美しいと呼ぶ、特別な定数を見ていきましょう。
+  stock_queries:
+    - spiral galaxy rotating stars space
+    - nautilus shell spiral cross section
+    - hand writing math formula on paper
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: オイラー・マスケローニ定数
+    caption: 正体はいまだ謎
+    narration: 第5位、ガンマ、約0.577。とても基本的な数なのに、無理数かどうかすら、まだ誰も証明できていません。
+    stock_queries:
+      - hand writing math formula on paper closeup
+      - old chalkboard covered in numbers symbols
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: 虚数単位 i
+    caption: 二乗するとマイナス1
+    narration: 第4位、虚数単位アイ。二乗するとマイナス1になる、実数には存在しない数。でも電気や量子力学には欠かせません。
+    stock_queries:
+      - glowing electric circuit board current
+      - blue abstract quantum particle animation
+    sfx_prompt: electronic shimmer
+  - rank: 3
+    ja_name: ネイピア数 e
+    caption: 微分しても自分自身
+    narration: 第3位、ネイピア数イー、約2.718。微分しても変わらない不思議な数で、複利や自然界の成長を支配します。
+    stock_queries:
+      - stacking gold coins money growing
+      - bacteria cells dividing under microscope
+    sfx_prompt: rising sparkle
+  - rank: 2
+    ja_name: 円周率 π
+    caption: 終わらない数字の列
+    narration: 第2位、円周率パイ、約3.14。円周を直径で割った値で、小数点以下が無限に、しかも繰り返さずに続きます。
+    stock_queries:
+      - compass drawing perfect circle on paper
+      - car wheel rolling on road closeup
+    sfx_prompt: bright bell
+  - rank: 1
+    ja_name: 黄金比 φ
+    caption: 自然が選んだ比率
+    narration: そして第1位、黄金比ファイ、約1.618。ひまわりの種の並びやフィボナッチ数列に現れる、最も美しいと言われる比率です。
+    stock_queries:
+      - sunflower seeds fibonacci spiral macro
+      - fibonacci spiral overlay nature pattern
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '美しい数学の定数 TOP5、1位は黄金比 #Shorts'
+  description: |
+    円周率、ネイピア数、黄金比。数学者が美しいと呼ぶ特別な定数をランキングで紹介します。
+    自然や宇宙の形は、たった一つの数字で決まっているのかもしれません。
+    最後まで見て、お気に入りの定数を探してみてください。
+    #Shorts #数学 #黄金比 #円周率 #math
+  hook_caption: 1位は黄金比

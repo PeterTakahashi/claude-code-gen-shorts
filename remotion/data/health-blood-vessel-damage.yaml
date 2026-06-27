@@ -1,0 +1,86 @@
+id: health-blood-vessel-damage
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short low rumble transition, medical alert
+heygen:
+  avatar_id: a175805a5f02471e819a50dd0e2be452
+  opener_text: 血管を詰まらせる朝の習慣、トップ5。
+title:
+  text: 血管を詰まらせる朝の習慣 TOP5
+  subtitle: ''
+  narration: 血管を詰まらせる朝の悪い習慣、トップ5。
+  duration_sec: 2.5
+  clip: stock/health-blood-vessel-damage/title/v_00_pexels_35219401.mp4
+entries:
+- rank: 5
+  ja_name: 朝の冷水シャワー
+  en_name: ''
+  caption: 血管が急収縮、心筋梗塞リスク
+  narration: 第5位、起き抜けの冷水シャワー。血管が一気に収縮し、特に50代以降は心筋梗塞のリスクが高まります。
+  duration_sec: 5.5
+  clip: stock/health-blood-vessel-damage/rank5__q0/v_00_pexels_9166291.mp4
+  clips:
+  - stock/health-blood-vessel-damage/rank5__q0/v_00_pexels_9166291.mp4
+  - stock/health-blood-vessel-damage/rank5__q1/v_00_pexels_4238704.mp4
+  - stock/health-blood-vessel-damage/rank5__q2/v_00_pexels_7086516.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: cold splash warning chime
+- rank: 4
+  ja_name: 朝食抜きの空腹コーヒー
+  en_name: ''
+  caption: 胃酸と血糖スパイクのダブル攻撃
+  narration: 第4位、朝食抜きでブラックコーヒーだけ。空腹に強いカフェインで、胃と血管が同時にダメージを受けます。
+  duration_sec: 5.5
+  clip: stock/health-blood-vessel-damage/rank4__q0/v_00_pexels_6950167.mp4
+  clips:
+  - stock/health-blood-vessel-damage/rank4__q0/v_00_pexels_6950167.mp4
+  - stock/health-blood-vessel-damage/rank4__q1/v_00_pexels_8115432.mp4
+  - stock/health-blood-vessel-damage/rank4__q2/v_00_pexels_5903834.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: coffee pour warning tone
+- rank: 3
+  ja_name: 起き抜けのタバコ
+  en_name: ''
+  caption: 普通の喫煙者より発がんリスク1.6倍
+  narration: 第3位、起床から1時間以内の喫煙。研究で、普通の喫煙者よりも発がんリスクが1.6倍高いと報告されています。
+  duration_sec: 5.5
+  clip: stock/health-blood-vessel-damage/rank3__q0/v_00_pexels_4111064.mp4
+  clips:
+  - stock/health-blood-vessel-damage/rank3__q0/v_00_pexels_4111064.mp4
+  - stock/health-blood-vessel-damage/rank3__q1/v_00_pexels_11211724.mp4
+  - stock/health-blood-vessel-damage/rank3__q2/v_00_pexels_5075499.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dim somber warning
+- rank: 2
+  ja_name: 朝の高塩分食
+  en_name: ''
+  caption: 味噌汁＋漬物＋干物の三重攻撃
+  narration: 第2位、伝統的な高塩分の朝食。味噌汁、漬物、干物の組み合わせで、午前中の血圧が一気に跳ね上がります。
+  duration_sec: 5.5
+  clip: stock/health-blood-vessel-damage/rank2__q0/v_00_pexels_8907610.mp4
+  clips:
+  - stock/health-blood-vessel-damage/rank2__q0/v_00_pexels_8907610.mp4
+  - stock/health-blood-vessel-damage/rank2__q1/v_00_pexels_5243068.mp4
+  - stock/health-blood-vessel-damage/rank2__q2/v_00_pexels_8088981.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: blood pressure rising alarm
+- rank: 1
+  ja_name: 起床直後の急な動き
+  en_name: ''
+  caption: 起き上がった直後は脳出血リスク最大
+  narration: そして第1位、起床直後の急な動き。寝起きの30分は血圧が乱高下し、心筋梗塞と脳卒中が最も多発する魔の時間帯です。
+  duration_sec: 5.5
+  clip: stock/health-blood-vessel-damage/rank1__q0/v_00_pexels_9642250.mp4
+  clips:
+  - stock/health-blood-vessel-damage/rank1__q0/v_00_pexels_9642250.mp4
+  - stock/health-blood-vessel-damage/rank1__q1/v_00_pexels_855782.mp4
+  - stock/health-blood-vessel-damage/rank1__q2/v_00_pexels_6687825.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale ominous alarm
+hook:
+  narration: 朝起きてから1時間以内の習慣が、あなたの血管を10年早く老化させているかもしれません。心筋梗塞と脳卒中は、午前中に最も多く発生します。
+  duration_sec: 4.0
+  clips:
+  - stock/health-blood-vessel-damage/hook_q0/v_00_pexels_35217626.mp4
+  - stock/health-blood-vessel-damage/hook_q1/v_00_pexels_15424866.mp4
+  - stock/health-blood-vessel-damage/hook_q2/v_00_pexels_6520435.mp4

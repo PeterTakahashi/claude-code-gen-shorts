@@ -1,0 +1,65 @@
+id: sports-freak-athleticism-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 規格外の身体能力を持つ選手 TOP5
+  subtitle: ""
+  narration: 規格外の身体能力を持つ選手、トップ5。
+  duration_sec: 2.5
+  stock_query: muscular athlete training gym slow motion power
+hook:
+  narration: 同じ人間とは思えない。生まれ持った体が、もはや反則級の選手たちがいます。
+  stock_queries:
+    - muscular athlete flexing power slow motion
+    - athlete jumping explosively gym training
+    - swimmer diving into pool underwater
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 身長231センチ
+    caption: 見上げる規格外の長身
+    narration: 第5位、身長231センチ。バスケットのコートで、相手が見上げるしかなかった史上屈指の長身選手です。
+    stock_queries:
+      - tall basketball player dunking on hoop arena
+      - basketball player blocking shot under basket
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: 501キロを持ち上げる
+    caption: 世界最強の男
+    narration: 第4位、デッドリフトで約501キロ。世界最強の男と呼ばれる選手が持ち上げた、人類の限界に近い重さです。
+    stock_queries:
+      - strongman lifting heavy barbell deadlift gym
+      - weightlifter straining with heavy barbell chalk
+    sfx_prompt: heavy weight slam chime
+  - rank: 3
+    ja_name: 両手を広げて約2m
+    caption: 水を捉える規格外の体
+    narration: 第3位、両手を広げた長さが約2メートル。水を大きく捉えるこの体で、五輪通算23個の金メダルを獲りました。
+    stock_queries:
+      - swimmer freestyle stroke in pool from above
+      - swimmer underwater flip turn slow motion
+    sfx_prompt: water splash chime
+  - rank: 2
+    ja_name: 投げて打つ二刀流
+    caption: 165キロと特大弾
+    narration: 第2位、投げて165キロ、打って特大ホームラン。投手と打者を同時に超一流でこなす、規格外の二刀流です。
+    stock_queries:
+      - baseball pitcher throwing fastball stadium
+      - baseball batter hitting home run swing
+    sfx_prompt: baseball bat crack chime
+  - rank: 1
+    ja_name: 重力を無視する跳躍
+    caption: 4つの技に自分の名
+    narration: そして第1位、重力を無視するような跳躍を見せる体操選手。あまりに難しい技を次々と成功させ、複数の技に自分の名前がつけられました。
+    stock_queries:
+      - gymnast performing aerial flip floor routine
+      - female gymnast vault somersault slow motion
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '規格外の身体能力を持つ選手 TOP5、1位は重力を無視 #Shorts'
+  description: |
+    同じ人間とは思えない、規格外の身体能力を持つ選手 TOP5。
+    長身、怪力、二刀流、そして1位は重力を無視する体操選手。
+    生まれ持った体が反則級のレジェンドたちを30秒で。
+    #Shorts #スポーツ #身体能力 #ランキング #アスリート
+  hook_caption: 1位は重力を無視する体

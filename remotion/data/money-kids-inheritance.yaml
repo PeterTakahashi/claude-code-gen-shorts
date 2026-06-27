@@ -1,0 +1,86 @@
+id: money-kids-inheritance
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+heygen:
+  avatar_id: a175805a5f02471e819a50dd0e2be452
+  opener_text: 子供にお金を残すと不幸になる理由、トップ5。
+title:
+  text: 子供にお金を残すと不幸になる理由 TOP5
+  subtitle: ''
+  narration: 子供にお金を残すと不幸になる理由、トップ5。
+  duration_sec: 2.5
+  clip: stock/money-kids-inheritance/title/v_00_pexels_7415660.mp4
+entries:
+- rank: 5
+  ja_name: 兄弟間の遺産争い
+  en_name: ''
+  caption: 7割の家族で発生する分配問題
+  narration: 第5位、兄弟姉妹での遺産争い。仲の良かった家族でも、約7割が分配で揉めると相続専門家は指摘します。
+  duration_sec: 5.5
+  clip: stock/money-kids-inheritance/rank5__q0/v_00_pexels_6962698.mp4
+  clips:
+  - stock/money-kids-inheritance/rank5__q0/v_00_pexels_6962698.mp4
+  - stock/money-kids-inheritance/rank5__q1/v_00_pexels_5637927.mp4
+  - stock/money-kids-inheritance/rank5__q2/v_00_pexels_31481664.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: tense rising chime
+- rank: 4
+  ja_name: 自立心の喪失
+  en_name: ''
+  caption: 働かなくても暮らせる若者の末路
+  narration: 第4位、子供の自立心が育たないこと。働かずに暮らせる遺産は、長期的にキャリア形成と人間関係を破壊します。
+  duration_sec: 5.5
+  clip: stock/money-kids-inheritance/rank4__q0/v_00_pexels_4115331.mp4
+  clips:
+  - stock/money-kids-inheritance/rank4__q0/v_00_pexels_4115331.mp4
+  - stock/money-kids-inheritance/rank4__q1/v_00_pexels_12692001.mp4
+  - stock/money-kids-inheritance/rank4__q2/v_00_pexels_7280183.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: descending sad chime
+- rank: 3
+  ja_name: 配偶者の選択ミス
+  en_name: ''
+  caption: 財産目当ての結婚を呼び込む
+  narration: 第3位、配偶者の選択を歪めること。財産目当ての結婚相手を引き寄せ、後の離婚で財産の半分を失うパターンが多発します。
+  duration_sec: 5.5
+  clip: stock/money-kids-inheritance/rank3__q0/v_00_pexels_6963967.mp4
+  clips:
+  - stock/money-kids-inheritance/rank3__q0/v_00_pexels_6963967.mp4
+  - stock/money-kids-inheritance/rank3__q1/v_00_pexels_8135578.mp4
+  - stock/money-kids-inheritance/rank3__q2/v_00_pexels_6198385.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: emotional descending tone
+- rank: 2
+  ja_name: 投資詐欺のターゲット
+  en_name: ''
+  caption: 相続直後は詐欺師の狙い目
+  narration: 第2位、投資詐欺のターゲットになること。相続したばかりの人は金融知識が低く、詐欺師から見れば一番のカモです。
+  duration_sec: 5.5
+  clip: stock/money-kids-inheritance/rank2__q0/v_00_pexels_8528738.mp4
+  clips:
+  - stock/money-kids-inheritance/rank2__q0/v_00_pexels_8528738.mp4
+  - stock/money-kids-inheritance/rank2__q1/v_00_pexels_7247822.mp4
+  - stock/money-kids-inheritance/rank2__q2/v_00_pexels_12412380.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: ominous warning chime
+- rank: 1
+  ja_name: 高額な相続税で家族崩壊
+  en_name: ''
+  caption: 不動産だけ残された家族の地獄
+  narration: そして第1位、現金がなく不動産だけ残された場合の相続税。10カ月以内に現金で納税が必要で、家を手放す家族が後を絶ちません。
+  duration_sec: 5.5
+  clip: stock/money-kids-inheritance/rank1__q0/v_00_pexels_7577619.mp4
+  clips:
+  - stock/money-kids-inheritance/rank1__q0/v_00_pexels_7577619.mp4
+  - stock/money-kids-inheritance/rank1__q1/v_00_pexels_6962835.mp4
+  - stock/money-kids-inheritance/rank1__q2/v_00_pexels_7816382.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale somber chime
+hook:
+  narration: 親が残したお金で家族が崩壊する事例、相続税の現場では珍しくありません。
+  duration_sec: 4.0
+  clips:
+  - stock/money-kids-inheritance/hook_q0/v_00_pexels_8439245.mp4
+  - stock/money-kids-inheritance/hook_q1/v_00_pexels_7841647.mp4
+  - stock/money-kids-inheritance/hook_q2/v_00_pexels_6101367.mp4

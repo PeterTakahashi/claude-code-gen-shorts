@@ -1,0 +1,84 @@
+id: astro-biggest-objects-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: null
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/astronomy/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 宇宙で最も巨大な天体 TOP5
+  subtitle: ''
+  narration: 地球が砂粒以下になる、宇宙で最も巨大な天体トップ5。
+  duration_sec: 2.5
+  clip: stock/astro-biggest-objects-top5/title/v_envato_27145e1d.mp4
+entries:
+- rank: 5
+  ja_name: 太陽
+  en_name: ''
+  caption: 地球が109個並ぶ直径
+  narration: 第5位、太陽。直径は地球の約109倍、その中に地球が100万個以上も入ってしまうほどの大きさです。
+  duration_sec: 5.5
+  clip: stock/astro-biggest-objects-top5/rank5__q0/v_envato_23ad40b1.mp4
+  clips:
+  - stock/astro-biggest-objects-top5/rank5__q0/v_envato_23ad40b1.mp4
+  - stock/astro-biggest-objects-top5/rank5__q1/v_envato_24a9cca8.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: UY Scuti
+  en_name: ''
+  caption: 太陽の約1700倍
+  narration: 第4位、赤色超巨星UY Scuti。直径は太陽のおよそ1700倍、太陽の位置に置けば木星の軌道まで飲み込みます。
+  duration_sec: 5.5
+  clip: stock/astro-biggest-objects-top5/rank4_uy-scuti_q0/v_envato_e7fb714f.mp4
+  clips:
+  - stock/astro-biggest-objects-top5/rank4_uy-scuti_q0/v_envato_e7fb714f.mp4
+  - stock/astro-biggest-objects-top5/rank4_uy-scuti_q1/v_envato_366838be.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 3
+  ja_name: 天の川銀河
+  en_name: ''
+  caption: 直径10万光年
+  narration: 第3位、天の川銀河。直径はおよそ10万光年、数千億個の星が集まる、私たちの住む巨大な渦巻きです。
+  duration_sec: 5.5
+  clip: stock/astro-biggest-objects-top5/rank3__q0/v_envato_072495ce.mp4
+  clips:
+  - stock/astro-biggest-objects-top5/rank3__q0/v_envato_072495ce.mp4
+  - stock/astro-biggest-objects-top5/rank3__q1/v_envato_445e4d81.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 2
+  ja_name: TON 618
+  en_name: ''
+  caption: 太陽の数百億倍の質量
+  narration: 第2位、超巨大ブラックホールTON 618。その質量は太陽のおよそ660億倍、光すら飲み込む怪物です。
+  duration_sec: 5.5
+  clip: stock/astro-biggest-objects-top5/rank2_ton-618_q0/v_envato_3da808ea.mp4
+  clips:
+  - stock/astro-biggest-objects-top5/rank2_ton-618_q0/v_envato_3da808ea.mp4
+  - stock/astro-biggest-objects-top5/rank2_ton-618_q1/v_envato_bf31c3bd.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 1
+  ja_name: ヘルクレス座・かんむり座グレートウォール
+  en_name: ''
+  caption: 約100億光年の構造
+  narration: そして第1位、銀河が連なる超巨大構造グレートウォール。その差し渡しは約100億光年、宇宙最大級の構造です。
+  duration_sec: 5.5
+  clip: stock/astro-biggest-objects-top5/rank1__q0/v_envato_69fc0bfa.mp4
+  clips:
+  - stock/astro-biggest-objects-top5/rank1__q0/v_envato_69fc0bfa.mp4
+  - stock/astro-biggest-objects-top5/rank1__q1/v_envato_c831a023.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 宇宙の広さは、人間の想像をはるかに超えています。今日は桁外れに巨大な天体を紹介します。
+  duration_sec: 4.0
+  clips:
+  - stock/astro-biggest-objects-top5/hook_q0/v_envato_f5fca472.mp4
+  - stock/astro-biggest-objects-top5/hook_q1/v_envato_a6806386.mp4
+  - stock/astro-biggest-objects-top5/hook_q2/v_envato_c3c80a44.mp4

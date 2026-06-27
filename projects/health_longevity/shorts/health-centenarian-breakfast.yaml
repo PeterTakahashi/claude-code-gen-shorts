@@ -1,0 +1,49 @@
+id: health-centenarian-breakfast
+composition: remotion-toplist
+voice_style_id: 1310138977
+voice_speed: 1.35
+title:
+  text: 100歳が毎朝食べているもの TOP5
+  subtitle: ""
+  narration: 世界の100歳長寿者が、毎朝食べているものトップ5。
+  duration_sec: 3.0
+  stock_query: japanese traditional breakfast healthy table
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 緑茶
+    caption: 沖縄・伊江島の100歳長寿者の習慣
+    narration: 第5位、緑茶。沖縄のブルーゾーン研究で、100歳が毎日2〜3杯飲んでいることが報告されています。
+    stock_query: green tea cup poured japanese
+    sfx_prompt: gentle tea pouring sound
+  - rank: 4
+    ja_name: 玄米
+    caption: 食物繊維・ミネラルが豊富
+    narration: 第4位、玄米。世界5つの長寿地域、ブルーゾーンに共通する、全粒穀物の代表です。
+    stock_query: brown rice bowl japanese breakfast
+    sfx_prompt: gentle rice scooping sound
+  - rank: 3
+    ja_name: ナッツ
+    caption: アメリカ・ロマリンダの100歳の朝食
+    narration: 第3位、ナッツ。アメリカ・ロマリンダの長寿者は、ほぼ毎朝ひと握りのアーモンドかクルミを食べます。
+    stock_query: nuts almonds walnuts bowl close up
+    sfx_prompt: nut crack soft, healthy ambient
+  - rank: 2
+    ja_name: 豆類・豆腐
+    caption: 沖縄・コスタリカ・ギリシャに共通
+    narration: 第2位、豆類と豆腐。沖縄・コスタリカ・ギリシャの長寿地域、すべてに共通する朝の主役です。
+    stock_query: tofu bean dish bowl traditional
+    sfx_prompt: gentle pouring sound
+  - rank: 1
+    ja_name: 紫イモ
+    caption: 沖縄・伊江島の100歳の主食
+    narration: そして第1位、紫イモ。沖縄ブルーゾーン研究で、100歳超の人々が摂取カロリーの実に60%以上を、紫イモから取っていたと記録されています。
+    stock_query: purple sweet potato Okinawa raw fresh
+    sfx_prompt: warm finale chime, life affirming
+ja:
+  title: '100歳が毎朝食べているもの TOP5、1位は紫イモ #Shorts'
+  description: |
+    世界5つの長寿地域、ブルーゾーンの100歳が毎朝食べているもの TOP5。
+    1位は沖縄の紫イモ。長生きの食習慣を30秒で。
+    #Shorts #健康 #長寿 #ブルーゾーン
+  hook_caption: 1位は紫イモ、沖縄100歳の主食

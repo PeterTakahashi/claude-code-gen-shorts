@@ -1,0 +1,93 @@
+id: reed-blockbuster-fee-netflix
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 1997 American suburban living
+      room at night, a tall slim American male in his late 30s with thinning sandy-brown
+      hair, light beard stubble and round glasses, standing frozen in front of an old VHS
+      tape "APOLLO 13" and an opened envelope with a "$40 LATE FEE" notice in his hand,
+      furious wide-eyed expression, table lamp light, the visual of "the moment that
+      killed Blockbuster". Mid-shot.
+  - id: p2
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 1990s American Blockbuster Video
+      store interior at dusk, rows of blue-and-yellow VHS shelves, families browsing, a small
+      "LATE FEES" sign at the cashier counter, blue carpet, neon overhead light, the visual
+      of "Blockbuster was making $800 million a year from late fees alone".
+  - id: p3
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a small 1997 California office in
+      Scotts Valley, the SAME tall American male entrepreneur in his late 30s with thinning
+      sandy-brown hair and round glasses, seated at a desk with a co-founder, both staring
+      intently at a single red DVD disc on the desk, an open laptop showing a basic web form,
+      the visual of "what if we mailed the disc instead?". Mid-shot.
+  - id: p4
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 1998 American postal worker hand
+      pushing a small red Netflix envelope marked "DVD INSIDE — NETFLIX.COM" into a suburban
+      home mailbox at golden hour, the visual of "the red envelope quietly replaced the
+      store". Close-up cinematic shot.
+  - id: p5
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 2000 modern Texas corporate
+      conference room, the SAME tall American entrepreneur with thinning sandy-brown hair
+      and round glasses sitting across from a wealthy older Blockbuster executive in a navy
+      suit, the executive laughing dismissively with arms crossed, the entrepreneur quietly
+      confident, the visual of "Blockbuster turned down buying Netflix for fifty million
+      dollars". Mid-shot.
+  - id: p6
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 2007 modern Silicon Valley
+      Netflix office, the SAME entrepreneur now in his late 40s, slightly grayer, standing
+      before a wall-sized screen showing a streaming video buffering wheel turning into a
+      smooth-playing movie, software engineers cheering quietly in the background, the
+      visual of "the streaming bet that killed the store forever".
+  - id: p7
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 2010 dark empty Blockbuster
+      store interior with bare shelves and a "STORE CLOSING" sign in the window, a single
+      red Netflix envelope lying on the dusty floor under flickering fluorescent light,
+      the visual of "the empire of late fees collapsed in a decade". Wide cinematic shot.
+  - id: p8
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a present-day cinematic portrait
+      of the SAME American entrepreneur now in his 60s, gray hair, calm thoughtful smile,
+      standing in front of a glowing wall of Netflix series tiles in red and white, the
+      visual of "the man who turned a forty-dollar fine into a three-hundred-billion-dollar
+      company". Mid-shot.
+
+ja:
+  title: '40ドルの延滞料金で生まれた会社、Netflix #Shorts'
+  description: |
+    1997年、アポロ13のVHSを返し忘れたことで40ドルの延滞料金を払う羽目になった男が、その怒りからNetflixを創業した。Blockbusterは50億円で買収を断り、10年後に倒産した。逆転劇を30秒で。
+
+    #Shorts #偉人伝 #Netflix #リードヘイスティングス #起業家
+  hook_caption: 40ドルの延滞料金から始まった話
+  series_brand: 40ドルの怒りが生んだNetflix
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: 1997年、レンタルしたVHSを返し忘れて、40ドルの延滞料金を取られた男がいました。その怒りから、Netflixが生まれた、と言ったら信じられますか。
+      caption: 40ドルの延滞料金からNetflixが生まれた
+    - panel: p2
+      text: 当時、Blockbusterは年間800億円を、延滞料金だけで稼いでいた巨大企業でした。客から罰金を取るビジネスモデルです。
+      caption: 延滞料金だけで年800億円のBlockbuster
+    - panel: p3
+      text: 怒った男、リード・ヘイスティングスはこう考えます。「期限のないレンタルにしたらどうか。店ではなく、ポストに届けたらどうか」。
+      caption: 「店ではなくポストに届ける」発想
+    - panel: p4
+      text: そして1998年、赤い封筒にDVDを入れて郵送するサービスを始めました。延滞料金ゼロ、月額固定、これがNetflixの最初の姿でした。
+      caption: 1998年、赤い封筒のDVD郵送開始
+    - panel: p5
+      text: 2000年、リードはBlockbusterに5000万ドルでの買収を持ちかけます。返ってきた答えは、笑いながらの「ノー」でした。
+      caption: 2000年、Blockbusterは50億円買収を一蹴
+    - panel: p6
+      text: 2007年、リードはさらに大きく賭けます。DVD郵送をやめて、動画ストリーミングに全振りしたのです。
+      caption: 2007年、ストリーミングに全振り
+    - panel: p7
+      text: その3年後、Blockbusterは倒産しました。延滞料金で世界を支配した会社は、延滞料金ゼロの会社に滅ぼされたのです。
+      caption: 2010年、Blockbuster倒産
+    - panel: p8
+      text: 今、Netflixの時価総額は40兆円超。たった40ドルの怒りが、世界最大のエンタメ企業を作った話でした。
+      caption: 40ドルの怒りが時価総額40兆円に

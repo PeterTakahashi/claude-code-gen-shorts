@@ -1,0 +1,82 @@
+id: astro-black-hole-wonders-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/astronomy/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: ブラックホールの不思議 TOP5
+  subtitle: ''
+  narration: 常識が通用しない、ブラックホールの不思議トップ5。
+  duration_sec: 2.5
+  clip: stock/astro-black-hole-wonders-top5/title/v_envato_009ad3bd.mp4
+entries:
+- rank: 5
+  ja_name: スパゲッティ化
+  en_name: ''
+  caption: 体が麺のように引き伸ばされる
+  narration: 第5位、スパゲッティ化。ブラックホールに落ちると、強烈な重力差で、体が細長い麺のように引き伸ばされてしまいます。
+  duration_sec: 5.5
+  clip: stock/astro-black-hole-wonders-top5/rank5__q0/v_envato_b9e585c5.mp4
+  clips:
+  - stock/astro-black-hole-wonders-top5/rank5__q0/v_envato_b9e585c5.mp4
+  - stock/astro-black-hole-wonders-top5/rank5__q1/v_envato_7eb7e7b2.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: 時間の遅れ
+  en_name: ''
+  caption: 近づくほど時間が止まる
+  narration: 第4位、時間の遅れ。ブラックホールに近づくほど時間はゆっくり進み、外から見ると、落ちる物体は止まって見えます。
+  duration_sec: 5.5
+  clip: stock/astro-black-hole-wonders-top5/rank4__q0/v_envato_83e26bec.mp4
+  clips:
+  - stock/astro-black-hole-wonders-top5/rank4__q0/v_envato_83e26bec.mp4
+  - stock/astro-black-hole-wonders-top5/rank4__q1/v_envato_3da808ea.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 3
+  ja_name: ホーキング放射
+  en_name: ''
+  caption: ブラックホールは蒸発する
+  narration: 第3位、ホーキング放射。ブラックホールはわずかにエネルギーを放ち、気の遠くなる時間をかけて、少しずつ蒸発していくと考えられています。
+  duration_sec: 5.5
+  clip: stock/astro-black-hole-wonders-top5/rank3__q0/v_envato_70101bb8.mp4
+  clips:
+  - stock/astro-black-hole-wonders-top5/rank3__q0/v_envato_70101bb8.mp4
+  - stock/astro-black-hole-wonders-top5/rank3__q1/v_envato_75712b3d.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 2
+  ja_name: 超大質量ブラックホール
+  en_name: ''
+  caption: 太陽の数十億倍の怪物
+  narration: 第2位、超大質量ブラックホール。ほとんどの銀河の中心には、太陽の数百万から数十億倍もの質量を持つ巨大な穴が潜んでいます。
+  duration_sec: 5.5
+  clip: stock/astro-black-hole-wonders-top5/rank2__q0/v_envato_7cdd40a1.mp4
+  clips:
+  - stock/astro-black-hole-wonders-top5/rank2__q0/v_envato_7cdd40a1.mp4
+  - stock/astro-black-hole-wonders-top5/rank2__q1/v_envato_420cc4b8.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 1
+  ja_name: 事象の地平線
+  en_name: ''
+  caption: 光すら戻れない境界
+  narration: そして第1位、事象の地平線。これを越えると光さえ抜け出せず、二度と戻れません。2019年、人類は初めてその姿の撮影に成功しました。
+  duration_sec: 5.5
+  clip: stock/astro-black-hole-wonders-top5/rank1__q0/v_envato_8fc3a574.mp4
+  clips:
+  - stock/astro-black-hole-wonders-top5/rank1__q0/v_envato_8fc3a574.mp4
+  - stock/astro-black-hole-wonders-top5/rank1__q1/v_envato_910c59bf.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: ブラックホールは、宇宙で最も理解しがたい天体です。そこでは時間も光も、私たちの常識を裏切ります。
+  duration_sec: 4.0
+  clips:
+  - stock/astro-black-hole-wonders-top5/hook_q2/v_envato_ea9b4ae4.mp4

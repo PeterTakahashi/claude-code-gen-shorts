@@ -1,0 +1,84 @@
+id: sports-freak-athleticism-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/sports_legends/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 規格外の身体能力を持つ選手 TOP5
+  subtitle: ''
+  narration: 規格外の身体能力を持つ選手、トップ5。
+  duration_sec: 2.5
+  clip: stock/sports-freak-athleticism-top5/title/v_envato_a9801d53.mp4
+entries:
+- rank: 5
+  ja_name: 身長231センチ
+  en_name: ''
+  caption: 見上げる規格外の長身
+  narration: 第5位、身長231センチ。バスケットのコートで、相手が見上げるしかなかった史上屈指の長身選手です。
+  duration_sec: 5.5
+  clip: stock/sports-freak-athleticism-top5/rank5_231_q0/v_envato_7ce68dc8.mp4
+  clips:
+  - stock/sports-freak-athleticism-top5/rank5_231_q0/v_envato_7ce68dc8.mp4
+  - stock/sports-freak-athleticism-top5/rank5_231_q1/v_envato_98e9cd38.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: 501キロを持ち上げる
+  en_name: ''
+  caption: 世界最強の男
+  narration: 第4位、デッドリフトで約501キロ。世界最強の男と呼ばれる選手が持ち上げた、人類の限界に近い重さです。
+  duration_sec: 5.5
+  clip: stock/sports-freak-athleticism-top5/rank4_501_q0/v_envato_ab97f6b6.mp4
+  clips:
+  - stock/sports-freak-athleticism-top5/rank4_501_q0/v_envato_ab97f6b6.mp4
+  - stock/sports-freak-athleticism-top5/rank4_501_q1/v_envato_a70688cd.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: heavy weight slam chime
+- rank: 3
+  ja_name: 両手を広げて約2m
+  en_name: ''
+  caption: 水を捉える規格外の体
+  narration: 第3位、両手を広げた長さが約2メートル。水を大きく捉えるこの体で、五輪通算23個の金メダルを獲りました。
+  duration_sec: 5.5
+  clip: stock/sports-freak-athleticism-top5/rank3_2m_q0/v_envato_8aabf044.mp4
+  clips:
+  - stock/sports-freak-athleticism-top5/rank3_2m_q0/v_envato_8aabf044.mp4
+  - stock/sports-freak-athleticism-top5/rank3_2m_q1/v_envato_69f0f0e4.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: water splash chime
+- rank: 2
+  ja_name: 投げて打つ二刀流
+  en_name: ''
+  caption: 165キロと特大弾
+  narration: 第2位、投げて165キロ、打って特大ホームラン。投手と打者を同時に超一流でこなす、規格外の二刀流です。
+  duration_sec: 5.5
+  clip: stock/sports-freak-athleticism-top5/rank2__q0/v_envato_ce3bbc2e.mp4
+  clips:
+  - stock/sports-freak-athleticism-top5/rank2__q0/v_envato_ce3bbc2e.mp4
+  - stock/sports-freak-athleticism-top5/rank2__q1/v_envato_bfb8f8e7.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: baseball bat crack chime
+- rank: 1
+  ja_name: 重力を無視する跳躍
+  en_name: ''
+  caption: 4つの技に自分の名
+  narration: そして第1位、重力を無視するような跳躍を見せる体操選手。あまりに難しい技を次々と成功させ、複数の技に自分の名前がつけられました。
+  duration_sec: 5.5
+  clip: stock/sports-freak-athleticism-top5/rank1__q0/v_envato_9074e1e1.mp4
+  clips:
+  - stock/sports-freak-athleticism-top5/rank1__q0/v_envato_9074e1e1.mp4
+  - stock/sports-freak-athleticism-top5/rank1__q1/v_envato_aafdf70d.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 同じ人間とは思えない。生まれ持った体が、もはや反則級の選手たちがいます。
+  duration_sec: 4.0
+  clips:
+  - stock/sports-freak-athleticism-top5/hook_q0/v_envato_c6e6ac6d.mp4
+  - stock/sports-freak-athleticism-top5/hook_q1/v_envato_186016b8.mp4
+  - stock/sports-freak-athleticism-top5/hook_q2/v_envato_1f94cbb5.mp4

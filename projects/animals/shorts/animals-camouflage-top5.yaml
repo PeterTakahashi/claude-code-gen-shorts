@@ -1,0 +1,65 @@
+id: animals-camouflage-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 擬態がうまい動物 TOP5
+  subtitle: ""
+  narration: 周りに化けて姿を消す、擬態の名人たちトップ5。
+  duration_sec: 2.5
+  stock_query: camouflaged animal hidden in nature
+hook:
+  narration: そこにいるのに、まったく見つけられない。擬態のプロたちは、葉や枝、果ては他の生き物にまで化けてしまいます。
+  stock_queries:
+    - stick insect on branch closeup
+    - chameleon changing color on leaf
+    - octopus blending into coral reef
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: ナナフシ
+    caption: 枝にそっくりな細長い体
+    narration: 第5位、ナナフシ。細長い体と脚で木の枝に化け、じっと動かないことで天敵の目から逃れます。
+    stock_queries:
+      - stick insect walking on twig
+      - thin insect camouflaged on branch
+    sfx_prompt: gentle forest rustle, leaves in breeze
+  - rank: 4
+    ja_name: コノハムシ
+    caption: 葉脈まで再現した翅
+    narration: 第4位、コノハムシ。翅の形や葉脈、さらには虫食いの跡まで再現し、まるで一枚の葉そのものに見えます。
+    stock_queries:
+      - leaf insect on green plant
+      - bug shaped like leaf closeup
+    sfx_prompt: soft jungle ambience, light leaf flutter
+  - rank: 3
+    ja_name: リーフィーシードラゴン
+    caption: 海藻そっくりのタツノオトシゴ
+    narration: 第3位、リーフィーシードラゴン。体中から葉のような飾りを生やし、ゆらゆら漂う海藻に紛れて身を隠します。
+    stock_queries:
+      - leafy seadragon swimming among seaweed
+      - seadragon floating ocean plants
+    sfx_prompt: gentle underwater current, soft bubbles
+  - rank: 2
+    ja_name: カメレオン
+    caption: 体の色を自在に変える
+    narration: 第2位、カメレオン。皮膚の色素細胞を操って体の色を変え、周囲の景色や気分に合わせて姿を溶け込ませます。
+    stock_queries:
+      - chameleon on branch changing color
+      - chameleon skin texture closeup
+    sfx_prompt: soft magical shimmer, light nature ambience
+  - rank: 1
+    ja_name: ミミックオクトパス
+    caption: 他の生き物に"化ける"
+    narration: そして第1位、ミミックオクトパス。色や模様を変えるだけでなく、ウミヘビやヒラメなど他の生き物の姿や動きまで真似てしまう、究極の擬態の達人です。
+    stock_queries:
+      - mimic octopus moving sandy seabed
+      - octopus changing shape ocean floor
+    sfx_prompt: mysterious watery whoosh, suspenseful shimmer
+ja:
+  title: '擬態がうまい動物 TOP5、1位はミミックオクトパス #Shorts'
+  description: |
+    周りの景色に化けて姿を消す、擬態の名人ランキング TOP5。
+    1位は他の生き物にまで化けるミミックオクトパス。
+    枝そっくりの虫から色を変えるカメレオンまで、30秒で。
+    #Shorts #動物 #雑学 #擬態 #ランキング
+  hook_caption: 1位は他の生き物に化けるミミックオクトパス

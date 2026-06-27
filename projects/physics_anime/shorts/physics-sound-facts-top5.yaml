@@ -1,0 +1,65 @@
+id: physics-sound-facts-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 音にまつわる驚きの事実 TOP5
+  subtitle: ""
+  narration: 知れば誰かに話したくなる、音の驚きの事実、トップ5。
+  duration_sec: 2.5
+  stock_query: sound wave speaker vibration macro cinematic
+hook:
+  narration: 毎日聞いている音には、驚きの秘密が隠れています。最後の事実はちょっと怖いかもしれません。
+  stock_queries:
+    - sound wave visualization glowing
+    - speaker cone vibrating slow motion
+    - water surface ripples sound vibration
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 真空では無音
+    caption: 宇宙では音が伝わらない
+    narration: 第5位、真空では無音。音は空気の振動なので、空気のない宇宙空間ではまったく伝わりません。
+    stock_queries:
+      - silent outer space stars void
+      - empty vacuum chamber dark
+    sfx_prompt: hollow airy drone
+  - rank: 4
+    ja_name: 鉄の中は超高速
+    caption: 空気の約15倍速い
+    narration: 第4位、鉄の中は超高速。音は固い物質ほど速く伝わり、鉄の中では空気のおよそ15倍の速さになります。
+    stock_queries:
+      - steel rail vibration metal closeup
+      - sound traveling through metal animation
+    sfx_prompt: metallic resonant ping
+  - rank: 3
+    ja_name: 雷の時間差
+    caption: 光ってから音が遅れる
+    narration: 第3位、雷の時間差。光は一瞬で届くのに音は遅いため、稲妻が光ってから音が遅れて聞こえます。
+    stock_queries:
+      - lightning strike slow motion storm
+      - thunderstorm clouds dramatic sky
+    sfx_prompt: rolling thunder rumble
+  - rank: 2
+    ja_name: ソニックブーム
+    caption: 音速を超えると衝撃波
+    narration: 第2位、ソニックブーム。物体が音速を超えると空気が圧縮され、爆発のような衝撃波が生まれます。
+    stock_queries:
+      - jet breaking sound barrier vapor cone
+      - fighter jet flyby sonic boom
+    sfx_prompt: explosive boom blast
+  - rank: 1
+    ja_name: 共鳴
+    caption: 音だけで物が壊れる
+    narration: そして第1位、共鳴。物が持つ固有の振動数と音が一致すると、揺れが増幅し、グラスさえ割れてしまいます。
+    stock_queries:
+      - wine glass shattering slow motion
+      - vibration resonance frequency visualization
+    sfx_prompt: glass shatter dramatic chime
+ja:
+  title: '音にまつわる驚きの事実 TOP5、1位は音で物が壊れる… #Shorts'
+  description: |
+    身近な「音」に隠れた驚きの事実 TOP5。
+    1位は共鳴で物が壊れる現象。
+    宇宙が無音な理由から雷の時間差まで、30秒で。
+    #Shorts #物理 #音 #science #ランキング
+  hook_caption: 1位は音だけで物が壊れる

@@ -1,0 +1,74 @@
+id: health-doctor-avoid-breakfast
+composition: remotion-toplist
+voice_style_id: 1310138977
+voice_speed: 1.35
+title:
+  text: 医者が朝食べない TOP5
+  subtitle: ""
+  narration: 医者が自分の朝食に絶対食べないもの、トップ5。
+  duration_sec: 2.5
+  stock_query: bacon eggs breakfast plate close up
+hook:
+  narration: ベーコンとハムは、世界保健機関WHOが発がん性ありと分類した食品。毎日食べる人は大腸がんリスクが20%以上、上がります。
+  stock_queries:
+    - bacon frying pan close up sizzling
+    - processed meat ham sausage breakfast
+    - doctor stethoscope worried examining
+heygen:
+  avatar_id: a175805a5f02471e819a50dd0e2be452
+  opener_text: 医者が朝食に絶対食べないもの、トップ5。
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: マーガリン
+    caption: トランス脂肪酸、心疾患リスク
+    narration: 第5位、マーガリン。トランス脂肪酸が含まれ、心筋梗塞のリスクを上げます。バターの方がまだ安全です。
+    stock_queries:
+      - margarine spread butter knife bread
+      - butter slice close up yellow
+      - toast bread butter morning breakfast
+    sfx_prompt: warning chime, dietary alert
+  - rank: 4
+    ja_name: フルーツジュース
+    caption: 果糖の塊、血糖スパイク直撃
+    narration: 第4位、フルーツジュース。果物に見えますが、ほぼ砂糖水。血糖スパイクを起こし、脂肪肝のリスクを上げます。
+    stock_queries:
+      - orange juice glass pour fresh
+      - bottled fruit juice supermarket shelf
+      - sugar pile close up white
+    sfx_prompt: sugar fall sound, soft alert
+  - rank: 3
+    ja_name: 砂糖入りシリアル
+    caption: 糖質80%、子供向けに見えて危険
+    narration: 第3位、砂糖入りのシリアル。原材料の80%が糖質、子供向けに見えますが、大人にこそ危険です。
+    stock_queries:
+      - sugary cereal bowl colorful milk
+      - cereal box supermarket shelf
+      - sugar measuring spoon close up
+    sfx_prompt: cereal pouring, soft warning
+  - rank: 2
+    ja_name: 白い精製パン
+    caption: 食物繊維ゼロ、血糖スパイク
+    narration: 第2位、白い精製パン。食物繊維がほぼゼロで、白米と同じくらい血糖を急上昇させます。
+    stock_queries:
+      - white bread slice toast close
+      - bakery white loaves shelf
+      - whole grain bread comparison healthy
+    sfx_prompt: dough kneading soft, warning chime
+  - rank: 1
+    ja_name: ベーコン・ハム・ソーセージ
+    caption: WHO発がん性分類1、大腸がんリスク
+    narration: そして第1位、ベーコン、ハム、ソーセージなどの加工肉。WHOが発がん性ありと分類した、明確なリスク食品です。
+    stock_queries:
+      - bacon strips frying pan close
+      - ham sausage breakfast plate
+      - processed meat assortment deli
+    sfx_prompt: dramatic finale somber chime, medical alert
+ja:
+  title: '医者が朝食に絶対食べないもの TOP5、1位は加工肉 #Shorts'
+  description: |
+    医者が自分の朝食に絶対食べない食品 TOP5。
+    1位は加工肉、WHOが発がん性ありと分類。
+    朝食の落とし穴を30秒で。
+    #Shorts #健康 #朝食 #医者
+  hook_caption: 1位は加工肉、WHO発がん性分類

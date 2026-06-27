@@ -1,0 +1,88 @@
+id: astro-proxima-b
+image_style: photorealistic
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      A photorealistic 9:16 vertical cinematic deep-space view of the bright red dwarf
+      star Proxima Centauri glowing crimson, a small Earth-sized rocky planet orbiting in
+      silhouette in the foreground, the visual of "the closest possibly-habitable planet
+      to Earth, only four light years away". Real astrophotography style.
+  - id: p2
+    prompt: |
+      A photorealistic 9:16 vertical wide cosmic view showing the Sun on one side and the
+      Alpha Centauri system on the other with clean plain English labels
+      "SUN — 0 LY" and "PROXIMA CENTAURI — 4.24 LY", a faint glowing line connecting
+      them across the black starfield, the visual of "from the sun, it is the nearest
+      neighbor star".
+  - id: p3
+    prompt: |
+      A photorealistic 9:16 vertical surface view of the rocky planet Proxima b, dim red
+      twilight under a huge low red dwarf sun in the sky, jagged dark rock and red sand
+      landscape, hints of frozen water in shadowed crevasses, the visual of "perpetual
+      red twilight under a tiny dim sun".
+  - id: p4
+    prompt: |
+      A photorealistic 9:16 vertical scientific cinematic diagram, a small orbit of Proxima
+      b around its red dwarf labeled in plain English "ORBIT = 11 DAYS", a green "HABITABLE
+      ZONE" band around the star, and a small Earth icon for scale labeled "MASS ≈ 1.2 EARTH",
+      the visual of "an Earth-sized world inside the habitable zone".
+  - id: p5
+    prompt: |
+      A photorealistic 9:16 vertical cinematic illustration of a tidally locked Proxima b,
+      one side glowing red day forever, the other side dark frozen night forever, a thin
+      twilight ring between them, the visual of "always day on one side, always night on
+      the other — life would live on the ring".
+  - id: p6
+    prompt: |
+      A photorealistic 9:16 vertical view of solar flare activity from Proxima Centauri,
+      a violent red flare lashing outward toward the small planet, soft radiation effects
+      in the foreground, the visual of "the red dwarf throws lethal flares — life would
+      need a thick atmosphere".
+  - id: p7
+    prompt: |
+      A photorealistic 9:16 vertical artist concept of a future small interstellar light-
+      sail probe accelerating away from Earth toward the Alpha Centauri system, a thin
+      glowing sail lit by lasers from behind, the visual of "the Breakthrough Starshot
+      project aims to send a probe there within 20 years of travel".
+  - id: p8
+    prompt: |
+      A photorealistic 9:16 vertical cinematic wide view of the rocky planet Proxima b
+      with its red dwarf sun in the corner, soft floating tagline in plain English
+      "4.24 LIGHT YEARS — THE NEAREST POSSIBLY HABITABLE WORLD", the visual of "the
+      closest cosmic shore to humanity".
+
+ja:
+  title: '4.24光年先、地球サイズ惑星プロキシマb #Shorts'
+  description: |
+    2016年、地球から4.24光年の最も近い恒星プロキシマ・ケンタウリの周りに、地球質量の1.2倍の岩石惑星プロキシマbが発見された。ハビタブルゾーンにあり、生命存在の可能性がある最も近い惑星。レーザー帆船で送り込む計画も進行中。30秒で。
+
+    #Shorts #宇宙 #プロキシマb #系外惑星
+  hook_caption: 4.24光年先に地球サイズの惑星
+  series_brand: 4光年先のもう一つの地球候補
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: 地球から、たった4.24光年先に、地球サイズの惑星が見つかっています。名前を、プロキシマbと言います。
+      caption: 4.24光年先、地球サイズ惑星プロキシマb
+    - panel: p2
+      text: 主星の、プロキシマ・ケンタウリは、太陽から最も近い恒星です。つまり、人類の宇宙の、お隣さんの惑星です。
+      caption: 主星プロキシマは太陽の最も近い恒星
+    - panel: p3
+      text: 2016年、欧州南天天文台の観測チームが、この赤色矮星の周りを回る、地球質量の約1.2倍の岩石惑星を発見しました。
+      caption: 2016年、地球質量1.2倍の岩石惑星と確認
+    - panel: p4
+      text: 軌道周期はわずか11日。主星に非常に近い軌道ですが、赤色矮星は暗いため、ちょうど水が液体で存在できる、ハビタブルゾーンに収まっています。
+      caption: 公転11日、ハビタブルゾーンに収まる
+    - panel: p5
+      text: ただ、プロキシマbはおそらく、自転と公転が同期しています。片面は永遠の昼、反対面は永遠の夜。
+      caption: 自公転同期、片面は永遠の昼
+    - panel: p6
+      text: さらに赤色矮星は、致死的な太陽フレアを頻繁に放ちます。生命が存在するためには、強い磁場と厚い大気が必須です。
+      caption: 強い磁場と厚い大気が生命の必須条件
+    - panel: p7
+      text: そして人類は、レーザーで加速する小型探査機を、約20年かけてプロキシマbに送る計画を進めています。
+      caption: レーザー帆船で20年で到達計画
+    - panel: p8
+      text: 人類にとって、最も近い「もう一つの地球候補」が、すでに見つかっている、という話でした。
+      caption: 最も近いもう一つの地球候補、発見済み

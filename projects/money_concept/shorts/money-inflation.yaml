@@ -1,0 +1,61 @@
+id: money-inflation
+composition: concept-explainer
+voice_speed: 1.35
+accent: '#fb7185'
+background: japanese yen banknotes pile dark
+scenes:
+- kind: title
+  title: インフレの正体
+  subtitle: 現金で持つほど損する？
+  lottie: lottie/concept.json
+  narration: 現金を持っているだけで、毎年こっそり損しているって知っていましたか？その犯人がインフレです。お金の価値がじわじわ下がっていく、その正体を30秒で解説します。
+  caption: 現金で持つほど損する？
+  icons:
+  - lucide:flame
+  - lucide:shopping-cart
+  - lucide:trending-up
+  - lucide:banknote
+  - lucide:arrow-down
+  bg_queries:
+  - supermarket grocery prices shelf dark
+  - japanese yen banknotes pile dark
+  - rising price chart red dark
+- kind: diagram
+  header: お金の価値が下がる
+  bg_query: supermarket grocery prices dark
+  nodes:
+  - icon: lucide:banknote
+    label: 同じ1万円
+  - icon: lucide:arrow-up
+    label: 物価が上がる
+  - icon: lucide:shopping-basket
+    label: 買えるモノ減る
+  narration: インフレとは、モノの値段が全体的に上がっていくこと。たとえば去年百円だったパンが、百十円に値上がりする。同じ一万円札を持っていても、買えるモノはどんどん減っていきます。つまり、お金そのものの価値が静かに目減りしているんです。
+  caption: 買えるモノが減る
+- kind: formula
+  header: 購買力の目減り
+  bg_query: rising price tag chart dark
+  latex: V = \frac{P}{(1+i)^{t}}
+  note: 年数 t が増えるほど実質価値は下がる
+  narration: 現金の本当の価値、つまり購買力は、この式のように目減りします。インフレ率が高いほど、そして年数が経つほど、実質的な価値はどんどん小さくなる。タンス預金が一番危ない、と言われる理由がまさにこれです。
+  caption: 実質価値は減っていく
+- kind: points
+  header: 守る3つの対策
+  bg_query: business person planning finance desk dark
+  items:
+  - icon: lucide:clock
+    text: 現金を寝かせすぎない
+  - icon: lucide:package
+    text: モノや資産に換える
+  - icon: lucide:trending-up
+    text: 長期で投資する
+  narration: 対策は三つ。一つ、使わない現金を寝かせすぎないこと。二つ、株や投資信託など、価値が上がりやすい資産に換えること。三つ、短期で慌てず、長期でコツコツ投資すること。インフレに負けない、お金の置き場所を作りましょう。
+  caption: 寝かせない・資産化・長期投資
+ja:
+  title: 'インフレとは？現金で持つリスク #Shorts'
+  description: 'インフレ（物価上昇＝お金の価値低下）の解説。現金を持ち続けるリスクと対策。
+
+    #Shorts #お金 #インフレ #投資
+
+    '
+  hook_caption: 現金で持つほど損する？

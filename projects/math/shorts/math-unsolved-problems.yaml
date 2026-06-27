@@ -1,0 +1,65 @@
+id: math-unsolved-problems
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 数学の未解決問題 TOP5
+  subtitle: ""
+  narration: 数学者を悩ませる未解決問題トップ5。
+  duration_sec: 2.5
+  stock_query: foggy winding mountain path into distance
+hook:
+  narration: 天才数学者たちが何十年も挑み、いまだ誰も解けない問題があります。賞金がかかった超難問まで、一気に見ていきましょう。
+  stock_queries:
+    - foggy winding road into unknown distance
+    - hand writing numbers on paper closeup
+    - dramatic storm clouds time lapse sky
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: コラッツ予想
+    caption: どんな数も1に落ちる？
+    narration: 第5位、コラッツ予想。偶数は半分、奇数は3倍して1を足す操作を繰り返すと、どんな数も必ず1になるはずですが、まだ誰も証明できていません。
+    stock_queries:
+      - falling dominoes chain reaction closeup
+      - calculator buttons pressing macro
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: ゴールドバッハ予想
+    caption: 偶数は素数の和？
+    narration: 第4位、ゴールドバッハ予想。4以上のすべての偶数は二つの素数の和で表せる、という予想で、無数の例で確かめられても完全な証明はまだありません。
+    stock_queries:
+      - sorting coins into two piles hands
+      - prime numbers grid pattern animation
+    sfx_prompt: rising sparkle
+  - rank: 3
+    ja_name: 双子素数予想
+    caption: 隣り合う素数は無限？
+    narration: 第3位、双子素数予想。3と5、11と13のように差が2の素数の組が、無限に存在するのかどうか、いまだに分かっていません。
+    stock_queries:
+      - two stars twinkling night sky closeup
+      - pairs of dice rolling slow motion
+    sfx_prompt: electronic shimmer
+  - rank: 2
+    ja_name: P対NP問題
+    caption: 賞金100万ドルの難問
+    narration: 第2位、ピー対エヌピー問題。答えの確認は簡単なのに発見は本当に難しいのか、その差を問う難問で、解けば賞金百万ドルがもらえます。
+    stock_queries:
+      - tangled maze puzzle aerial view
+      - stacks of cash money falling
+    sfx_prompt: bright bell
+  - rank: 1
+    ja_name: リーマン予想
+    caption: 素数の最大の謎
+    narration: そして第1位、リーマン予想。素数の並び方を支配するゼータ関数の零点が、すべて一直線上に並ぶという予想で、百六十年以上も解かれていない数学最大の謎です。
+    stock_queries:
+      - glowing points aligned straight line dark
+      - prime numbers cascading digital screen
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '数学の未解決問題 TOP5、1位はリーマン予想 #Shorts'
+  description: |
+    コラッツ予想からリーマン予想まで、天才数学者たちが解けないまま残した超難問をランキングで紹介します。
+    賞金百万ドルがかかった問題も登場します。
+    あなたはどれが一番気になりましたか？
+    #Shorts #数学 #リーマン予想 #未解決問題 #math
+  hook_caption: 1位はリーマン予想

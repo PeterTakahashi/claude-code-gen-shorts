@@ -1,0 +1,89 @@
+id: animals-electric-eel
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      9:16 vertical anime/webtoon style illustration:
+      A murky, tea-colored Amazon river at dusk, a huge dark electric eel
+      coiling just below the surface with faint blue electric sparks crackling
+      along its body, on the muddy bank a startled horse rearing back in panic,
+      dramatic cinematic lighting, a small decorative English caption
+      "SHOCKS A HORSE", the visual of "one fish powerful enough to stun a horse".
+      Mid-shot river scene. Decorative English text only. No Japanese text.
+  - id: p2
+    prompt: |
+      9:16 vertical anime/webtoon style infographic illustration:
+      A clean side-view X-ray diagram of an electric eel on a soft teal
+      background, the rear 80 percent of its body glowing and labeled in
+      decorative English "ELECTRIC ORGANS 80%", showing three stacked organ
+      regions drawn like rows of small battery cells, thin yellow pointer
+      arrows, clean educational infographic style. Pure infographic composition.
+      Decorative English text only. No people. No Japanese text.
+  - id: p3
+    prompt: |
+      9:16 vertical anime/webtoon style infographic illustration:
+      A dramatic comparison infographic on a dark background, on the left a
+      glowing electric eel with a big lightning bolt and a bold decorative
+      English number "860 V", on the right a small household wall outlet plug
+      labeled in decorative English "HOME OUTLET", a voltage gauge pinned to
+      maximum, clean educational infographic style. Decorative English text
+      only. No Japanese text.
+  - id: p4
+    prompt: |
+      9:16 vertical anime/webtoon style illustration:
+      An electric eel leaping up out of dark river water and pressing the front
+      of its body directly against the snout of a half-submerged caiman, intense
+      blue-white electric discharge arcing at the contact point, splashing water,
+      explosive dramatic motion, a small decorative English caption
+      "LEAPS TO STRIKE", the visual of "an electric attack that leaves no escape".
+      Dynamic action shot. Decorative English text only. No Japanese text.
+  - id: p5
+    prompt: |
+      9:16 vertical anime/webtoon style infographic illustration:
+      A clean educational infographic on a soft blue background, a true eel
+      silhouette crossed out with a decorative English label "NOT AN EEL", an
+      arrow pointing to a catfish/knifefish relative, and a small diagram of the
+      eel with its electric organs clustered safely at the rear protecting the
+      vital organs in front, decorative English label "ORGANS AT THE REAR".
+      Pure infographic composition. Decorative English text only. No Japanese text.
+  - id: p6
+    prompt: |
+      9:16 vertical anime/webtoon style illustration:
+      A glowing electric eel curling beside an antique 1800s Voltaic pile battery
+      (a stack of metal discs) on a dark museum-like background, soft golden glow
+      connecting them, a small decorative English caption "NATURE'S BATTERY",
+      the loop image of "the fish that inspired the first battery". Cinematic
+      still-life composition. Decorative English text only. No Japanese text.
+ja:
+  title: '一匹で馬を気絶させる魚「デンキウナギ」の正体 #Shorts'
+  description: |
+    アマゾンのデンキウナギは、最大860ボルトを発電し、馬すら気絶させる魚。
+    体の8割が発電器官で、水から飛び出して放電し、しかもウナギではない——
+    世界初の電池のヒントにもなった「生きた発電機」の正体を30秒で解説します。
+
+    #Shorts #動物雑学 #デンキウナギ #アマゾン #生き物
+  hook_caption: 一匹で馬を気絶させる魚
+  series_brand: バルトゥーン動物雑学
+  chip_emoji: "⚡"
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: アマゾンには、たった一匹で、馬を気絶させてしまう魚がいます。その名は、デンキウナギ。
+      caption: 馬も気絶させる魚
+    - panel: p2
+      text: 体の、およそ8割が発電器官。3種類の電気組織が、数千枚の電池のように、体に積み重なっているんです。
+      caption: 体の8割が発電器官
+    - panel: p3
+      text: その電圧は、最大で860ボルト。家庭用コンセントの、およそ8倍。人間さえ、感電させる威力です。
+      caption: 最大860ボルト
+      speed: 1.6   # 数字の衝撃 — 前のめりに
+    - panel: p4
+      text: さらに驚くのは、水中だけでなく、水から飛び上がり、相手に直接体を押し当てて放電すること。逃げ場をなくす、攻撃なんです。
+      caption: 水から飛び出して放電
+      speed: 1.55  # 高揚の続くクライマックス
+    - panel: p5
+      text: 実はこの魚、ウナギではなく、ナマズに近い仲間。しかも、自分は感電しません。発電器官を体の後ろに固め、急所を守っているからです。
+      caption: 実はウナギではない
+    - panel: p6
+      text: そして200年前、この積み重なった発電器官こそが、世界初の電池、ボルタ電池のヒントになりました。自然は、人類の電池の、先生だったんです。
+      caption: 電池の発明のヒントに

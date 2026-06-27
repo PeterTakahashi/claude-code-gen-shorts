@@ -1,0 +1,65 @@
+id: love-lasting-couples-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 長続きするカップルの習慣 TOP5
+  subtitle: ""
+  narration: 長続きするカップルに共通する習慣、トップ5。
+  duration_sec: 2.5
+  stock_query: happy mature couple smiling holding hands home
+hook:
+  narration: うまくいくカップルには、心理学が注目する共通の習慣があると言われています。あなたはいくつ当てはまりますか。
+  stock_queries:
+    - older couple laughing together kitchen morning
+    - couple hugging warmly living room
+    - two hands wedding rings close up
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 小さな感謝を言葉に
+    caption: 「ありがとう」を口に出す
+    narration: 第5位、小さな感謝を言葉にすること。当たり前を見過ごさない関係ほど安定しやすいと言われています。
+    stock_queries:
+      - couple smiling thank you gesture home
+      - woman handing coffee to partner morning
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: 一緒に新しい体験
+    caption: 新鮮さが絆を保つ
+    narration: 第4位、一緒に新しいことに挑戦すること。共有する新鮮な体験が関係を活性化させる傾向があるそうです。
+    stock_queries:
+      - couple cooking new recipe together kitchen
+      - couple hiking laughing nature trail
+    sfx_prompt: bright sparkle chime
+  - rank: 3
+    ja_name: スキンシップを欠かさない
+    caption: 触れ合いが安心を生む
+    narration: 第3位、さりげないスキンシップ。手をつなぐなどの触れ合いが、安心感を高めると心理学では言われています。
+    stock_queries:
+      - couple holding hands walking park
+      - couple hugging on sofa cozy evening
+    sfx_prompt: warm soft chime
+  - rank: 2
+    ja_name: ケンカの後に必ず仲直り
+    caption: 修復力が関係を守る
+    narration: 第2位、ケンカの後にきちんと仲直りすること。対立そのものより、修復のうまさが長続きの鍵だと言われています。
+    stock_queries:
+      - couple reconciling embracing after argument
+      - couple talking calmly making up indoors
+    sfx_prompt: gentle resolving chime
+  - rank: 1
+    ja_name: 相手の話を最後まで聴く
+    caption: 傾聴が信頼を育てる
+    narration: そして第1位、相手の話を最後まで聴くこと。否定せず耳を傾ける姿勢が、信頼を最も育てる傾向があると言われています。
+    stock_queries:
+      - couple listening attentively conversation cafe
+      - woman man eye contact talking warmly closeup
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '長続きするカップルの習慣 TOP5、1位は最後まで聴くこと #Shorts'
+  description: |
+    長続きするカップルに共通する習慣 TOP5。
+    1位は相手の話を最後まで聴くこと。
+    信頼を育てる小さな習慣を30秒で。
+    #Shorts #恋愛心理 #カップル #心理学 #恋愛
+  hook_caption: 1位は最後まで聴くこと

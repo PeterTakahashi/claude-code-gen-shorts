@@ -1,0 +1,70 @@
+id: health-brain-foods
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 認知症を遠ざける食べ物 TOP5
+  subtitle: ""
+  narration: 脳を守り、認知症を遠ざける食べ物トップ5。
+  duration_sec: 2.5
+  stock_query: human brain anatomy 3d neurons glowing
+hook:
+  narration: 認知症は、症状が出る20年も前から静かに始まっています。でも逆に言えば、毎日の食事で、その発症を大きく遅らせることができるんです。
+  stock_queries:
+    - elderly person thinking memory concept
+    - senior couple healthy active lifestyle
+    - healthy fresh food ingredients table
+scene_change_sfx: short bright whoosh transition, hopeful
+entries:
+  - rank: 5
+    ja_name: 緑茶
+    caption: カテキンが脳の老化をやわらげる
+    narration: 第5位、緑茶。豊富なカテキンには抗酸化作用があり、よく飲む人ほど認知機能が保たれやすいと報告されています。
+    stock_queries:
+      - green tea pouring japanese cup steam
+      - matcha green tea bowl whisk
+      - person drinking tea relaxing
+    sfx_prompt: gentle calm chime
+  - rank: 4
+    ja_name: ナッツ・くるみ
+    caption: オメガ3とビタミンEで神経を保護
+    narration: 第4位、くるみなどのナッツ類。オメガ3脂肪酸とビタミンEが、脳の神経細胞を酸化ダメージから守ります。
+    stock_queries:
+      - walnuts nuts wooden bowl close up
+      - mixed nuts almonds healthy snack
+      - hand grabbing nuts close up
+    sfx_prompt: soft crack pleasant tone
+  - rank: 3
+    ja_name: 緑黄色野菜・ほうれん草
+    caption: 葉酸とルテインで脳を若く保つ
+    narration: 第3位、ほうれん草などの緑黄色野菜。葉酸やルテインが豊富で、よく食べる人は脳の老化が遅いという研究があります。
+    stock_queries:
+      - fresh spinach leafy greens vegetables
+      - colorful green salad bowl healthy
+      - chopping fresh vegetables kitchen
+    sfx_prompt: light fresh chime
+  - rank: 2
+    ja_name: 青魚・サバ・イワシ
+    caption: DHA・EPAが脳の主成分を補う
+    narration: 第2位、サバやイワシなどの青魚。DHAとEPAは脳の重要な構成成分で、記憶力の維持に欠かせない栄養素です。
+    stock_queries:
+      - grilled mackerel fish omega healthy
+      - fresh sardines fish market ice
+      - salmon fillet cooking pan
+    sfx_prompt: warm positive tone
+  - rank: 1
+    ja_name: ベリー類・ブルーベリー
+    caption: アントシアニンが記憶を守る
+    narration: そして第1位、ブルーベリーなどのベリー類。強い抗酸化力を持つアントシアニンが、脳の炎症をおさえ、記憶力の低下をやわらげると注目されています。毎日ひとつかみ、続けてみてください。
+    stock_queries:
+      - fresh blueberries bowl close up
+      - mixed berries strawberries blueberries
+      - hand picking blueberries macro
+    sfx_prompt: bright finale success chime
+ja:
+  title: '認知症を遠ざける食べ物 TOP5、1位はブルーベリー #Shorts'
+  description: |
+    脳を守り認知症を遠ざける食べ物 TOP5。
+    1位はブルーベリー、アントシアニンが記憶を守る。
+    今日から食卓に足したい長寿食材を30秒で。
+    #Shorts #健康 #認知症 #脳 #長寿
+  hook_caption: 1位はブルーベリー

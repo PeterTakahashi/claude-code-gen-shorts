@@ -1,0 +1,65 @@
+id: jp-japanese-food-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 世界が絶賛する日本食 TOP5
+  subtitle: ""
+  narration: 世界が絶賛する日本食、トップ5。
+  duration_sec: 2.5
+  stock_query: japanese sushi chef preparing close up
+hook:
+  narration: ミシュランの星が世界一多い街は、実は東京です。世界中の食通をうならせる日本食を、トップ5で紹介します。
+  stock_queries:
+    - japanese sushi platter close up fresh
+    - ramen bowl steaming noodles chopsticks
+    - tokyo restaurant chef cooking kitchen
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 天ぷら
+    caption: サクサクの揚げの芸術
+    narration: 第5位、天ぷら。薄い衣でサクッと揚げる繊細な技は、素材の味を生かす日本料理の真骨頂です。
+    stock_queries:
+      - tempura shrimp frying close up
+      - japanese tempura plate served restaurant
+    sfx_prompt: sizzling oil fry, soft chime
+  - rank: 4
+    ja_name: 和牛
+    caption: 口の中でとろける霜降り
+    narration: 第4位、和牛。きめ細かい霜降りが口の中でとろけ、世界中の高級店が日本の牛肉を奪い合います。
+    stock_queries:
+      - wagyu beef marbled raw close up
+      - wagyu steak grilling sizzling pan
+    sfx_prompt: steak sizzle, soft chime
+  - rank: 3
+    ja_name: ラーメン
+    caption: 一杯に詰まる職人の宇宙
+    narration: 第3位、ラーメン。何時間も煮込んだスープと自家製麺の一杯に、世界中の人が行列を作ります。
+    stock_queries:
+      - ramen bowl steaming broth noodles
+      - ramen shop counter customers eating japan
+    sfx_prompt: broth bubbling, slurp ambient
+  - rank: 2
+    ja_name: 寿司
+    caption: 米と魚と職人技の結晶
+    narration: 第2位、寿司。新鮮なネタとシャリのバランスを握る職人技は、世界で最も真似される日本食です。
+    stock_queries:
+      - sushi chef hands shaping nigiri
+      - fresh sushi assortment plate close up
+    sfx_prompt: gentle chime, knife slice
+  - rank: 1
+    ja_name: 和食（ユネスコ無形文化遺産）
+    caption: 世界が認めた食文化そのもの
+    narration: そして第1位、和食。一汁三菜の美しさと健康さが評価され、ユネスコの無形文化遺産に登録されました。
+    stock_queries:
+      - traditional japanese kaiseki meal set table
+      - japanese washoku multiple small dishes tray
+    sfx_prompt: dramatic finale chime, soft koto
+ja:
+  title: '世界が絶賛する日本食 TOP5、1位は和食 #Shorts'
+  description: |
+    世界中の食通がうなる日本食トップ5。
+    1位はユネスコ無形文化遺産の和食。
+    寿司・ラーメン・和牛まで、日本の食の底力を30秒で。
+    #Shorts #日本 #日本食 #寿司 #日本礼賛
+  hook_caption: 1位は和食、ユネスコ無形文化遺産

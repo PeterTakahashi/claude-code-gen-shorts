@@ -15,14 +15,19 @@ style:
 chapters: []
 
 narrator:
-  voice_style_id: 1310138977
-  voice_speed: 1.0
+  # Irodori-TTS (VoiceDesign). Timbre cloned from the clear male reference clip
+  # so it stays identical across segments; caption only steers DELIVERY.
+  # Aivis is retired — all animal-trivia narration now uses this male voice.
+  voice_caption: "明るく聞き取りやすい男性の語り口で、好奇心と驚きを込めて、テンポよく雑学を語る。"
+  voice_ref_wav: "irodori_samples/clone_ref2.wav"
+  segment_gap_sec: 0.45
+  voice_speed: 1.4
   instructions: |
-    Read with calm reflective intensity, first-person memoir tone.
+    Bright, clear male narration with curiosity and surprise — animal trivia.
 
 voice:
-  engine: aivis
-  endpoint: "http://127.0.0.1:10101"
+  engine: irodori
+  endpoint: "http://127.0.0.1:10104"
 
 bubbles:
   font_path: /Users/apple/dev/claude-code/webtoon-gen/assets/fonts/NotoSansJP-Regular.otf

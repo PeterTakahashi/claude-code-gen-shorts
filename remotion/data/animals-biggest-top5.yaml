@@ -1,0 +1,72 @@
+id: animals-biggest-top5
+voice_style_id: 1310138977
+voice_speed: 1.4
+scene_change_sfx: short whoosh transition swoosh, quick
+title:
+  text: 世界一大きい動物 TOP5
+  subtitle: ''
+  narration: 世界一大きい動物、トップ5。
+  duration_sec: 2.5
+  clip: stock/animals-biggest-top5/title/v_00_pexels_18967705.mp4
+entries:
+- rank: 5
+  ja_name: イリエワニ
+  en_name: Saltwater Crocodile
+  caption: 体長7m、現存最大の爬虫類
+  narration: 第5位、イリエワニ。体重1300キロ、体長7メートル。現存する爬虫類で最大です。
+  duration_sec: 5.5
+  clip: stock/animals-biggest-top5/rank5_saltwater-crocodile/v_00_pexels_20600433.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: deep crocodile growl, water splash
+  value: 1300
+  value_unit: kg
+- rank: 4
+  ja_name: キリン
+  en_name: Giraffe
+  caption: 身長5.5m、世界一背が高い
+  narration: 第4位、キリン。体重1600キロ、身長5.5メートル。地上で最も背の高い動物です。
+  duration_sec: 5.5
+  clip: stock/animals-biggest-top5/rank4_giraffe/v_00_pexels_5220276.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: gentle giraffe rumble, savanna ambient wind
+  value: 1600
+  value_unit: kg
+- rank: 3
+  ja_name: アフリカゾウ
+  en_name: African Elephant
+  caption: 6トン、陸上最大の動物
+  narration: 第3位、アフリカゾウ。体重6トン、陸上で最大の動物です。
+  duration_sec: 5.5
+  clip: stock/animals-biggest-top5/rank3_african-elephant/v_00_pexels_17848790.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: elephant trumpet call, low rumble
+  value: 6000
+  value_unit: kg
+- rank: 2
+  ja_name: ジンベエザメ
+  en_name: Whale Shark
+  caption: 体長18m、世界最大の魚類
+  narration: 第2位、ジンベエザメ。体重36トン、体長18メートル。世界最大の魚類です。
+  duration_sec: 5.5
+  clip: stock/animals-biggest-top5/rank2_whale-shark/v_00_pexels_20601591.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: deep underwater ambient, large fish movement
+  value: 36000
+  value_unit: kg
+- rank: 1
+  ja_name: シロナガスクジラ
+  en_name: Blue Whale
+  caption: 体長30m、地球史上最大の動物
+  narration: そして第1位、シロナガスクジラ。体重180トン、体長30メートル。地球の歴史で、最大の生き物です。
+  duration_sec: 5.5
+  clip: stock/animals-biggest-top5/rank1_blue-whale/v_00_pexels_28097890.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: blue whale low call, deep ocean ambient
+  value: 180000
+  value_unit: kg
+outro:
+  ja_main: 1位はシロナガスクジラ
+  ja_sub: 体重180トン
+  caption: 史上最大の生き物
+  narration: 史上最大の生き物、シロナガスクジラ。地球の歴史で、これより大きな動物は存在しません。
+  duration_sec: 3.0

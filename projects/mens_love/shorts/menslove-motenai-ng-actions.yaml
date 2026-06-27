@@ -1,0 +1,65 @@
+id: menslove-motenai-ng-actions
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: モテない男のNG行動 TOP5
+  subtitle: ""
+  narration: 知らずにやりがちな、モテない男のNG行動トップ5。
+  duration_sec: 2.5
+  stock_query: nervous man awkward looking down street
+hook:
+  narration: 悪い人ではないのに、なぜかうまくいかない。それは小さなNG行動が原因かもしれません。当てはまったら今日から直していきましょう。
+  stock_queries:
+    - awkward man nervous on date restaurant
+    - woman looking bored uninterested conversation
+    - man checking phone ignoring date
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 自分の話ばかりする
+    caption: 会話が一方通行
+    narration: 第5位、自分の話ばかりすること。質問もせず話し続けると、女性は置いてけぼりに感じやすいと言われています。聞く時間も大切です。
+    stock_queries:
+      - man talking too much woman bored
+      - one sided conversation cafe table
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: スマホをいじり続ける
+    caption: 目の前の人を見ていない
+    narration: 第4位、デート中にスマホをいじり続けること。目の前の相手より画面を優先する姿は、興味がないように映りやすいです。
+    stock_queries:
+      - man looking at phone ignoring woman
+      - woman waiting man distracted smartphone
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: 店員に横柄な態度
+    caption: 弱い立場への態度でバレる
+    narration: 第3位、店員に横柄な態度を取ること。立場の弱い相手への接し方に、本当の人柄が出ると感じる女性は多いと言われています。
+    stock_queries:
+      - man rude to waiter restaurant
+      - woman uncomfortable watching rude behavior
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: ネガティブな愚痴が多い
+    caption: 一緒にいて疲れる
+    narration: 第2位、愚痴や否定の言葉が多いこと。一緒にいて気分が沈むと、また会いたいとは思われにくくなると言われています。
+    stock_queries:
+      - man complaining frustrated negative mood
+      - woman tired listening complaints cafe
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: 清潔感がない
+    caption: 清潔感は最低条件
+    narration: そして第1位、清潔感がないこと。髪やシワだらけの服、爪まわり。中身を見てもらう前に、清潔感だけは整えておきたいポイントです。
+    stock_queries:
+      - messy unkempt man wrinkled shirt
+      - man grooming hair mirror bathroom
+    sfx_prompt: dramatic finale chime
+ja:
+  title: 'モテない男のNG行動 TOP5、1位は清潔感がないこと #Shorts'
+  description: |
+    悪い人ではないのにうまくいかない、モテない男のNG行動 TOP5。
+    自分の話ばかり・スマホいじり・愚痴が多いなど、つい無意識にやりがちな行動を解説。
+    1位は清潔感がないこと。今日から一つずつ直していきましょう。
+    #Shorts #恋愛 #モテ #男性心理 #自分磨き
+  hook_caption: 1位は清潔感がないこと

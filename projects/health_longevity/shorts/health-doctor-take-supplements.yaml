@@ -1,0 +1,74 @@
+id: health-doctor-take-supplements
+composition: remotion-toplist
+voice_style_id: 1310138977
+voice_speed: 1.35
+title:
+  text: 医者がコッソリ飲むサプリ TOP5
+  subtitle: ""
+  narration: 医者が自分の家族にだけ勧めるサプリ、トップ5。
+  duration_sec: 2.5
+  stock_query: doctor stethoscope white coat office japan
+hook:
+  narration: 医者が自分や家族には飲ませているのに、患者には積極的に勧めないサプリがあります。なぜなら、保険診療で出せないからです。
+  stock_queries:
+    - pill bottle supplement white capsule
+    - doctor writing prescription pen
+    - pharmacy shelves vitamins close
+heygen:
+  avatar_id: a175805a5f02471e819a50dd0e2be452
+  opener_text: 医者が家族にだけ飲ませるサプリ、トップ5。
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: マルチビタミンミネラル
+    caption: 不足分の保険として、過剰摂取はNG
+    narration: 第5位、マルチビタミンミネラル。日本人の8割が必要量を満たせていないと、厚生労働省の国民健康栄養調査でも報告されています。
+    stock_queries:
+      - multivitamin bottle colorful pills
+      - tablets dispensing hand close up
+      - vegetables vitamins healthy plate
+    sfx_prompt: gentle pill rattle, soft chime
+  - rank: 4
+    ja_name: マグネシウム
+    caption: 不眠・足のつり・血圧に効く
+    narration: 第4位、マグネシウム。不眠、こむら返り、血圧が気になる人に医者が密かに勧める、現代日本人の隠れ欠乏ナンバーワンミネラルです。
+    stock_queries:
+      - magnesium supplement pill bottle
+      - person sleeping calm peaceful
+      - blood pressure monitor reading
+    sfx_prompt: relaxed soft chime
+  - rank: 3
+    ja_name: オメガ3 EPA・DHA
+    caption: 中性脂肪と認知機能、両方ケア
+    narration: 第3位、オメガ3、EPAとDHA。中性脂肪を下げて認知機能を保つ、医者の家族の常備サプリです。サンマや青魚を食べない人ほど重要です。
+    stock_queries:
+      - fish oil capsule omega 3
+      - salmon mackerel fresh fish
+      - brain mri scan visualization
+    sfx_prompt: ocean wave soft, healthy chime
+  - rank: 2
+    ja_name: ビタミンD3
+    caption: 日本人の8割が不足、免疫の要
+    narration: 第2位、ビタミンD3。日本人の約8割が不足していると指摘され、免疫、骨、メンタルすべてに影響する、医者最推薦の1つです。
+    stock_queries:
+      - vitamin d capsule sunshine yellow
+      - sun shining face elderly outdoor
+      - bones xray skeleton anatomy
+    sfx_prompt: bright sunshine chime
+  - rank: 1
+    ja_name: 高純度プロテイン
+    caption: 50代以降の筋肉量維持に必須
+    narration: そして第1位、高純度プロテイン。50代以降の筋肉維持に決定的に重要で、医者は自分の親や配偶者に必ず飲ませている、本命中の本命です。
+    stock_queries:
+      - protein powder scoop close up
+      - elderly person exercising strength
+      - meat eggs protein meal japan
+    sfx_prompt: dramatic finale strong chime
+ja:
+  title: '医者が家族にだけ飲ませるサプリ TOP5、1位は意外なアレ #Shorts'
+  description: |
+    医者が患者には勧めず、自分の家族にだけ飲ませているサプリ TOP5。
+    1位は50代以降の筋肉維持に決定的な高純度プロテイン。
+    保険診療では出せない、医者の本音を30秒で。
+    #Shorts #健康 #サプリメント #医者
+  hook_caption: 1位はプロテイン、50代以降の本命

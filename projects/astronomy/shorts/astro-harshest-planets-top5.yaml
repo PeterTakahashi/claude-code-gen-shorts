@@ -1,0 +1,65 @@
+id: astro-harshest-planets-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 太陽系で最も過酷な惑星 TOP5
+  subtitle: ""
+  narration: 人間が一瞬で消し飛ぶ、太陽系で最も過酷な惑星トップ5。
+  duration_sec: 2.5
+  stock_query: planet surface hostile storm space animation
+hook:
+  narration: 地球は奇跡の星です。一歩外に出れば、そこは想像を絶する地獄が広がっています。
+  stock_queries:
+    - earth from space blue planet rotating
+    - violent planet storm clouds space
+    - volcanic lava surface alien planet
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 火星
+    caption: 全球を覆う砂嵐
+    narration: 第5位、火星。気温はマイナス60度ほど、惑星全体を覆う巨大な砂嵐が数か月続くこともあります。
+    stock_queries:
+      - mars surface red desert dust storm
+      - mars rover red planet landscape
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: 海王星
+    caption: 秒速600mの暴風
+    narration: 第4位、海王星。太陽系で最も速い風が吹き、その速度は秒速600メートル近くに達すると言われます。
+    stock_queries:
+      - neptune blue planet space rotating
+      - high speed wind storm clouds blue
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: 木星
+    caption: 押し潰す重力と放射線
+    narration: 第3位、木星。強烈な重力と猛烈な放射線が渦巻き、巨大な嵐、大赤斑が何百年も荒れ続けています。
+    stock_queries:
+      - jupiter great red spot rotating space
+      - jupiter gas giant swirling clouds
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: 水星
+    caption: 灼熱と極寒が同居
+    narration: 第2位、水星。昼は約400度の灼熱、夜はマイナス170度の極寒。同じ星で温度差が600度近くもあります。
+    stock_queries:
+      - mercury planet cratered surface space
+      - sun close up solar flare blazing
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: 金星
+    caption: 90気圧の硫酸地獄
+    narration: そして第1位、金星。表面温度は約460度、気圧は地球の90倍、空からは硫酸の雨が降る、まさに地獄です。
+    stock_queries:
+      - venus planet thick clouds space
+      - thick toxic atmosphere clouds yellow planet
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '太陽系で最も過酷な惑星 TOP5、1位は灼熱の金星 #Shorts'
+  description: |
+    人間が一瞬で消し飛ぶ、太陽系で最も過酷な惑星をランキング形式で解説。
+    火星の砂嵐から金星の硫酸の雨まで、地球がいかに奇跡の星かがわかります。
+    あなたの予想は当たりましたか？
+    #Shorts #宇宙 #惑星 #太陽系 #金星
+  hook_caption: 1位は硫酸の雨が降る金星

@@ -1,0 +1,92 @@
+id: physics-schrodinger-cat
+image_style: photorealistic
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      A photorealistic cinematic 9:16 close-up of a closed wooden box on a dark scientific
+      table at night, soft cold blue lab light, a faint glow leaking from the edge, the
+      visual of "inside this box, the cat is both alive and dead at the same time".
+      Realistic atmospheric photography.
+  - id: p2
+    prompt: |
+      A photorealistic 9:16 vertical historical portrait photo of Austrian theoretical
+      physicist Erwin Schrödinger in 1935 in a dim study, in a dark wool suit, leaning
+      thoughtfully over a notepad, fountain pen in hand, soft golden lamp light, the
+      visual of "in 1935, this man wrote down the strangest thought experiment in
+      physics". Documentary atmospheric photography.
+  - id: p3
+    prompt: |
+      A photorealistic 9:16 vertical cross-section illustration of a sealed steel box on
+      a lab table, inside showing a small live cat on one side, a tiny radioactive sample,
+      a Geiger counter, a hammer and a flask of poison, soft cold scientific light, the
+      visual of "inside: a cat, a radioactive atom, a detector, and a flask of poison".
+      Realistic illustration tone.
+  - id: p4
+    prompt: |
+      A photorealistic 9:16 vertical split-screen image, on the left side the same cat
+      inside the box visibly alive and breathing, on the right side the same cat inside
+      the box visibly dead with the broken flask of poison, a glowing plain English
+      label "50% × 50% — BOTH ARE TRUE UNTIL YOU LOOK", the visual of "until you open
+      it, both states exist at once".
+  - id: p5
+    prompt: |
+      A photorealistic 9:16 vertical infographic-style scientific diagram on dark navy
+      background, a clean modern data visualization of a quantum wavefunction with
+      two overlapping wave shapes — one labeled "ALIVE" and one labeled "DEAD" — and
+      a single yellow tagline "SUPERPOSITION = SUM OF ALL POSSIBLE STATES" in plain
+      English, the visual of "in the quantum world, things can be in many states at
+      once".
+  - id: p6
+    prompt: |
+      A photorealistic 9:16 vertical close-up of a gloved scientist's hand reaching down
+      to open the lid of the wooden box on the lab table, dramatic cold blue light, soft
+      anticipation atmosphere, the visual of "the moment you observe — one reality wins".
+      Realistic atmospheric photography.
+  - id: p7
+    prompt: |
+      A photorealistic 9:16 vertical scientific cinematic view of the same box now open,
+      revealing only one cat — either clearly alive or clearly dead — with the other
+      possibility shown as a fading ghostly silhouette behind it, the visual of
+      "observation collapses the wavefunction".
+  - id: p8
+    prompt: |
+      A photorealistic 9:16 vertical cinematic portrait of a modern quantum computer chip
+      in a clean lab, glowing blue circuitry, a soft floating plain English tagline
+      "SCHRÖDINGER'S CAT POWERS QUANTUM COMPUTERS", the visual of "the same paradox now
+      runs every quantum computer on Earth". Realistic atmospheric photography.
+
+ja:
+  title: 'シュレーディンガーの猫、観測まで生死は同時に存在する #Shorts'
+  description: |
+    1935年、シュレーディンガーが考案した思考実験。箱の中の猫は、観測されるまで生きていると同時に死んでいる。量子の重ね合わせ状態の象徴。今や量子コンピュータの基礎を支えるパラドックスの話を30秒で。
+
+    #Shorts #物理 #量子力学 #シュレーディンガーの猫
+  hook_caption: 観測まで生死は同時に存在する
+  series_brand: 観測まで生死は重なるシュレーディンガーの猫
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: 箱の中に猫がいます。観測するまで、その猫は、生きていると同時に、死んでいます。
+      caption: 観測まで猫は生死同時に存在
+    - panel: p2
+      text: 1935年、オーストリアの物理学者シュレーディンガーが考えた、思考実験です。量子力学の不思議さを、世間に伝えるために作られました。
+      caption: 1935年、シュレーディンガーの思考実験
+    - panel: p3
+      text: 箱の中には、猫、放射性原子、ガイガーカウンター、ハンマー、そして毒の入った瓶があります。
+      caption: 箱に猫・放射性原子・検出器・毒瓶
+    - panel: p4
+      text: 1時間後、原子が崩壊する確率は50%。崩壊すれば、毒瓶が割れ、猫は死にます。崩壊しなければ、猫は生きたままです。
+      caption: 1時間後、原子崩壊確率50%
+    - panel: p5
+      text: ここがポイントです。量子の世界では、観測されるまで、原子は崩壊した状態と、していない状態の、両方を同時に持ちます。重ね合わせ、と言います。
+      caption: 観測前、原子は崩壊と非崩壊の重ね合わせ
+    - panel: p6
+      text: つまり、観測するまで、その猫も、生と死を同時に持っている、ことになるのです。
+      caption: ゆえに猫も生と死を同時に持つ
+    - panel: p7
+      text: 蓋を開けて観測した瞬間、重ね合わせは消え、生か死、どちらか1つの結果に確定します。
+      caption: 観測の瞬間、生か死に確定
+    - panel: p8
+      text: この奇妙な重ね合わせは、いま、量子コンピュータの計算原理として、実際にチップの中で使われています。
+      caption: 重ね合わせは量子コンピュータで実用化済

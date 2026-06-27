@@ -1,0 +1,84 @@
+id: menslove-conversation-attract-tips
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/mens_love/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 会話で女性を惹きつけるコツ TOP5
+  subtitle: ''
+  narration: 会話で女性を自然に惹きつける、男のコツトップ5。
+  duration_sec: 2.5
+  clip: stock/menslove-conversation-attract-tips/title/v_00_pexels_7423562.mp4
+entries:
+- rank: 5
+  ja_name: 笑顔で相づちを打つ
+  en_name: ''
+  caption: 相づちで安心感を作る
+  narration: 第5位、笑顔で相づちを打つこと。うなずきながら聞いてくれる男性には、女性が安心して話しやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-conversation-attract-tips/rank5__q0/v_00_pexels_8132376.mp4
+  clips:
+  - stock/menslove-conversation-attract-tips/rank5__q0/v_00_pexels_8132376.mp4
+  - stock/menslove-conversation-attract-tips/rank5__q1/v_00_pexels_8538219.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: 相手の言葉を広げる
+  en_name: ''
+  caption: 質問で会話を広げる
+  narration: 第4位、相手の言葉を広げること。話を奪わず、それでどうなったのと興味を返す男性は、一緒にいて楽しいと感じてもらいやすいです。
+  duration_sec: 5.5
+  clip: stock/menslove-conversation-attract-tips/rank4__q0/v_00_pexels_7735488.mp4
+  clips:
+  - stock/menslove-conversation-attract-tips/rank4__q0/v_00_pexels_7735488.mp4
+  - stock/menslove-conversation-attract-tips/rank4__q1/v_00_pexels_6327636.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 3
+  ja_name: 名前で呼びかける
+  en_name: ''
+  caption: 名前を呼ぶと距離が縮む
+  narration: 第3位、さりげなく名前で呼びかけること。会話の中で名前を入れると、特別感が生まれ、距離が縮まりやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-conversation-attract-tips/rank3__q0/v_00_pexels_9056752.mp4
+  clips:
+  - stock/menslove-conversation-attract-tips/rank3__q0/v_00_pexels_9056752.mp4
+  - stock/menslove-conversation-attract-tips/rank3__q1/v_00_pexels_9810153.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 2
+  ja_name: 結論を急がない
+  en_name: ''
+  caption: 否定せず最後まで聞く
+  narration: 第2位、結論を急がず最後まで聞くこと。途中で否定せず受け止めてくれる男性は、本音を話せる相手として信頼されやすいです。
+  duration_sec: 5.5
+  clip: stock/menslove-conversation-attract-tips/rank2__q0/v_00_pexels_8135155.mp4
+  clips:
+  - stock/menslove-conversation-attract-tips/rank2__q0/v_00_pexels_8135155.mp4
+  - stock/menslove-conversation-attract-tips/rank2__q1/v_00_pexels_5734979.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 1
+  ja_name: 自分のことも素直に話す
+  en_name: ''
+  caption: 弱さも見せられる人
+  narration: そして第1位、自分のことも素直に話すこと。質問ばかりでなく、失敗談や本音も見せられる男性に、女性は心を開きやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-conversation-attract-tips/rank1__q0/v_00_pexels_8907405.mp4
+  clips:
+  - stock/menslove-conversation-attract-tips/rank1__q0/v_00_pexels_8907405.mp4
+  - stock/menslove-conversation-attract-tips/rank1__q1/v_00_pexels_6975632.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 話が上手いより、話しやすい男がモテると言われています。今日から使える、会話のコツを集めました。
+  duration_sec: 4.0
+  clips:
+  - stock/menslove-conversation-attract-tips/hook_q0/v_00_pexels_8836389.mp4
+  - stock/menslove-conversation-attract-tips/hook_q1/v_00_pexels_9761521.mp4
+  - stock/menslove-conversation-attract-tips/hook_q2/v_00_pexels_6339820.mp4

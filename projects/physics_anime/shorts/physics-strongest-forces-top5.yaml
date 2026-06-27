@@ -1,0 +1,65 @@
+id: physics-strongest-forces-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 自然界で最強の力 TOP5
+  subtitle: ""
+  narration: この世界を支える、最強の力ランキング、トップ5。
+  duration_sec: 2.5
+  stock_query: powerful energy force field abstract cinematic
+hook:
+  narration: この宇宙は、たった数種類の力で動いています。どの力が一番強いか、知っていますか。
+  stock_queries:
+    - lightning electricity arc dark background
+    - magnetic field iron filings macro
+    - particle collision energy burst abstract
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 重力
+    caption: 一番弱いのに宇宙を支配
+    narration: 第5位、重力。四つの力の中で最も弱いのに、星や銀河をまとめ上げる宇宙規模の力です。
+    stock_queries:
+      - planet orbit gravity space animation
+      - apple falling slow motion
+    sfx_prompt: soft low chime
+  - rank: 4
+    ja_name: 弱い力
+    caption: 放射線を生む力
+    narration: 第4位、弱い力。原子核の中で働き、放射性崩壊を引き起こす、ごく短い距離だけの力です。
+    stock_queries:
+      - radioactive decay particle animation
+      - glowing atom nucleus abstract
+    sfx_prompt: airy shimmer chime
+  - rank: 3
+    ja_name: 電磁気力
+    caption: 光も電気もこの力
+    narration: 第3位、電磁気力。電気も磁石も光も、すべてこの力。重力よりはるかに強く働きます。
+    stock_queries:
+      - electricity spark plasma macro
+      - magnet attracting metal filings
+    sfx_prompt: crackling electric zap
+  - rank: 2
+    ja_name: 核力
+    caption: 原子核をつなぎ止める
+    narration: 第2位、核力。電気の反発を押さえ込み、陽子と中性子を原子核に固く結びつけています。
+    stock_queries:
+      - atomic nucleus protons neutrons model
+      - glowing energy bonds connecting spheres
+    sfx_prompt: deep resonant hum
+  - rank: 1
+    ja_name: 強い力
+    caption: 自然界で最強の力
+    narration: そして第1位、強い力。クォークを糊のように結びつける、自然界で最も強い、文字どおり最強の力です。
+    stock_queries:
+      - quarks gluons particle physics animation
+      - intense energy core glowing burst
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '自然界で最強の力 TOP5、1位はクォークを結ぶ力… #Shorts'
+  description: |
+    この宇宙を支える基本的な力 TOP5。
+    1位はクォークを結びつける「強い力」。
+    重力が一番弱いって知ってましたか？
+    #Shorts #物理 #素粒子 #science #ランキング
+  hook_caption: 1位は宇宙で最も強い力

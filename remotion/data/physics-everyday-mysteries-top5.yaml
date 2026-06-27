@@ -1,0 +1,84 @@
+id: physics-everyday-mysteries-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/physics_anime/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 身近な物理の不思議 TOP5
+  subtitle: ''
+  narration: 身の回りに隠れた物理の不思議、トップ5。
+  duration_sec: 2.5
+  clip: stock/physics-everyday-mysteries-top5/title/v_envato_e64a873e.mp4
+entries:
+- rank: 5
+  ja_name: 氷が水に浮く
+  en_name: ''
+  caption: 凍ると軽くなる
+  narration: 第5位、氷が水に浮く。水は凍ると体積が増えて軽くなるため、多くの物質と違い固体が液体に浮きます。
+  duration_sec: 5.5
+  clip: stock/physics-everyday-mysteries-top5/rank5__q0/v_envato_5e6ef6ff.mp4
+  clips:
+  - stock/physics-everyday-mysteries-top5/rank5__q0/v_envato_5e6ef6ff.mp4
+  - stock/physics-everyday-mysteries-top5/rank5__q1/v_envato_3e52768c.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: 回転が速くなる
+  en_name: ''
+  caption: 角運動量の保存
+  narration: 第4位、スケーターが腕を縮めると回転が速くなる現象。角運動量が保たれるため、半径を小さくすると速く回ります。
+  duration_sec: 5.5
+  clip: stock/physics-everyday-mysteries-top5/rank4__q0/v_envato_2b0c85df.mp4
+  clips:
+  - stock/physics-everyday-mysteries-top5/rank4__q0/v_envato_2b0c85df.mp4
+  - stock/physics-everyday-mysteries-top5/rank4__q1/v_envato_2ee3e1a5.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: rising whir chime
+- rank: 3
+  ja_name: 高い山では低温で沸騰
+  en_name: ''
+  caption: 気圧が下がると沸点も下がる
+  narration: 第3位、高い山では水が低い温度で沸騰します。気圧が下がると沸点も下がるからです。
+  duration_sec: 5.5
+  clip: stock/physics-everyday-mysteries-top5/rank3__q0/v_envato_b20c6fa4.mp4
+  clips:
+  - stock/physics-everyday-mysteries-top5/rank3__q0/v_envato_b20c6fa4.mp4
+  - stock/physics-everyday-mysteries-top5/rank3__q1/v_envato_17bd9be5.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: bubbling soft tone
+- rank: 2
+  ja_name: 電子レンジ
+  en_name: ''
+  caption: 水分子を揺さぶる
+  narration: 第2位、電子レンジ。マイクロ波が水の分子を激しく振動させ、その摩擦で食品が内側から温まります。
+  duration_sec: 5.5
+  clip: stock/physics-everyday-mysteries-top5/rank2__q0/v_envato_ea0e2050.mp4
+  clips:
+  - stock/physics-everyday-mysteries-top5/rank2__q0/v_envato_ea0e2050.mp4
+  - stock/physics-everyday-mysteries-top5/rank2__q1/v_envato_db02c665.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: warm electric hum
+- rank: 1
+  ja_name: 雷は光が先、音が後
+  en_name: ''
+  caption: 光と音の速さの差
+  narration: そして第1位、雷は光ってから音が遅れて届きます。光は音よりはるかに速いため、距離が離れるほどズレが大きくなります。
+  duration_sec: 5.5
+  clip: stock/physics-everyday-mysteries-top5/rank1__q0/v_envato_09678851.mp4
+  clips:
+  - stock/physics-everyday-mysteries-top5/rank1__q0/v_envato_09678851.mp4
+  - stock/physics-everyday-mysteries-top5/rank1__q1/v_envato_91175d5a.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 当たり前すぎて気づかないけれど、私たちの周りは不思議な物理であふれています。
+  duration_sec: 4.0
+  clips:
+  - stock/physics-everyday-mysteries-top5/hook_q0/v_envato_f448f744.mp4
+  - stock/physics-everyday-mysteries-top5/hook_q1/v_envato_316d4ad4.mp4
+  - stock/physics-everyday-mysteries-top5/hook_q2/v_envato_3500f699.mp4

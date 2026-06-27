@@ -1,0 +1,89 @@
+id: animals-humpback-song
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a massive humpback whale singing
+      underwater in deep blue ocean, the whale floating motionless head-down vertically,
+      glowing sound-wave ripples emanating from its head spreading across the dark sea, a
+      tiny human diver in silhouette far below for scale, the visual of "the loudest song
+      on Earth, echoing thousands of kilometers".
+  - id: p2
+    prompt: |
+      A 9:16 vertical anime/webtoon style infographic-style panel on dark navy underwater
+      background, a clean modern data visualization showing a whale silhouette with a
+      sound-wave radiating outward, and three large data points reading "188 dB", "10,000
+      KM RANGE", "30 MIN SONG LENGTH" in plain English, the visual of "a single song can
+      travel ten thousand kilometers and last half an hour".
+  - id: p3
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of an underwater Pacific scene at
+      mating season, three male humpback whales floating head-down singing in formation,
+      glowing sound waves intertwining between them, the visual of "all the males in the
+      ocean sing the exact same song this year".
+  - id: p4
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a marine researcher in a small
+      boat at sea, headphones on, looking at a laptop showing a spectrogram of a whale
+      song, faint sound-wave glows underneath the boat, the visual of "scientists have
+      recorded the song changing every year, all males adopting the new version".
+  - id: p5
+    prompt: |
+      A 9:16 vertical anime/webtoon style world-map style panel, a stylized map of the
+      Southern Hemisphere with Australia, New Zealand, Polynesia and South America
+      visible, a glowing yellow arrow showing the song wave traveling east across the
+      ocean from Australia all the way to French Polynesia and then to Ecuador, plain
+      English label "SONG MIGRATES EAST ACROSS THE PACIFIC". The visual of "the song
+      spreads from population to population".
+  - id: p6
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of two separate ocean regions shown
+      side-by-side, the left labeled "AUSTRALIA 2003" and the right labeled "POLYNESIA
+      2005", both showing identical sound-wave patterns above whales, the visual of "the
+      same song appears two years later, six thousand kilometers away".
+  - id: p7
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a humpback whale calf swimming
+      beside a singing adult male in soft blue ocean, the calf's small ear cocked toward
+      the singer, the visual of "the next generation learns the song from the adults".
+  - id: p8
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a vast Pacific seascape at golden
+      sunset with two distant humpbacks breaching, soft floating tagline "OCEAN-WIDE
+      CULTURE" in plain English, the visual of "the only known non-human animal with
+      cross-ocean musical culture". Wide cinematic shot.
+
+ja:
+  title: 'ザトウクジラの歌は、海を超えて毎年世界中に広がる #Shorts'
+  description: |
+    ザトウクジラのオスは、毎年新しい歌を覚え、太平洋を1万キロ越えて他の集団へ伝えていく。同じ年に世界中のオスが同じメロディを歌い、翌年新版に塗り替わる。地球で人間以外に「文化」を持つ、唯一の動物の話を30秒で。
+
+    #Shorts #動物雑学 #ザトウクジラ #生き物
+  hook_caption: ザトウクジラの歌は1万キロ伝わる
+  series_brand: ザトウクジラの海を超える歌
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: ザトウクジラのオスは、地球で一番大きな声で歌う動物です。
+      caption: ザトウクジラのオスは地球最大の歌い手
+    - panel: p2
+      text: その鳴き声は188デシベル、1曲は30分にもなり、海の中を1万キロ伝わります。
+      caption: 188デシベル、30分、1万キロ届く歌
+    - panel: p3
+      text: そしてここが不思議です。同じ年、同じ海にいるオスは、全員、全く同じメロディを歌うのです。
+      caption: 同年同海のオスは全員同じ歌を歌う
+    - panel: p4
+      text: しかも、その歌は毎年少しずつ変化します。研究者が録音を比べると、新しい節が群れ全員に広がっていく様子が、克明に記録されています。
+      caption: 毎年新しい節が群れ全員に広がる
+    - panel: p5
+      text: さらに驚くのは、ある集団の歌が翌年、何千キロも離れた別の集団に伝わることです。
+      caption: 歌が翌年、別集団に伝わる
+    - panel: p6
+      text: オーストラリアで生まれたヒット曲が、2年後に約6000キロ離れたポリネシアで、そっくりそのまま歌われていた、という観測もあります。
+      caption: オーストラリア発の歌が2年後ポリネシアで
+    - panel: p7
+      text: 子クジラは、それを大人の歌から学び、覚えていきます。完全な、聴覚学習です。
+      caption: 子クジラは大人の歌を聴き覚える
+    - panel: p8
+      text: 海を超えて流行が広がる「文化」を持つ動物は、人間以外でザトウクジラだけ、と言われています。
+      caption: 海を超える「文化」を持つのは人とザトウクジラ

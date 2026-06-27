@@ -1,0 +1,65 @@
+id: animals-smartest-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 知能が高い動物 TOP5
+  subtitle: ""
+  narration: 人間に迫る知能を持つ、賢い動物トップ5。
+  duration_sec: 2.5
+  stock_query: chimpanzee looking thinking close up face
+hook:
+  narration: 道具を使い、仲間の名前を呼び、鏡に映る自分を理解する。人間だけのものだと思っていた知能を、彼らも持っています。
+  stock_queries:
+    - chimpanzee using stick tool termite mound
+    - dolphin jumping ocean intelligent
+    - crow holding tool in beak closeup
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: カラス
+    caption: 道具を作り未来を計画する
+    narration: 第5位、カラス。針金を曲げてフックを作り、エサを釣り上げます。未来を予測して食べ物を隠すとも言われています。
+    stock_queries:
+      - crow bending wire tool problem solving
+      - crow eating walnut on road closeup
+    sfx_prompt: sharp crow caw, clever clicking chime
+  - rank: 4
+    ja_name: タコ
+    caption: 無脊椎動物で最高の頭脳
+    narration: 第4位、タコ。ビンのフタを内側から開け、ココナッツの殻を持ち運んで隠れ家にします。無脊椎動物では飛び抜けた知能の持ち主です。
+    stock_queries:
+      - octopus opening jar underwater
+      - octopus crawling carrying shell reef
+    sfx_prompt: bubbly underwater pop, curious water swirl
+  - rank: 3
+    ja_name: ゾウ
+    caption: 仲間の死を悼む心を持つ
+    narration: 第3位、ゾウ。鏡に映る自分を理解し、死んだ仲間の骨の前で立ち止まり、悼むような行動を見せます。
+    stock_queries:
+      - elephant herd walking savanna closeup
+      - elephant touching with trunk closeup
+    sfx_prompt: deep elephant trumpet, warm resonant tone
+  - rank: 2
+    ja_name: イルカ
+    caption: 名前で呼び合う海の知性
+    narration: 第2位、イルカ。一頭ごとに固有の鳴き声、いわば名前を持ち、仲間を名前で呼び合うと言われています。
+    stock_queries:
+      - dolphin swimming pod underwater
+      - dolphin leaping out of water slow motion
+    sfx_prompt: dolphin clicks and whistles, playful splash
+  - rank: 1
+    ja_name: チンパンジー
+    caption: 人間に最も近い天才
+    narration: そして第1位、チンパンジー。道具を使い、簡単な手話を覚え、瞬間記憶では人間を上回ることもある、人間に最も近い知性です。
+    stock_queries:
+      - chimpanzee using stick to get food
+      - chimpanzee face thinking closeup
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '知能が高い動物 TOP5、1位はチンパンジー #Shorts'
+  description: |
+    人間に迫る知能を持つ賢い動物 TOP5。
+    1位は人間に最も近いチンパンジー。
+    道具を使い、名前で呼び合い、自分を理解する動物たち。
+    #Shorts #動物 #雑学 #知能 #ランキング
+  hook_caption: 1位はチンパンジー

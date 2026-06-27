@@ -1,0 +1,93 @@
+id: jp-hyaku-en-shop
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a bright modern Tokyo 100-yen-shop
+      entrance, a "DAISO" storefront in plain English signage, a young Western female tourist
+      with a backpack stepping inside wide-eyed, a small "100 YEN ≈ $0.65" caption icon
+      floating in the corner, the visual of "the foreigner's holy land of cheap quality".
+      Mid-shot.
+  - id: p2
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of an aisle inside the Japanese 100-yen
+      shop, neat rows of perfectly arranged products — small kitchen tools, stationery,
+      ceramic plates, gardening kits — all priced "¥110" in plain English numbers, bright
+      white shelving, the visual of "thirty thousand items, almost all one hundred yen flat".
+      Wide aisle shot.
+  - id: p3
+    prompt: |
+      A 9:16 vertical anime/webtoon style close-up of the Western tourist's hands holding a
+      small high-quality ceramic cup with a clean Japanese design, the price sticker
+      reading "¥110" visible on the bottom, soft white shop light, the visual of "the
+      design and quality of a hundred-yen cup". Close-up.
+  - id: p4
+    prompt: |
+      A 9:16 vertical anime/webtoon style infographic-style panel on dark navy background,
+      a clean modern data visualization showing four chibi shop logos labeled "DAISO",
+      "SERIA", "CAN★DO", "WATTS" with bar graphs behind each labeled "5,000+ STORES",
+      "2,000+ STORES", "1,000+ STORES", "1,300+ STORES" in plain English, a small
+      yellow tagline "100 YEN ECONOMY". The visual of "four chains, almost ten thousand
+      stores across Japan".
+  - id: p5
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a cheerful Western tourist couple
+      inside the shop pushing a shopping basket overflowing with kitchen tools, cute
+      stationery, ceramic plates, traditional Japanese tea cups, both grinning, the
+      visual of "a basket of thirty items costs less than one café meal in their country".
+      Mid-shot.
+  - id: p6
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of the back-room behind a Daiso shop
+      in Japan, a Japanese product designer in a modern office reviewing prototype plastic
+      and metal kitchen tools on a clean white desk, a chart on the wall reading
+      "QUALITY × ¥110" in plain English, the visual of "an army of full-time designers,
+      all designing for one hundred yen". Mid-shot.
+  - id: p7
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of the Western tourist at her hotel
+      that night, laying out 20 small Japanese 100-yen-shop products neatly on the bed,
+      filming them for a YouTube video on her phone, "JAPAN 100 YEN HAUL" written in
+      plain English on her laptop, the visual of "the foreigner Youtube haul phenomenon".
+      Mid-shot.
+  - id: p8
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a quiet evening Tokyo street, the
+      same tourist walking away from the 100-yen shop holding a bag full of small purchases,
+      content smile, a small floating tagline "ONE COIN, REAL QUALITY", the visual of
+      "the 100-yen shop is Japan's quiet design diplomacy". Wide cinematic shot.
+
+ja:
+  title: '日本の100円ショップは外国人観光客の聖地 #Shorts'
+  description: |
+    日本の100円ショップはダイソー・セリア・キャンドゥ・ワッツの4社で全国1万店超、品質と種類で世界中の観光客が衝撃を受ける。デザイナーが何人もついて110円のために本気を出す、世界唯一の100円経済を30秒で。
+
+    #Shorts #日本礼賛 #100円ショップ #ダイソー #日本の文化
+  hook_caption: 100円ショップは外国人の聖地
+  series_brand: 100円経済、世界が驚く
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: いま、日本の100円ショップが、外国人観光客の聖地になっています。「100円でこの品質はあり得ない」と、世界中で話題になっているからです。
+      caption: 100円ショップが世界中で話題に
+    - panel: p2
+      text: 各店舗には、約3万点の商品が並んでいます。キッチン用品、文具、食器、園芸用品まで、ほぼ全て税込110円の均一価格です。
+      caption: 約3万点、ほぼ全て税込110円
+    - panel: p3
+      text: 海外の観光客がまず驚くのは、品質です。同じ価格帯の海外製品とは、明らかに作りが違うからです。
+      caption: 同じ価格帯の海外製品と作りが違う
+    - panel: p4
+      text: 日本にはダイソー、セリア、キャンドゥ、ワッツの4社があり、合わせて全国に1万店舗近くが展開されています。
+      caption: 4社で全国約1万店舗
+    - panel: p5
+      text: 観光客は、両手いっぱいに30点買っても、現地のカフェ1食分にもなりません。
+      caption: 30点買ってもカフェ1食分以下
+    - panel: p6
+      text: 種明かしは、専門デザイナーの存在です。各社は何百人もの社員デザイナーを雇い、110円のために本気で設計しています。
+      caption: 何百人もの社員デザイナーが110円に本気
+    - panel: p7
+      text: そして観光客は、ホテルに戻ってから、購入品をYouTubeで紹介します。「日本100円ショップ・購入品まとめ」は、もはや定番ジャンルです。
+      caption: 「日本100円ショップ購入品」が定番ジャンルに
+    - panel: p8
+      text: 1コインで本物の品質。100円ショップは、日本の静かなデザイン外交になっていたのです。
+      caption: 1コインで本物の品質、日本のデザイン外交

@@ -1,0 +1,72 @@
+id: jobs-connect-the-dots
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      A 9:16 vertical anime/webtoon illustration of a 19-year-old Steve Jobs in 1973,
+      barefoot and shaggy-haired in a worn sweater, quietly slipping into the back of a
+      university calligraphy classroom at Reed College, watching with fascination as an
+      instructor writes elegant letterforms on a chalkboard. Warm autumn light through
+      tall windows, 1970s Oregon college interior. Cinematic, contemplative mood.
+  - id: p2
+    prompt: |
+      A 9:16 vertical anime/webtoon close-up of young Steve Jobs leaning over a desk,
+      eyes shining with wonder, studying beautifully hand-lettered calligraphy samples —
+      serif and sans-serif letterforms, varying spacing between letters. Sheets of elegant
+      typography spread before him. Soft golden light, sense of quiet awe.
+  - id: p3
+    prompt: |
+      A 9:16 vertical anime/webtoon illustration of young Steve Jobs walking alone across
+      a grey autumn campus, hands in pockets, a slightly lost and doubtful expression,
+      fallen leaves around him. The mood suggests something learned but seemingly without
+      any practical purpose. Muted overcast palette.
+  - id: p4
+    prompt: |
+      A 9:16 vertical anime/webtoon illustration of Steve Jobs ten years older, in the
+      early 1980s, sitting intently in front of an early personal computer prototype in a
+      Cupertino design lab, a sudden look of revelation on his face as memories return.
+      Sketches of fonts and screen layouts pinned on the wall. Cinematic blue-and-amber lighting.
+  - id: p5
+    prompt: |
+      A 9:16 vertical anime/webtoon illustration of an early-1980s personal computer screen
+      glowing with multiple beautiful typefaces and elegantly spaced text, Steve Jobs's hands
+      at the keyboard, his face lit by the screen with proud satisfaction. The first computer
+      with beautiful typography. Warm, triumphant glow.
+  - id: p6
+    prompt: |
+      A 9:16 vertical anime/webtoon illustration of an older, reflective Steve Jobs in a black
+      turtleneck, standing alone and looking back over his shoulder as countless glowing dots
+      connect into a single bright line stretching across a dark, starlit background. Symbolic,
+      serene, cinematic. A sense of a life understood in hindsight.
+ja:
+  title: 'ジョブズが中退後に潜り込んだ「役に立たない授業」 #Shorts'
+  description: |
+    大学を中退したスティーブ・ジョブズが、なぜか潜り込み続けた一つの授業。
+    それが10年後、世界を変えるコンピュータを生んだ——「点と点」の物語。
+    （ナレーション音声: ローカル Irodori-TTS / VoiceDesign 男性声）
+
+    #Shorts #スティーブジョブズ #Apple #人物伝 #点と点
+  hook_caption: 中退後に潜り込んだ「役に立たない授業」
+  series_brand: スティーブ・ジョブズ伝
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: 19歳のジョブズは、大学を中退した後も、なぜか「カリグラフィー」の授業に潜り込んでいました。
+      caption: 中退後、書道の授業に潜り込む19歳
+    - panel: p2
+      text: セリフ体とサンセリフ体、文字と文字の間隔。何が美しい活字を美しくするのか——彼は夢中になりました。😊
+      caption: 美しい活字に夢中になった
+    - panel: p3
+      text: 正直、これが将来、何かの役に立つなんて、まるで思えませんでした。
+      caption: 役に立つとは思えなかった
+    - panel: p4
+      text: ところが、その10年後。世界初のマッキントッシュを設計していたとき、すべてが甦ったんです。
+      caption: 10年後、初代Macを設計していた時
+      speed: 1.8   # 興奮の転換点 — 早口に
+    - panel: p5
+      text: あの授業で学んだ美しいフォントを、すべて詰め込みました。Macは、美しいタイポグラフィを持つ、最初のコンピュータになったんです。
+      caption: Macは美しい文字を持つ最初のPCに
+      speed: 1.6   # 高揚が続く payoff
+    - panel: p6
+      text: 未来を見て、点と点をつなぐことはできない。できるのは、過去を振り返ってつなぐことだけ。だから、いつか点が線になると信じるしかないんです。
+      caption: 「点と点は、後からつながると信じるしかない」

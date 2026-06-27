@@ -1,0 +1,90 @@
+id: physics-vacuum-1sec
+image_style: photorealistic
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      A photorealistic 9:16 vertical cinematic view of deep space near Earth orbit, the
+      curvature of Earth far below, a single astronaut figure in a spacesuit visible in
+      the foreground, a small floating plain English tagline "WHAT IF YOU LOSE YOUR
+      SUIT FOR ONE SECOND?", the visual of "what really happens in one second of
+      vacuum". Real astrophotography style.
+  - id: p2
+    prompt: |
+      A photorealistic 9:16 vertical infographic-style scientific diagram on dark navy
+      background, clean modern data visualization showing three labels in plain English
+      "0 SECONDS: SUIT LOST", "1 SECOND: SALIVA BOILS ON YOUR TONGUE", "5 SECONDS:
+      LUNGS COLLAPSE", the visual of "the timeline of human vacuum exposure".
+  - id: p3
+    prompt: |
+      A photorealistic 9:16 vertical close-up view of a human tongue and mouth diagram
+      with small bubbles forming on the surface labeled in plain English "EBULLISM —
+      LIQUIDS BOIL AT BODY TEMPERATURE BECAUSE PRESSURE IS ZERO", scientific cinematic
+      tone, the visual of "in vacuum, water on your tongue boils at body temperature".
+  - id: p4
+    prompt: |
+      A photorealistic 9:16 vertical illustration of a human lung anatomy cross-section,
+      a clear plain English label "DON'T HOLD YOUR BREATH — LUNGS WILL RUPTURE", a
+      stylized broken-balloon icon next to it, scientific cinematic tone, the visual
+      of "holding your breath in vacuum kills you faster, not slower".
+  - id: p5
+    prompt: |
+      A photorealistic 9:16 vertical illustration of skin and blood vessels cross-section,
+      a clean plain English label "BLOOD DOES NOT BOIL — VEINS HOLD BACK THE PRESSURE",
+      a small green checkmark icon, the visual of "your blood does not boil — Hollywood
+      lied".
+  - id: p6
+    prompt: |
+      A photorealistic 9:16 vertical infographic-style diagram on dark navy background,
+      a clean stopwatch icon and a stark plain English caption "15 SECONDS = LOSS OF
+      CONSCIOUSNESS", "90 SECONDS = POINT OF NO RETURN", the visual of "you have about
+      15 seconds before you black out — and 90 seconds before you cannot be saved".
+  - id: p7
+    prompt: |
+      A photorealistic 9:16 vertical illustration of a real 1965 NASA vacuum chamber
+      accident scene, a calm modern recreation of an astronaut Jim LeBlanc being pulled
+      back to safety after 14 seconds of vacuum exposure, a clean plain English label
+      "REAL 1965 ACCIDENT — HE SURVIVED INTACT", the visual of "in 1965, NASA proved a
+      vacuum exposure of 14 seconds was survivable".
+  - id: p8
+    prompt: |
+      A photorealistic 9:16 vertical cinematic view of an astronaut floating safely back
+      to a spacecraft hatch, soft Earth glow behind, a small floating plain English
+      tagline "ONE SECOND IS SURVIVABLE — TEN SECONDS, BARELY — TWO MINUTES, NEVER",
+      the visual of "vacuum is deadly — but not the way movies show it". Real
+      astrophotography style.
+
+ja:
+  title: '宇宙空間に1秒だけ放り出されたら、人間はどうなるか #Shorts'
+  description: |
+    宇宙空間に放り出された人間が即死すると思っていませんか？映画の演出は嘘です。1秒なら無傷で生還、15秒で意識消失、90秒で蘇生不可能。1965年NASAの実験事故で証明された、真空が人体に何をするかを30秒で。
+
+    #Shorts #物理 #宇宙 #真空
+  hook_caption: 真空に1秒、人体はどうなる
+  series_brand: 真空に1秒で人体に起きること
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: もし宇宙空間に、宇宙服なしで、1秒だけ放り出されたらどうなるか。映画とは、全く違います。
+      caption: 真空に1秒で何が起きる、映画は嘘
+    - panel: p2
+      text: 0秒：宇宙服が失われる。1秒：舌の上の唾液が、体温で沸騰し始めます。5秒：呼吸を止めていると、肺が破裂します。
+      caption: 1秒で唾液が沸騰、5秒で肺が危険
+    - panel: p3
+      text: なぜ沸騰するか。真空では気圧がゼロ、水は体温の36度でも、簡単に沸騰してしまうからです。
+      caption: 気圧ゼロでは体温36度で水が沸騰
+    - panel: p4
+      text: ここで重要なのは、絶対に息を止めてはいけない、ということ。止めれば、肺が中から破裂します。すぐ吐き出すのが正解です。
+      caption: 息を止めると肺破裂、すぐ吐き出すのが正解
+    - panel: p5
+      text: 一方、血液は沸騰しません。皮膚と血管が、血圧を保ってくれるからです。映画でよくある「体内から沸騰して破裂」は、嘘です。
+      caption: 血液は沸騰しない、映画の演出は嘘
+    - panel: p6
+      text: 意識を失うまでは、約15秒。蘇生できる限界は、90秒です。それを超えると、もう戻れません。
+      caption: 15秒で意識消失、90秒で蘇生不可
+    - panel: p7
+      text: 1965年、NASAの真空チェンバー実験で、技術者ジム・ルブランがスーツの不具合で、約14秒間、真空にさらされました。後遺症は、ありませんでした。
+      caption: 1965年NASAの実験、14秒で後遺症なし
+    - panel: p8
+      text: 真空は、確かに恐ろしい場所です。しかし即死ではありません。「映画の演出」と「物理の現実」は、ぜんぜん違うものでした。
+      caption: 真空は即死ではない、映画とは違う

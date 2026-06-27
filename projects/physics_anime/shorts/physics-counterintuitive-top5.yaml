@@ -1,0 +1,65 @@
+id: physics-counterintuitive-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 直感に反する物理現象 TOP5
+  subtitle: ""
+  narration: 常識では信じられない、直感に反する物理現象、トップ5。
+  duration_sec: 2.5
+  stock_query: optical illusion swirl abstract cinematic
+hook:
+  narration: 物理の世界には、私たちの直感がまったく通じない現象があります。最後まで見ると頭がくらくらします。
+  stock_queries:
+    - double slit light interference pattern
+    - quantum particles glowing abstract
+    - feather falling slow motion dark
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 真空での落下
+    caption: 羽と鉄球が同時に落ちる
+    narration: 第5位、真空での落下。空気がなければ、羽根と鉄球はまったく同じ速さで落ちます。実験でも確かめられています。
+    stock_queries:
+      - feather and ball falling vacuum chamber
+      - slow motion drop comparison dark background
+    sfx_prompt: soft whoosh chime
+  - rank: 4
+    ja_name: 時間の遅れ
+    caption: 速く動くと時間が遅れる
+    narration: 第4位、時間の遅れ。速く動く時計ほど、時間の進み方が遅くなります。これは実際に観測されています。
+    stock_queries:
+      - clock motion blur speed concept
+      - fast moving light trails dark
+    sfx_prompt: slow warping tone
+  - rank: 3
+    ja_name: 量子トンネル効果
+    caption: 壁をすり抜ける粒子
+    narration: 第3位、量子トンネル効果。本来は越えられない壁を、小さな粒子はある確率ですり抜けてしまいます。
+    stock_queries:
+      - particle passing through barrier animation
+      - glowing dot tunneling wall abstract
+    sfx_prompt: airy shimmer chime
+  - rank: 2
+    ja_name: 量子もつれ
+    caption: 離れても結果が連動
+    narration: 第2位、量子もつれ。離れた二つの粒子が、測定すると必ず相関した結果を示す、不思議なつながりです。
+    stock_queries:
+      - two connected glowing particles space
+      - entangled light beams abstract dark
+    sfx_prompt: ethereal twinkle chime
+  - rank: 1
+    ja_name: 光の二重性
+    caption: 波でもあり粒でもある
+    narration: そして第1位、光の二重性。光は波の性質と粒の性質を併せ持ちます。見る実験によって姿を変えるのです。
+    stock_queries:
+      - double slit experiment wave pattern
+      - light wave particle abstract cinematic
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '直感に反する物理現象 TOP5、1位は光の正体… #Shorts'
+  description: |
+    常識が通じない物理現象 TOP5。
+    1位は波でも粒でもある光の二重性。
+    壁をすり抜ける粒子から時間の遅れまで、30秒で。
+    #Shorts #物理 #量子力学 #science #ランキング
+  hook_caption: 1位は光の不思議な正体

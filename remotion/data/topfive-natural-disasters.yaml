@@ -1,0 +1,72 @@
+id: topfive-natural-disasters
+voice_style_id: 1310138977
+voice_speed: 1.4
+scene_change_sfx: short low rumble transition, deep impact
+title:
+  text: 人類最大の自然災害 TOP5
+  subtitle: ''
+  narration: 人類が経験した最大の自然災害、トップ5。
+  duration_sec: 3.0
+  clip: stock/topfive-natural-disasters/title/v_00_pexels_4196198.mp4
+entries:
+- rank: 5
+  ja_name: タンボラ火山噴火
+  en_name: Tambora 1815
+  caption: インドネシア、世界規模の冷夏を起こす
+  narration: 第5位、1815年のタンボラ火山噴火。インドネシアで噴火し、翌年は世界規模の冷夏を引き起こしました。
+  duration_sec: 5.5
+  clip: stock/topfive-natural-disasters/rank5_tambora-1815/v_00_pexels_35495263.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: deep volcanic rumble, lava explosion
+  value: 1815
+  value_unit: 年
+- rank: 4
+  ja_name: 海原地震
+  en_name: Haiyuan 1920
+  caption: 1920年、中国・寧夏で発生
+  narration: 第4位、1920年の海原地震。中国の寧夏地区で発生し、約20万人が犠牲になりました。
+  duration_sec: 5.5
+  clip: stock/topfive-natural-disasters/rank4_haiyuan-1920/v_00_pexels_4876781.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: earthquake rumble, debris falling
+  value: 20
+  value_unit: 万人
+- rank: 3
+  ja_name: スマトラ沖津波
+  en_name: Indian Ocean Tsunami 2004
+  caption: 2004年、史上最悪の津波
+  narration: 第3位、2004年のスマトラ沖津波。14カ国を襲い、約23万人の命を奪いました。
+  duration_sec: 5.5
+  clip: stock/topfive-natural-disasters/rank3_indian-ocean-tsunami-2004/v_00_pexels_19304192.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: massive wave crashing, water roar
+  value: 23
+  value_unit: 万人
+- rank: 2
+  ja_name: 唐山地震
+  en_name: Tangshan 1976
+  caption: 1976年、中国・河北省
+  narration: 第2位、1976年の唐山地震。中国の河北省で発生し、約24万人が亡くなりました。
+  duration_sec: 5.5
+  clip: stock/topfive-natural-disasters/rank2_tangshan-1976/v_00_pexels_33421811.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: massive earthquake rumble, structural collapse
+  value: 24
+  value_unit: 万人
+- rank: 1
+  ja_name: 陝西地震
+  en_name: Shaanxi 1556
+  caption: 1556年、史上最悪の地震
+  narration: そして第1位、1556年の中国・陝西地震。約83万人が犠牲となった、史上最悪の自然災害です。
+  duration_sec: 5.5
+  clip: stock/topfive-natural-disasters/rank1_shaanxi-1556/v_00_pexels_30768986.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: deep ominous rumble, ancient destruction
+  value: 83
+  value_unit: 万人
+outro:
+  ja_main: 1位は1556年陝西地震
+  ja_sub: 約83万人が犠牲
+  caption: 史上最悪の自然災害
+  narration: 史上最悪の自然災害は、1556年の中国・陝西地震。約83万人が犠牲となりました。
+  duration_sec: 3.0

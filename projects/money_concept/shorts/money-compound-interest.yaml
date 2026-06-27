@@ -1,0 +1,44 @@
+id: money-compound-interest
+composition: concept-explainer
+voice_speed: 1.35
+background: financial stock market charts glowing dark
+scenes:
+  - kind: title
+    title: 複利の力
+    subtitle: お金がお金を生む理由
+    lottie: lottie/concept.json
+    bg_query: rising financial chart numbers dark background
+    narration: 知らないと一生損する、複利の力。アインシュタインが人類最大の発明と呼んだ、お金がお金を生む仕組みを30秒で解説します。
+    caption: 知らないと損する「複利」
+  - kind: diagram
+    header: 利息が利息を生む
+    bg_query: gold coins stacking growing close up dark
+    nodes:
+      - { icon: lucide:piggy-bank, label: 元本 }
+      - { icon: lucide:trending-up, label: 利息 }
+      - { icon: lucide:coins, label: さらに利息 }
+    narration: 単利は元本にだけ利息がつきます。でも複利は、ついた利息にもさらに利息がつく。だから雪だるま式に増えていくんです。
+    caption: 利息にも利息がつく＝雪だるま式
+  - kind: formula
+    header: 複利の公式
+    bg_query: abstract glowing data numbers flowing dark
+    latex: A = P\left(1 + \frac{r}{n}\right)^{nt}
+    note: 元本 P を年利 r で回すほど、時間 t の指数で増えていく
+    narration: 式で見ると一目瞭然。最終的な金額は、時間ティーの指数で効いてきます。つまり、続ける年数が長いほど、爆発的に増えるということです。
+    caption: 時間 t は「指数」で効く
+  - kind: points
+    header: 複利を最大化する3つのコツ
+    bg_query: business person planning finance desk dark
+    items:
+      - { icon: lucide:clock, text: とにかく早く始める }
+      - { icon: lucide:repeat, text: 利益を再投資する }
+      - { icon: lucide:percent, text: 手数料を低く抑える }
+    narration: 複利を活かすコツは三つ。一つ、一日でも早く始める。二つ、配当や利益は使わず再投資する。そして三つ、手数料の安い商品を選ぶ。この三つで、未来の金額は大きく変わります。
+    caption: 早く始める・再投資・低コスト
+ja:
+  title: '複利の力とは？お金がお金を生む仕組みを30秒で #Shorts'
+  description: |
+    アインシュタインが人類最大の発明と呼んだ「複利」。
+    利息に利息がつく雪だるま式の仕組みと、最大化する3つのコツを30秒で。
+    #Shorts #お金 #投資 #複利 #資産運用
+  hook_caption: 知らないと損する「複利」

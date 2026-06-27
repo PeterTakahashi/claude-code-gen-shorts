@@ -1,0 +1,84 @@
+id: sports-olympic-moments-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/sports_legends/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: オリンピック伝説の名場面 TOP5
+  subtitle: ''
+  narration: オリンピックが生んだ、伝説の名場面トップ5。
+  duration_sec: 2.5
+  clip: stock/sports-olympic-moments-top5/title/v_00_pexels_28283793.mp4
+entries:
+- rank: 5
+  ja_name: デレク・レドモンド
+  en_name: ''
+  caption: 父と歩んだゴール
+  narration: 第5位、1992年バルセロナのデレク・レドモンド。レース中に肉離れで倒れながら、駆けつけた父に支えられ、最後まで歩いてゴールしました。
+  duration_sec: 5.5
+  clip: stock/sports-olympic-moments-top5/rank5__q0/v_envato_d86831a2.mp4
+  clips:
+  - stock/sports-olympic-moments-top5/rank5__q0/v_envato_d86831a2.mp4
+  - stock/sports-olympic-moments-top5/rank5__q1/v_envato_97b25800.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft emotional chime
+- rank: 4
+  ja_name: ケリー・ストラグ
+  en_name: ''
+  caption: 片足で跳んだ金
+  narration: 第4位、1996年アトランタのケリー・ストラグ。足首を負傷しながら跳馬を片足で着地し、アメリカ体操団体に金メダルをもたらしました。
+  duration_sec: 5.5
+  clip: stock/sports-olympic-moments-top5/rank4__q0/v_00_pexels_6573041.mp4
+  clips:
+  - stock/sports-olympic-moments-top5/rank4__q0/v_00_pexels_6573041.mp4
+  - stock/sports-olympic-moments-top5/rank4__q1/v_envato_e1b07362.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 3
+  ja_name: ナディア・コマネチ
+  en_name: ''
+  caption: 史上初の10点満点
+  narration: 第3位、1976年モントリオールのナディア・コマネチ。14歳で五輪体操史上初の10点満点を出し、電光掲示板は1点台までしか表示できませんでした。
+  duration_sec: 5.5
+  clip: stock/sports-olympic-moments-top5/rank3__q0/v_00_pexels_6573043.mp4
+  clips:
+  - stock/sports-olympic-moments-top5/rank3__q0/v_00_pexels_6573043.mp4
+  - stock/sports-olympic-moments-top5/rank3__q1/v_envato_ddb266c2.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 2
+  ja_name: マイケル・フェルプス
+  en_name: ''
+  caption: 1大会で金8個
+  narration: 第2位、2008年北京のマイケル・フェルプス。一つの大会で史上最多となる8個の金メダルを獲得しました。
+  duration_sec: 5.5
+  clip: stock/sports-olympic-moments-top5/rank2__q0/v_envato_59292305.mp4
+  clips:
+  - stock/sports-olympic-moments-top5/rank2__q0/v_envato_59292305.mp4
+  - stock/sports-olympic-moments-top5/rank2__q1/v_envato_36938472.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 1
+  ja_name: ジェシー・オーエンス
+  en_name: ''
+  caption: 4冠でナチスに挑む
+  narration: そして第1位、1936年ベルリンのジェシー・オーエンス。差別の渦巻くナチス政権下で4つの金メダルを獲得し、スポーツの力を世界に示しました。
+  duration_sec: 5.5
+  clip: stock/sports-olympic-moments-top5/rank1__q0/v_00_pexels_8533122.mp4
+  clips:
+  - stock/sports-olympic-moments-top5/rank1__q0/v_00_pexels_8533122.mp4
+  - stock/sports-olympic-moments-top5/rank1__q1/v_00_pexels_35840967.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 一瞬で世界中が涙した瞬間があります。何十年経っても語り継がれる、オリンピックの名場面トップ5。
+  duration_sec: 4.0
+  clips:
+  - stock/sports-olympic-moments-top5/hook_q0/v_00_pexels_7006552.mp4
+  - stock/sports-olympic-moments-top5/hook_q1/v_00_pexels_7467343.mp4
+  - stock/sports-olympic-moments-top5/hook_q2/v_00_pexels_37937771.mp4

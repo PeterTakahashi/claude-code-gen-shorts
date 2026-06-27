@@ -1,0 +1,84 @@
+id: astro-farthest-objects-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: null
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/astronomy/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 観測史上最も遠い天体 TOP5
+  subtitle: ''
+  narration: 見ているのは大昔の姿、観測史上最も遠い天体トップ5。
+  duration_sec: 2.5
+  clip: stock/astro-farthest-objects-top5/title/v_envato_bca9f488.mp4
+entries:
+- rank: 5
+  ja_name: アンドロメダ銀河
+  en_name: ''
+  caption: 約250万光年先
+  narration: 第5位、アンドロメダ銀河。約250万光年先、肉眼で見える最も遠い天体の一つで、見えるのは250万年前の姿です。
+  duration_sec: 5.5
+  clip: stock/astro-farthest-objects-top5/rank5__q0/v_envato_0a0f0484.mp4
+  clips:
+  - stock/astro-farthest-objects-top5/rank5__q0/v_envato_0a0f0484.mp4
+  - stock/astro-farthest-objects-top5/rank5__q1/v_envato_1082c28f.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: クエーサー 3C 273
+  en_name: ''
+  caption: 約24億光年先
+  narration: 第4位、クエーサー3C273。約24億光年先で輝く、超巨大ブラックホールが放つ、宇宙で最も明るい灯台です。
+  duration_sec: 5.5
+  clip: stock/astro-farthest-objects-top5/rank4_3c-273_q0/v_envato_40b42e3e.mp4
+  clips:
+  - stock/astro-farthest-objects-top5/rank4_3c-273_q0/v_envato_40b42e3e.mp4
+  - stock/astro-farthest-objects-top5/rank4_3c-273_q1/v_envato_3176d9ff.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 3
+  ja_name: 超遠方の銀河団
+  en_name: ''
+  caption: 約100億光年先
+  narration: 第3位、約100億光年先の銀河団。宇宙がまだ若かった頃に放たれた光が、今ようやく地球に届いています。
+  duration_sec: 5.5
+  clip: stock/astro-farthest-objects-top5/rank3__q0/v_envato_5dba0dbd.mp4
+  clips:
+  - stock/astro-farthest-objects-top5/rank3__q0/v_envato_5dba0dbd.mp4
+  - stock/astro-farthest-objects-top5/rank3__q1/v_envato_5bfd761e.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 2
+  ja_name: 銀河 JADES-GS-z13-0
+  en_name: ''
+  caption: 約134億年前の光
+  narration: 第2位、ジェイムズ・ウェッブが捉えた初期銀河。およそ134億年前、宇宙誕生の直後に輝いた光です。
+  duration_sec: 5.5
+  clip: stock/astro-farthest-objects-top5/rank2_jades-gs-z13-0_q0/v_envato_04164d1c.mp4
+  clips:
+  - stock/astro-farthest-objects-top5/rank2_jades-gs-z13-0_q0/v_envato_04164d1c.mp4
+  - stock/astro-farthest-objects-top5/rank2_jades-gs-z13-0_q1/v_envato_bb34633c.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 1
+  ja_name: 宇宙マイクロ波背景放射
+  en_name: ''
+  caption: 約138億年前の光
+  narration: そして第1位、宇宙マイクロ波背景放射。約138億年前、宇宙が初めて透明になった瞬間の、最古の光です。
+  duration_sec: 5.5
+  clip: stock/astro-farthest-objects-top5/rank1__q0/v_envato_899fc622.mp4
+  clips:
+  - stock/astro-farthest-objects-top5/rank1__q0/v_envato_899fc622.mp4
+  - stock/astro-farthest-objects-top5/rank1__q1/v_envato_ddaccdf6.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 遠くを見ることは、過去を見ること。今、私たちが見られる宇宙の果てを旅しましょう。
+  duration_sec: 4.0
+  clips:
+  - stock/astro-farthest-objects-top5/hook_q0/v_envato_e5da1456.mp4
+  - stock/astro-farthest-objects-top5/hook_q1/v_envato_5e1ef4c3.mp4
+  - stock/astro-farthest-objects-top5/hook_q2/v_envato_a596a93d.mp4

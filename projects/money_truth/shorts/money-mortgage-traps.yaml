@@ -1,0 +1,73 @@
+id: money-mortgage-traps
+composition: remotion-toplist
+voice_style_id: 1310138977
+voice_speed: 1.35
+title:
+  text: 住宅ローンで人生詰む TOP5
+  subtitle: ""
+  narration: 住宅ローンで人生が詰む選択、トップ5。
+  duration_sec: 2.5
+  stock_query: japanese family worried bills mortgage
+hook:
+  narration: ボーナス払い込み、35年フルローン。これだけで定年までに完済できる人は、半分以下です。
+  stock_queries:
+    - japanese family house keys handover
+    - mortgage contract signing pen close
+    - bank loan calculator paper
+heygen:
+  avatar_id: a175805a5f02471e819a50dd0e2be452
+  opener_text: 住宅ローンで人生が詰む、トップ5。
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 親族の連帯保証
+    caption: 自分が死んだら親や兄弟に債務が
+    narration: 第5位、親や兄弟を連帯保証人にすること。返済できなくなったとき、家族の人生まで巻き込みます。
+    stock_queries:
+      - japanese family worried meeting house
+      - signing contract concerned multiple people
+      - parents elderly worried document
+    sfx_prompt: tense ambient, heavy mood
+  - rank: 4
+    ja_name: 諸費用込みオーバーローン
+    caption: 売っても残債が残る最頻パターン
+    narration: 第4位、諸費用まで全部借りるオーバーローン。家を売っても残債が残り、自己破産の引き金になります。
+    stock_queries:
+      - house for sale sign suburban
+      - real estate broker handing keys
+      - house construction blueprint money
+    sfx_prompt: dramatic descend chime, money loss
+  - rank: 3
+    ja_name: 変動金利を理解せず選ぶ
+    caption: 1%上がるだけで数百万円増
+    narration: 第3位、変動金利の仕組みを理解せずに選ぶこと。金利が1%上がるだけで、35年で数百万円の返済が増えます。
+    stock_queries:
+      - interest rate chart rising graph
+      - calculator finance close up japan
+      - bank screen interest rate display
+    sfx_prompt: rising graph chime, suspense
+  - rank: 2
+    ja_name: 共働き前提のペアローン
+    caption: 片方が働けなくなった瞬間に破綻
+    narration: 第2位、共働きを前提にしたペアローン。片方が出産・病気・離職で働けなくなった瞬間、返済が破綻します。
+    stock_queries:
+      - japanese woman pregnant home worried
+      - couple discussing finance home stress
+      - mother child home japanese tired
+    sfx_prompt: emotional descending chime
+  - rank: 1
+    ja_name: 35年ボーナス払い込み
+    caption: 定年までに完済できる確率は半分以下
+    narration: そして第1位、35年フルローンに、ボーナス払いまで組み込むこと。これが住宅ローン破綻の、最頻パターンです。
+    stock_queries:
+      - japanese salaryman elderly stressed bills
+      - mortgage statement red ink overdue
+      - empty wallet japan close up
+    sfx_prompt: dramatic finale somber chime
+ja:
+  title: '住宅ローンで人生が詰むパターン TOP5、1位はボーナス払い × 35年 #Shorts'
+  description: |
+    住宅ローン破綻の最頻パターン TOP5。1位は35年フルローン+ボーナス払い。
+    定年までに完済できる確率は半分以下。家を買う前に絶対知るべき5つの罠を30秒で。
+    #Shorts #住宅ローン #お金 #定年
+  hook_caption: 1位は35年ボーナス払い、定年までに完済できない

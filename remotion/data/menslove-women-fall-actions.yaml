@@ -1,0 +1,84 @@
+id: menslove-women-fall-actions
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/mens_love/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 女性が惚れる男の行動 TOP5
+  subtitle: ''
+  narration: 女性が思わず惚れてしまう、男の行動トップ5。
+  duration_sec: 2.5
+  clip: stock/menslove-women-fall-actions/title/v_envato_e12cd1b3.mp4
+entries:
+- rank: 5
+  ja_name: 約束の時間を守る
+  en_name: ''
+  caption: 時間を守る＝信頼の証
+  narration: 第5位、約束の時間を守ること。当たり前のようで、きちんと守れる男性は、女性が安心して信頼しやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-women-fall-actions/rank5__q0/v_envato_5370274e.mp4
+  clips:
+  - stock/menslove-women-fall-actions/rank5__q0/v_envato_5370274e.mp4
+  - stock/menslove-women-fall-actions/rank5__q1/v_envato_5f1fa185.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: さりげない気遣い
+  en_name: ''
+  caption: 自然な気遣いに弱い
+  narration: 第4位、さりげない気遣い。歩く位置を車道側にする、ドアを押さえる。押し付けがましくない優しさに、女性は好印象を持ちやすいです。
+  duration_sec: 5.5
+  clip: stock/menslove-women-fall-actions/rank4__q0/v_envato_0f22c7ef.mp4
+  clips:
+  - stock/menslove-women-fall-actions/rank4__q0/v_envato_0f22c7ef.mp4
+  - stock/menslove-women-fall-actions/rank4__q1/v_envato_8c711545.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 3
+  ja_name: 話をちゃんと聞く
+  en_name: ''
+  caption: 聞き上手はモテる
+  narration: 第3位、話をちゃんと聞くこと。答えを返すより、まず相手の言葉に耳を傾ける男性は、一緒にいて心地よいと感じてもらいやすいです。
+  duration_sec: 5.5
+  clip: stock/menslove-women-fall-actions/rank3__q0/v_envato_f403af88.mp4
+  clips:
+  - stock/menslove-women-fall-actions/rank3__q0/v_envato_f403af88.mp4
+  - stock/menslove-women-fall-actions/rank3__q1/v_envato_cb1d1d69.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 2
+  ja_name: 機嫌が安定している
+  en_name: ''
+  caption: 感情が安定している人
+  narration: 第2位、いつも機嫌が安定していること。気分の浮き沈みが少なく穏やかな男性は、一緒にいて安心できると言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-women-fall-actions/rank2__q0/v_envato_ac0b24b5.mp4
+  clips:
+  - stock/menslove-women-fall-actions/rank2__q0/v_envato_ac0b24b5.mp4
+  - stock/menslove-women-fall-actions/rank2__q1/v_envato_4e9486e9.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 1
+  ja_name: 自分の世界を持っている
+  en_name: ''
+  caption: 夢中になれる何かがある
+  narration: そして第1位、自分の世界を持っていること。仕事でも趣味でも、何かに夢中で打ち込む男性の横顔に、女性は強く惹かれやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-women-fall-actions/rank1__q0/v_envato_8b9e0593.mp4
+  clips:
+  - stock/menslove-women-fall-actions/rank1__q0/v_envato_8b9e0593.mp4
+  - stock/menslove-women-fall-actions/rank1__q1/v_envato_37fe09ad.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 顔やお金よりも、女性は何気ない行動に惹かれると言われています。今日から真似できる、好印象の行動を集めました。
+  duration_sec: 4.0
+  clips:
+  - stock/menslove-women-fall-actions/hook_q0/v_envato_39ea417d.mp4
+  - stock/menslove-women-fall-actions/hook_q1/v_envato_368cc0ce.mp4
+  - stock/menslove-women-fall-actions/hook_q2/v_envato_c448cb00.mp4

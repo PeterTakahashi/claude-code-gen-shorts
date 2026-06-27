@@ -1,0 +1,84 @@
+id: menslove-reliable-man-traits
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/mens_love/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 女性に頼られる男の特徴 TOP5
+  subtitle: ''
+  narration: 女性が思わず頼りたくなる、男の特徴トップ5。
+  duration_sec: 2.5
+  clip: stock/menslove-reliable-man-traits/title/v_00_pexels_5944687.mp4
+entries:
+- rank: 5
+  ja_name: 決断が早い
+  en_name: ''
+  caption: 迷わず決められる
+  narration: 第5位、決断が早いこと。どこで食べるか迷ったとき、さっと決めてくれる男性は、頼もしく感じてもらいやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-reliable-man-traits/rank5__q0/v_00_pexels_10149177.mp4
+  clips:
+  - stock/menslove-reliable-man-traits/rank5__q0/v_00_pexels_10149177.mp4
+  - stock/menslove-reliable-man-traits/rank5__q1/v_00_pexels_5102427.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: 約束を必ず守る
+  en_name: ''
+  caption: 言ったことを守る
+  narration: 第4位、約束を必ず守ること。小さな約束も守り続ける男性は、信頼の積み重ねで頼れる存在になりやすいです。
+  duration_sec: 5.5
+  clip: stock/menslove-reliable-man-traits/rank4__q0/v_00_pexels_6648429.mp4
+  clips:
+  - stock/menslove-reliable-man-traits/rank4__q0/v_00_pexels_6648429.mp4
+  - stock/menslove-reliable-man-traits/rank4__q1/v_00_pexels_5632043.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 3
+  ja_name: 感情的にならない
+  en_name: ''
+  caption: 慌てず落ち着いている
+  narration: 第3位、トラブルでも感情的にならないこと。慌てず落ち着いて対応できる男性は、いざという時に頼りになると感じてもらいやすいです。
+  duration_sec: 5.5
+  clip: stock/menslove-reliable-man-traits/rank3__q0/v_00_pexels_6804113.mp4
+  clips:
+  - stock/menslove-reliable-man-traits/rank3__q0/v_00_pexels_6804113.mp4
+  - stock/menslove-reliable-man-traits/rank3__q1/v_00_pexels_8762780.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 2
+  ja_name: さりげなく支える
+  en_name: ''
+  caption: 見返りを求めない
+  narration: 第2位、さりげなく支えること。恩着せがましくなく、必要なときにそっと手を貸せる男性は、安心して頼れると言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-reliable-man-traits/rank2__q0/v_00_pexels_7522215.mp4
+  clips:
+  - stock/menslove-reliable-man-traits/rank2__q0/v_00_pexels_7522215.mp4
+  - stock/menslove-reliable-man-traits/rank2__q1/v_00_pexels_38045668.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 1
+  ja_name: 自分の弱さも認める
+  en_name: ''
+  caption: 強がらず正直でいる
+  narration: そして第1位、自分の弱さも認められること。できないことを正直に言える男性ほど、かえって信頼され、本当の意味で頼られやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-reliable-man-traits/rank1__q0/v_00_pexels_7200196.mp4
+  clips:
+  - stock/menslove-reliable-man-traits/rank1__q0/v_00_pexels_7200196.mp4
+  - stock/menslove-reliable-man-traits/rank1__q1/v_00_pexels_10210108.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 強がる男より、安心して頼れる男がモテると言われています。頼られる男に共通する特徴を集めました。
+  duration_sec: 4.0
+  clips:
+  - stock/menslove-reliable-man-traits/hook_q0/v_00_pexels_8323022.mp4
+  - stock/menslove-reliable-man-traits/hook_q1/v_00_pexels_4486777.mp4
+  - stock/menslove-reliable-man-traits/hook_q2/v_00_pexels_8762780.mp4

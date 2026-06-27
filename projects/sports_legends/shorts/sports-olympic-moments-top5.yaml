@@ -1,0 +1,65 @@
+id: sports-olympic-moments-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: オリンピック伝説の名場面 TOP5
+  subtitle: ""
+  narration: オリンピックが生んだ、伝説の名場面トップ5。
+  duration_sec: 2.5
+  stock_query: olympic stadium opening ceremony crowd cinematic
+hook:
+  narration: 一瞬で世界中が涙した瞬間があります。何十年経っても語り継がれる、オリンピックの名場面トップ5。
+  stock_queries:
+    - olympic torch flame cauldron lighting night
+    - athletes marching into stadium ceremony
+    - runner crossing finish line slow motion emotional
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: デレク・レドモンド
+    caption: 父と歩んだゴール
+    narration: 第5位、1992年バルセロナのデレク・レドモンド。レース中に肉離れで倒れながら、駆けつけた父に支えられ、最後まで歩いてゴールしました。
+    stock_queries:
+      - injured runner limping on track stadium
+      - father helping son walk athletics track
+    sfx_prompt: soft emotional chime
+  - rank: 4
+    ja_name: ケリー・ストラグ
+    caption: 片足で跳んだ金
+    narration: 第4位、1996年アトランタのケリー・ストラグ。足首を負傷しながら跳馬を片足で着地し、アメリカ体操団体に金メダルをもたらしました。
+    stock_queries:
+      - gymnast vault landing gymnastics arena
+      - female gymnast performing on vault slow motion
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: ナディア・コマネチ
+    caption: 史上初の10点満点
+    narration: 第3位、1976年モントリオールのナディア・コマネチ。14歳で五輪体操史上初の10点満点を出し、電光掲示板は1点台までしか表示できませんでした。
+    stock_queries:
+      - gymnast on balance beam routine arena
+      - gymnast uneven bars performance gymnastics
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: マイケル・フェルプス
+    caption: 1大会で金8個
+    narration: 第2位、2008年北京のマイケル・フェルプス。一つの大会で史上最多となる8個の金メダルを獲得しました。
+    stock_queries:
+      - swimmer butterfly stroke pool competition
+      - swimmer diving into pool race start
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: ジェシー・オーエンス
+    caption: 4冠でナチスに挑む
+    narration: そして第1位、1936年ベルリンのジェシー・オーエンス。差別の渦巻くナチス政権下で4つの金メダルを獲得し、スポーツの力を世界に示しました。
+    stock_queries:
+      - vintage athletics sprinter running track
+      - long jumper leaping into sand pit
+    sfx_prompt: dramatic finale chime
+ja:
+  title: 'オリンピック伝説の名場面 TOP5、1位はナチスに挑んだ4冠 #Shorts'
+  description: |
+    オリンピックが生んだ、語り継がれる伝説の名場面 TOP5。
+    1位は1936年ベルリン、差別の中で4冠に輝いたジェシー・オーエンス。
+    世界中を涙させた歴史的瞬間を30秒で。
+    #Shorts #スポーツ #オリンピック #名場面 #ランキング
+  hook_caption: 1位はナチスに挑んだ4冠

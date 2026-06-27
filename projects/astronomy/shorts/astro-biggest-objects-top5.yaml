@@ -1,0 +1,64 @@
+id: astro-biggest-objects-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 宇宙で最も巨大な天体 TOP5
+  subtitle: ""
+  narration: 地球が砂粒以下になる、宇宙で最も巨大な天体トップ5。
+  duration_sec: 2.5
+  stock_query: galaxy spiral stars deep space zoom
+hook:
+  narration: 宇宙の広さは、人間の想像をはるかに超えています。今日は桁外れに巨大な天体を紹介します。
+  stock_queries:
+    - deep space galaxies stars universe wide
+    - earth tiny dot in vast space
+    - giant glowing star deep space
+entries:
+  - rank: 5
+    ja_name: 太陽
+    caption: 地球が109個並ぶ直径
+    narration: 第5位、太陽。直径は地球の約109倍、その中に地球が100万個以上も入ってしまうほどの大きさです。
+    stock_queries:
+      - sun surface solar flare closeup
+      - sun glowing sphere space
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: UY Scuti
+    caption: 太陽の約1700倍
+    narration: 第4位、赤色超巨星UY Scuti。直径は太陽のおよそ1700倍、太陽の位置に置けば木星の軌道まで飲み込みます。
+    stock_queries:
+      - red supergiant star massive space
+      - giant red star glowing deep space
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: 天の川銀河
+    caption: 直径10万光年
+    narration: 第3位、天の川銀河。直径はおよそ10万光年、数千億個の星が集まる、私たちの住む巨大な渦巻きです。
+    stock_queries:
+      - milky way galaxy spiral stars space
+      - galaxy disk billions of stars rotating
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: TON 618
+    caption: 太陽の数百億倍の質量
+    narration: 第2位、超巨大ブラックホールTON 618。その質量は太陽のおよそ660億倍、光すら飲み込む怪物です。
+    stock_queries:
+      - black hole accretion disk simulation
+      - supermassive black hole space glowing
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: ヘルクレス座・かんむり座グレートウォール
+    caption: 約100億光年の構造
+    narration: そして第1位、銀河が連なる超巨大構造グレートウォール。その差し渡しは約100億光年、宇宙最大級の構造です。
+    stock_queries:
+      - cosmic web galaxies large scale structure
+      - vast network of galaxies universe map
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '宇宙で最も巨大な天体 TOP5、1位は100億光年の構造 #Shorts'
+  description: |
+    地球が砂粒以下になる、宇宙で最も巨大な天体をランキング形式で解説。
+    太陽から超巨大ブラックホール、そして100億光年を超える宇宙最大の構造まで。
+    スケールの違いに、きっと鳥肌が立ちます。
+    #Shorts #宇宙 #銀河 #ブラックホール #スケール
+  hook_caption: 1位は100億光年のグレートウォール

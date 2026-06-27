@@ -1,0 +1,65 @@
+id: math-shape-mysteries
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 図形にまつわる不思議 TOP5
+  subtitle: ""
+  narration: 図形にまつわる数学の不思議トップ5。
+  duration_sec: 2.5
+  stock_query: iridescent soap bubble surface macro
+hook:
+  narration: 表と裏の区別がない帯や、無限に伸び続けるフチを持つ図形。私たちの常識を裏切る、不思議な形たちを見ていきましょう。
+  stock_queries:
+    - soap bubbles geometry macro closeup
+    - origami paper folding hands closeup
+    - kaleidoscope geometric patterns shifting
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: メビウスの帯
+    caption: 表と裏がない帯
+    narration: 第5位、メビウスの帯。紙を一回ひねって輪にすると表と裏の区別が消え、フチに沿って指でなぞると二周してやっと元に戻ります。
+    stock_queries:
+      - mobius strip rotating loop animation
+      - hand twisting paper strip closeup
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: クラインの壺
+    caption: 内と外の区別がない
+    narration: 第4位、クラインの壺。内側と外側の境目がない容器で、本当の形は三次元には収まらず、四次元の世界でしか作ることができません。
+    stock_queries:
+      - blown glass vessel curving transparent
+      - abstract rotating geometry animation
+    sfx_prompt: electronic shimmer
+  - rank: 3
+    ja_name: 四色定理
+    caption: どんな地図も4色で
+    narration: 第3位、四色定理。どんな地図でも隣り合う国を色分けするのにたった4色で足り、これは世界で初めてコンピュータを使って証明された定理です。
+    stock_queries:
+      - colorful world map regions aerial
+      - paint colors mixing on palette
+    sfx_prompt: rising sparkle
+  - rank: 2
+    ja_name: ペンローズ・タイル
+    caption: 二度と繰り返さない模様
+    narration: 第2位、ペンローズ・タイル。二種類の図形で平面を埋め尽くせるのに模様は決して繰り返さず、自然界の準結晶という物質にも同じ構造が見つかっています。
+    stock_queries:
+      - geometric tile mosaic pattern overhead
+      - crystal structure macro shimmering
+    sfx_prompt: bright bell
+  - rank: 1
+    ja_name: コッホ雪片
+    caption: 有限の中に無限のフチ
+    narration: そして第1位、コッホ雪片。三角形のフチに小さな三角形を無限に加えると、面積は有限のままなのにフチの長さは無限に伸び続ける、フラクタルの不思議です。
+    stock_queries:
+      - snowflake crystal macro symmetry
+      - fractal zoom infinite detail animation
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '図形にまつわる不思議 TOP5、1位はコッホ雪片 #Shorts'
+  description: |
+    メビウスの帯からコッホ雪片まで、私たちの常識を裏切る不思議な図形をランキングで紹介します。
+    表も裏もない帯、無限に伸びるフチ。数学が見せる驚きの世界へ。
+    最後まで見て、お気に入りの図形を見つけてください。
+    #Shorts #数学 #図形 #フラクタル #math
+  hook_caption: 1位はコッホ雪片

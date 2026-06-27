@@ -1,0 +1,84 @@
+id: menslove-motenai-ng-actions
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/mens_love/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: モテない男のNG行動 TOP5
+  subtitle: ''
+  narration: 知らずにやりがちな、モテない男のNG行動トップ5。
+  duration_sec: 2.5
+  clip: stock/menslove-motenai-ng-actions/title/v_envato_7995fb72.mp4
+entries:
+- rank: 5
+  ja_name: 自分の話ばかりする
+  en_name: ''
+  caption: 会話が一方通行
+  narration: 第5位、自分の話ばかりすること。質問もせず話し続けると、女性は置いてけぼりに感じやすいと言われています。聞く時間も大切です。
+  duration_sec: 5.5
+  clip: stock/menslove-motenai-ng-actions/rank5__q0/v_envato_479ca716.mp4
+  clips:
+  - stock/menslove-motenai-ng-actions/rank5__q0/v_envato_479ca716.mp4
+  - stock/menslove-motenai-ng-actions/rank5__q1/v_envato_34de9746.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: スマホをいじり続ける
+  en_name: ''
+  caption: 目の前の人を見ていない
+  narration: 第4位、デート中にスマホをいじり続けること。目の前の相手より画面を優先する姿は、興味がないように映りやすいです。
+  duration_sec: 5.5
+  clip: stock/menslove-motenai-ng-actions/rank4__q0/v_envato_0724dd66.mp4
+  clips:
+  - stock/menslove-motenai-ng-actions/rank4__q0/v_envato_0724dd66.mp4
+  - stock/menslove-motenai-ng-actions/rank4__q1/v_envato_2884968a.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 3
+  ja_name: 店員に横柄な態度
+  en_name: ''
+  caption: 弱い立場への態度でバレる
+  narration: 第3位、店員に横柄な態度を取ること。立場の弱い相手への接し方に、本当の人柄が出ると感じる女性は多いと言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-motenai-ng-actions/rank3__q0/v_envato_b43be98d.mp4
+  clips:
+  - stock/menslove-motenai-ng-actions/rank3__q0/v_envato_b43be98d.mp4
+  - stock/menslove-motenai-ng-actions/rank3__q1/v_envato_08427be2.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 2
+  ja_name: ネガティブな愚痴が多い
+  en_name: ''
+  caption: 一緒にいて疲れる
+  narration: 第2位、愚痴や否定の言葉が多いこと。一緒にいて気分が沈むと、また会いたいとは思われにくくなると言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-motenai-ng-actions/rank2__q0/v_envato_2fcfde45.mp4
+  clips:
+  - stock/menslove-motenai-ng-actions/rank2__q0/v_envato_2fcfde45.mp4
+  - stock/menslove-motenai-ng-actions/rank2__q1/v_envato_69e105e3.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 1
+  ja_name: 清潔感がない
+  en_name: ''
+  caption: 清潔感は最低条件
+  narration: そして第1位、清潔感がないこと。髪やシワだらけの服、爪まわり。中身を見てもらう前に、清潔感だけは整えておきたいポイントです。
+  duration_sec: 5.5
+  clip: stock/menslove-motenai-ng-actions/rank1__q0/v_envato_ba7588f4.mp4
+  clips:
+  - stock/menslove-motenai-ng-actions/rank1__q0/v_envato_ba7588f4.mp4
+  - stock/menslove-motenai-ng-actions/rank1__q1/v_envato_5b53992b.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 悪い人ではないのに、なぜかうまくいかない。それは小さなNG行動が原因かもしれません。当てはまったら今日から直していきましょう。
+  duration_sec: 4.0
+  clips:
+  - stock/menslove-motenai-ng-actions/hook_q0/v_envato_778affcb.mp4
+  - stock/menslove-motenai-ng-actions/hook_q1/v_envato_5b3ba5e5.mp4
+  - stock/menslove-motenai-ng-actions/hook_q2/v_envato_503f0a02.mp4

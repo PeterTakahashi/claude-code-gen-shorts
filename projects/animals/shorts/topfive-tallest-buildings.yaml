@@ -1,0 +1,69 @@
+id: topfive-tallest-buildings
+composition: remotion-toplist
+voice_style_id: 1310138977
+voice_speed: 1.4
+title:
+  text: 世界一高い建物 TOP5
+  subtitle: ""
+  narration: 世界一高い建物、トップ5。
+  duration_sec: 2.5
+  stock_query: skyscraper drone city skyline aerial
+outro:
+  ja_main: 1位は828m
+  ja_sub: ブルジュ・ハリファ
+  duration_sec: 2.0
+  sfx_prompt: short cinematic finale chime, awe success ding, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 平安金融センター
+    en_name: Ping An Finance Center
+    value: 599
+    value_unit: m
+    caption: 中国・深圳、115階建て
+    narration: 第5位、平安金融センター。中国・深圳の高さ599メートル、115階建てです。
+    stock_query: Shenzhen skyline skyscraper aerial
+    sfx_prompt: gentle city ambient, wind at altitude
+  - rank: 4
+    ja_name: メッカ・クロックタワー
+    en_name: Makkah Royal Clock Tower
+    value: 601
+    value_unit: m
+    caption: サウジアラビア、世界一大きい時計
+    narration: 第4位、メッカ・ロイヤル・クロックタワー。高さ601メートル、世界最大の時計を持ちます。
+    stock_query: Mecca royal clock tower Saudi Arabia
+    sfx_prompt: large clock tower bell chime, distant city ambient
+  - rank: 3
+    ja_name: 上海タワー
+    en_name: Shanghai Tower
+    value: 632
+    value_unit: m
+    caption: 中国・上海、世界2番目に高い展望台
+    narration: 第3位、上海タワー。高さ632メートル、世界で2番目に高い展望台を持ちます。
+    stock_query: Shanghai Tower skyline drone night
+    sfx_prompt: futuristic city ambient, high altitude wind
+  - rank: 2
+    ja_name: メルデカ118
+    en_name: Merdeka 118
+    value: 679
+    value_unit: m
+    caption: マレーシア・クアラルンプール、2023年完成
+    narration: 第2位、メルデカ118。マレーシアのクアラルンプール、2023年完成、高さ679メートルです。
+    stock_query: Kuala Lumpur Merdeka skyscraper aerial
+    sfx_prompt: city ambient, modern construction
+  - rank: 1
+    ja_name: ブルジュ・ハリファ
+    en_name: Burj Khalifa
+    value: 828
+    value_unit: m
+    caption: ドバイ、東京タワーの2.5倍
+    narration: そして第1位、ブルジュ・ハリファ。ドバイにそびえる高さ828メートル、東京タワーの2.5倍。
+    stock_query: Burj Khalifa Dubai aerial drone
+    sfx_prompt: cinematic city ambient, wind at extreme altitude, awe
+ja:
+  title: '世界一高い建物 TOP5、1位は828メートル #Shorts'
+  description: |
+    地球で最も高い建物 TOP5。1位はブルジュ・ハリファ、東京タワーの2.5倍。
+    超高層ビルランキングを30秒で。
+    #Shorts #建築 #世界一 #ランキング
+  hook_caption: 1位は828m、東京タワー2.5倍

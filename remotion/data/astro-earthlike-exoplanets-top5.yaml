@@ -1,0 +1,83 @@
+id: astro-earthlike-exoplanets-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/astronomy/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 地球に最も似た系外惑星 TOP5
+  subtitle: ''
+  narration: 第二の地球かもしれない、地球に最も似た系外惑星トップ5。
+  duration_sec: 2.5
+  clip: stock/astro-earthlike-exoplanets-top5/title/v_envato_1a46b1ba.mp4
+entries:
+- rank: 5
+  ja_name: ケプラー452b
+  en_name: ''
+  caption: 地球のいとこと呼ばれる星
+  narration: 第5位、ケプラー452b。太陽によく似た恒星をまわり、その軌道は地球とそっくりで、地球のいとこと呼ばれています。
+  duration_sec: 5.5
+  clip: stock/astro-earthlike-exoplanets-top5/rank5_452b_q0/v_envato_fc288c06.mp4
+  clips:
+  - stock/astro-earthlike-exoplanets-top5/rank5_452b_q0/v_envato_fc288c06.mp4
+  - stock/astro-earthlike-exoplanets-top5/rank5_452b_q1/v_envato_71178386.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: ケプラー186f
+  en_name: ''
+  caption: 初の地球サイズ生命圏惑星
+  narration: 第4位、ケプラー186f。地球とほぼ同じ大きさで、水が液体でいられる生命居住可能領域に見つかった、最初の惑星です。
+  duration_sec: 5.5
+  clip: stock/astro-earthlike-exoplanets-top5/rank4_186f_q0/v_envato_4349a145.mp4
+  clips:
+  - stock/astro-earthlike-exoplanets-top5/rank4_186f_q0/v_envato_4349a145.mp4
+  - stock/astro-earthlike-exoplanets-top5/rank4_186f_q1/v_envato_aff5411f.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 3
+  ja_name: トラピスト1e
+  en_name: ''
+  caption: 7惑星系の有力候補
+  narration: 第3位、トラピスト1e。ひとつの星を7つの惑星がまわる系の一員で、岩石でできた表面に海がある可能性が指摘されています。
+  duration_sec: 5.5
+  clip: stock/astro-earthlike-exoplanets-top5/rank3_1e_q1/v_envato_f40a91f4.mp4
+  clips:
+  - stock/astro-earthlike-exoplanets-top5/rank3_1e_q1/v_envato_f40a91f4.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 2
+  ja_name: TOI700d
+  en_name: ''
+  caption: TESSが見つけた地球サイズ
+  narration: 第2位、TOI700d。NASAの探査衛星テスが発見した、地球サイズで生命居住可能領域をまわる惑星です。
+  duration_sec: 5.5
+  clip: stock/astro-earthlike-exoplanets-top5/rank2_toi700d_q0/v_envato_7542990a.mp4
+  clips:
+  - stock/astro-earthlike-exoplanets-top5/rank2_toi700d_q0/v_envato_7542990a.mp4
+  - stock/astro-earthlike-exoplanets-top5/rank2_toi700d_q1/v_envato_3b529f2d.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 1
+  ja_name: プロキシマb
+  en_name: ''
+  caption: 隣の恒星をまわる最有力候補
+  narration: そして第1位、プロキシマb。太陽から最も近い恒星をまわり、わずか約4.2光年先にある、最も身近な第二の地球候補です。
+  duration_sec: 5.5
+  clip: stock/astro-earthlike-exoplanets-top5/rank1_b_q0/v_envato_51f10804.mp4
+  clips:
+  - stock/astro-earthlike-exoplanets-top5/rank1_b_q0/v_envato_51f10804.mp4
+  - stock/astro-earthlike-exoplanets-top5/rank1_b_q1/v_envato_3e1bba49.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 宇宙には、地球そっくりの惑星が次々と見つかっています。その中で、最も第二の地球に近いのはどれでしょう。
+  duration_sec: 4.0
+  clips:
+  - stock/astro-earthlike-exoplanets-top5/hook_q0/v_envato_4ba4a193.mp4
+  - stock/astro-earthlike-exoplanets-top5/hook_q1/v_envato_3e1bba49.mp4
+  - stock/astro-earthlike-exoplanets-top5/hook_q2/v_envato_42c9169c.mp4

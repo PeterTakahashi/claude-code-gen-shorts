@@ -1,0 +1,83 @@
+id: jp-omotenashi-service-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の語り口で、驚きと感心を込めて、テンポよく読み上げる。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/japan_praise/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.45
+title:
+  text: 外国人が感動する日本のサービス TOP5
+  subtitle: ''
+  narration: 外国人が感動する日本のサービス、トップ5。
+  duration_sec: 2.5
+  clip: stock/jp-omotenashi-service-top5/title/v_envato_e20f05fd.mp4
+entries:
+- rank: 5
+  ja_name: おしぼり
+  en_name: ''
+  caption: 席に着くと無料で出る
+  narration: 第5位、おしぼり。日本の飲食店では席に着くと、温かいか冷たいおしぼりが無料で出てきます。海外には無い習慣です。
+  duration_sec: 5.5
+  clip: stock/jp-omotenashi-service-top5/rank5__q0/v_envato_66e13ae4.mp4
+  clips:
+  - stock/jp-omotenashi-service-top5/rank5__q0/v_envato_66e13ae4.mp4
+  - stock/jp-omotenashi-service-top5/rank5__q1/v_envato_66e13ae4.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft cloth rustle, gentle chime
+- rank: 4
+  ja_name: 自動ドアのタクシー
+  en_name: ''
+  caption: 後部ドアが自動で開く
+  narration: 第4位、タクシーの自動ドア。日本のタクシーは後部座席のドアが自動で開閉します。乗客が手を触れる必要がありません。
+  duration_sec: 5.5
+  clip: stock/jp-omotenashi-service-top5/rank4__q0/v_envato_2faef574.mp4
+  clips:
+  - stock/jp-omotenashi-service-top5/rank4__q0/v_envato_2faef574.mp4
+  - stock/jp-omotenashi-service-top5/rank4__q1/v_envato_a06a3f92.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: car door open whoosh, soft beep
+- rank: 3
+  ja_name: 店員のお辞儀
+  en_name: ''
+  caption: 客が見えなくなるまで
+  narration: 第3位、店員のお辞儀。デパートやホテルでは、客が見えなくなるまで頭を下げて見送る店員もいます。丁寧さに外国人は驚きます。
+  duration_sec: 5.5
+  clip: stock/jp-omotenashi-service-top5/rank3__q0/v_envato_1417eb04.mp4
+  clips:
+  - stock/jp-omotenashi-service-top5/rank3__q0/v_envato_1417eb04.mp4
+  - stock/jp-omotenashi-service-top5/rank3__q1/v_envato_f057ea77.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: gentle bow chime ambient
+- rank: 2
+  ja_name: 丁寧な包装
+  en_name: ''
+  caption: 贈り物のような梱包
+  narration: 第2位、丁寧な包装。買い物をすると、まるで贈り物のように美しく包んでくれます。デパートの包装技術は芸術的です。
+  duration_sec: 5.5
+  clip: stock/jp-omotenashi-service-top5/rank2__q0/v_envato_326c4adb.mp4
+  clips:
+  - stock/jp-omotenashi-service-top5/rank2__q0/v_envato_326c4adb.mp4
+  - stock/jp-omotenashi-service-top5/rank2__q1/v_envato_5cefd357.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: paper fold rustle, soft ribbon
+- rank: 1
+  ja_name: おもてなしの心
+  en_name: ''
+  caption: 見返りを求めない心遣い
+  narration: そして第1位、おもてなしの心。チップが無くても、見返りを求めず相手を思いやる。この心遣いこそ、世界が憧れる日本の真髄です。
+  duration_sec: 5.5
+  clip: stock/jp-omotenashi-service-top5/rank1__q1/v_envato_fd9f7082.mp4
+  clips:
+  - stock/jp-omotenashi-service-top5/rank1__q1/v_envato_fd9f7082.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime, uplifting
+hook:
+  narration: チップもいらないのに、世界一とも言われる日本のサービス。外国人が思わず感動した、おもてなしのトップ5です。
+  duration_sec: 4.0
+  clips:
+  - stock/jp-omotenashi-service-top5/hook_q0/v_envato_6870517a.mp4
+  - stock/jp-omotenashi-service-top5/hook_q1/v_envato_b53c4756.mp4
+  - stock/jp-omotenashi-service-top5/hook_q2/v_envato_24594a3e.mp4

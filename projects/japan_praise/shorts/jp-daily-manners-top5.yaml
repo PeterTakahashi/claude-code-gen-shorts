@@ -1,0 +1,66 @@
+id: jp-daily-manners-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 外国人が驚く日本の日常マナー TOP5
+  subtitle: ""
+  narration: 外国人が驚く日本の日常マナー、トップ5。
+  duration_sec: 2.5
+  stock_query: japanese people walking crowd crosswalk orderly
+hook:
+  narration: 誰も見ていなくても、日本人が自然に守っているマナー。外国人がカルチャーショックを受けた、日常マナーのトップ5です。
+  stock_queries:
+    - tokyo commuters queue train platform line
+    - japanese people walking busy street order
+    - clean japanese street no trash
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 電車で静か
+    caption: 通話は控えるのが常識
+    narration: 第5位、電車での静けさ。日本では電車内での通話は控えるのがマナーで、満員でも驚くほど静かです。外国人はこの静けさに驚きます。
+    stock_queries:
+      - quiet japanese train passengers commuting
+      - tokyo subway silent crowded carriage
+    sfx_prompt: soft train ambient, gentle hush
+  - rank: 4
+    ja_name: 並んで待つ
+    caption: 割り込みをしない
+    narration: 第4位、きれいに並ぶ文化。電車もバスもレジも、日本人は当たり前のように一列に並びます。割り込みはほとんど見かけません。
+    stock_queries:
+      - people lining up orderly queue japan station
+      - passengers waiting line platform marks floor
+    sfx_prompt: footsteps ambient, soft chime
+  - rank: 3
+    ja_name: ゴミを持ち帰る
+    caption: ゴミ箱が無くても街は綺麗
+    narration: 第3位、ゴミを持ち帰る習慣。街にゴミ箱が少ないのに、道はとても綺麗。多くの人が自分のゴミを家まで持ち帰ります。
+    stock_queries:
+      - clean tokyo street no litter daytime
+      - person putting trash in bag pocket japan
+    sfx_prompt: soft paper rustle, gentle ambient
+  - rank: 2
+    ja_name: 靴を脱ぐ
+    caption: 家の中では裸足か靴下
+    narration: 第2位、家で靴を脱ぐ文化。日本では玄関で靴を脱ぐのが当たり前。室内を清潔に保つこの習慣に、多くの外国人が感心します。
+    stock_queries:
+      - shoes lined up genkan entrance japanese home
+      - person removing shoes entryway japan
+    sfx_prompt: soft footstep, wood floor creak
+  - rank: 1
+    ja_name: お辞儀
+    caption: 挨拶も感謝も頭を下げる
+    narration: そして第1位、お辞儀の文化。挨拶も、感謝も、謝罪も、すべて頭を下げて伝えます。言葉が通じなくても伝わる、日本人の心です。
+    stock_queries:
+      - japanese people bowing greeting each other
+      - business person bowing polite street japan
+    sfx_prompt: dramatic finale chime, uplifting
+ja:
+  title: '外国人が驚く日本の日常マナー TOP5、1位はお辞儀 #Shorts'
+  description: |
+    誰も見ていなくても日本人が自然に守る、日常マナー。
+    外国人がカルチャーショックを受けた、マナーのトップ5。
+    1位は言葉が通じなくても伝わる、お辞儀の文化。
+    電車の静けさ・行列・靴を脱ぐ習慣まで30秒で。
+    #Shorts #日本 #日本のマナー #カルチャーショック #日本礼賛
+  hook_caption: 1位はお辞儀の文化

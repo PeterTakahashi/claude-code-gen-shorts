@@ -1,0 +1,84 @@
+id: animals-venomous-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の語り口で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/animals/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.45
+title:
+  text: 毒が強い動物 TOP5
+  subtitle: ''
+  narration: 一刺しで命を奪う、毒が強い動物トップ5。
+  duration_sec: 2.5
+  clip: stock/animals-venomous-top5/title/v_envato_86d774e9.mp4
+entries:
+- rank: 5
+  ja_name: ヤドクガエル
+  en_name: ''
+  caption: 鮮やかな色は危険信号
+  narration: 第5位、ヤドクガエル。鮮やかな体色は猛毒の警告です。皮膚から出る毒は、かつて吹き矢に使われたほどと言われています。
+  duration_sec: 5.5
+  clip: stock/animals-venomous-top5/rank5__q0/v_envato_cd8a7143.mp4
+  clips:
+  - stock/animals-venomous-top5/rank5__q0/v_envato_cd8a7143.mp4
+  - stock/animals-venomous-top5/rank5__q1/v_envato_affe06f5.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: tense warning chime, jungle ambience
+- rank: 4
+  ja_name: インランドタイパン
+  en_name: ''
+  caption: 陸上最強クラスの毒ヘビ
+  narration: 第4位、インランドタイパン。陸上のヘビの中でも特に強力な毒を持つ種と言われ、一咬みに多くの命を奪うほどの毒量を含みます。
+  duration_sec: 5.5
+  clip: stock/animals-venomous-top5/rank4__q0/v_envato_cb25a34d.mp4
+  clips:
+  - stock/animals-venomous-top5/rank4__q0/v_envato_cb25a34d.mp4
+  - stock/animals-venomous-top5/rank4__q1/v_envato_27e02be8.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: snake hiss, sharp danger sting
+- rank: 3
+  ja_name: ヒョウモンダコ
+  en_name: ''
+  caption: 噛まれると解毒剤なし
+  narration: 第3位、ヒョウモンダコ。手のひらサイズの小さなタコですが、その毒には有効な解毒剤がないと言われる猛毒の持ち主です。
+  duration_sec: 5.5
+  clip: stock/animals-venomous-top5/rank3__q0/v_envato_3e4f67cf.mp4
+  clips:
+  - stock/animals-venomous-top5/rank3__q0/v_envato_3e4f67cf.mp4
+  - stock/animals-venomous-top5/rank3__q1/v_envato_427ac71e.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: eerie underwater shimmer, danger pulse
+- rank: 2
+  ja_name: アンボイナガイ
+  en_name: ''
+  caption: 美しい貝が放つ毒の銛
+  narration: 第2位、アンボイナガイ。美しい巻貝ですが、毒の銛を瞬時に撃ち込み、刺された人が命を落とすこともある危険な貝です。
+  duration_sec: 5.5
+  clip: stock/animals-venomous-top5/rank2__q0/v_envato_c3954926.mp4
+  clips:
+  - stock/animals-venomous-top5/rank2__q0/v_envato_c3954926.mp4
+  - stock/animals-venomous-top5/rank2__q1/v_envato_b71fcc98.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: sharp dart whoosh, ominous low tone
+- rank: 1
+  ja_name: ハコクラゲ
+  en_name: ''
+  caption: 海で最も危険な透明の刺客
+  narration: そして第1位、ハコクラゲ。透明でほぼ見えない体に長い触手を持ち、海で最も危険な生物のひとつと言われています。
+  duration_sec: 5.5
+  clip: stock/animals-venomous-top5/rank1__q0/v_envato_e1bc8cdd.mp4
+  clips:
+  - stock/animals-venomous-top5/rank1__q0/v_envato_e1bc8cdd.mp4
+  - stock/animals-venomous-top5/rank1__q1/v_envato_becfd65b.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 触れただけで、刺されただけで命に関わる。地球には、小さな体に恐ろしい毒を秘めた生き物がいます。
+  duration_sec: 4.0
+  clips:
+  - stock/animals-venomous-top5/hook_q0/v_envato_56352351.mp4
+  - stock/animals-venomous-top5/hook_q1/v_envato_3e4f67cf.mp4
+  - stock/animals-venomous-top5/hook_q2/v_envato_f56e95e8.mp4

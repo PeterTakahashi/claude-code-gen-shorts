@@ -1,0 +1,69 @@
+id: health-night-habits
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 医者が夜やらない習慣 TOP5
+  subtitle: ""
+  narration: 医者が夜には絶対やらない、寿命を縮める習慣トップ5。
+  duration_sec: 2.5
+  stock_query: man sleeping bed dark bedroom night
+hook:
+  narration: 寝る前のたった15分の習慣が、あなたの寿命を縮めているかもしれません。睡眠の質が落ちた瞬間、老化も病気のリスクも一気に加速します。
+  stock_queries:
+    - person lying awake bed night insomnia
+    - alarm clock glowing dark bedroom
+    - tired person rubbing eyes night
+scene_change_sfx: short low whoosh transition, calm night
+entries:
+  - rank: 5
+    ja_name: 寝る直前のスマホ
+    caption: ブルーライトが睡眠ホルモンを抑制
+    narration: 第5位、寝る直前のスマホ。画面のブルーライトが睡眠ホルモン、メラトニンの分泌を抑え、寝つきと眠りの深さを悪くします。
+    stock_queries:
+      - person using smartphone in bed dark
+      - blue light phone screen face night
+    sfx_prompt: soft notification warning chime
+  - rank: 4
+    ja_name: 寝酒・ナイトキャップ
+    caption: 寝つきは良いが睡眠は浅くなる
+    narration: 第4位、寝酒。アルコールは寝つきを良くしますが、後半の睡眠を浅くし、夜中に目が覚めやすくなります。眠りの質はむしろ下がります。
+    stock_queries:
+      - pouring whiskey glass night bar
+      - person drinking alcohol night alone
+      - glass of wine evening dim light
+    sfx_prompt: glass clink dim tone
+  - rank: 3
+    ja_name: 食後すぐの就寝
+    caption: 逆流・血糖が下がりきらない
+    narration: 第3位、食べてすぐ寝ること。胃酸の逆流を起こしやすく、血糖値も下がりきらないため、脂肪をため込みやすくなります。
+    stock_queries:
+      - person lying on sofa after meal full
+      - empty dinner plate heavy meal
+      - person sleeping on couch tv on
+    sfx_prompt: low uneasy chime
+  - rank: 2
+    ja_name: 夜のドカ食い・夜食
+    caption: 脂肪肝と睡眠の質低下
+    narration: 第2位、夜遅くのドカ食いや夜食。深夜の大食いは脂肪肝のリスクを高め、消化のために睡眠の質も大きく下がります。
+    stock_queries:
+      - late night eating snack kitchen fridge
+      - person opening refrigerator night
+      - midnight junk food instant noodles
+    sfx_prompt: muted ominous tone
+  - rank: 1
+    ja_name: 寝る前のSNS・ニュース
+    caption: 交感神経が高ぶり眠れなくなる
+    narration: そして第1位、寝る前のSNSやニュース。刺激的な情報で交感神経が高ぶり、頭が興奮して入眠を妨げます。寝る1時間前は、情報を断つ。これが医者の習慣です。
+    stock_queries:
+      - person scrolling phone news night worried face
+      - social media feed smartphone screen
+      - anxious person phone in bed dark
+    sfx_prompt: tense finale alert chime
+ja:
+  title: '医者が夜やらない習慣 TOP5、1位は寝る前のSNS #Shorts'
+  description: |
+    睡眠の質を落とし寿命を縮める、医者が夜やらない習慣 TOP5。
+    1位は寝る前のSNS・ニュース、交感神経が高ぶり眠れなくなる。
+    今夜から変えられる夜の習慣を30秒で。
+    #Shorts #健康 #睡眠 #長寿 #生活習慣
+  hook_caption: 1位は寝る前のSNS

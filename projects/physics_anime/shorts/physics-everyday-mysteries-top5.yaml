@@ -1,0 +1,65 @@
+id: physics-everyday-mysteries-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 身近な物理の不思議 TOP5
+  subtitle: ""
+  narration: 身の回りに隠れた物理の不思議、トップ5。
+  duration_sec: 2.5
+  stock_query: everyday life slow motion physics water light
+hook:
+  narration: 当たり前すぎて気づかないけれど、私たちの周りは不思議な物理であふれています。
+  stock_queries:
+    - ice cubes floating in glass of water
+    - figure skater spinning fast ice rink
+    - boiling water bubbles pot closeup
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 氷が水に浮く
+    caption: 凍ると軽くなる
+    narration: 第5位、氷が水に浮く。水は凍ると体積が増えて軽くなるため、多くの物質と違い固体が液体に浮きます。
+    stock_queries:
+      - ice cube floating clear water closeup
+      - iceberg floating ocean surface
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: 回転が速くなる
+    caption: 角運動量の保存
+    narration: 第4位、スケーターが腕を縮めると回転が速くなる現象。角運動量が保たれるため、半径を小さくすると速く回ります。
+    stock_queries:
+      - figure skater pulling arms in spinning
+      - spinning top rotating fast tabletop
+    sfx_prompt: rising whir chime
+  - rank: 3
+    ja_name: 高い山では低温で沸騰
+    caption: 気圧が下がると沸点も下がる
+    narration: 第3位、高い山では水が低い温度で沸騰します。気圧が下がると沸点も下がるからです。
+    stock_queries:
+      - mountain summit clouds high altitude
+      - water boiling bubbles rising surface
+    sfx_prompt: bubbling soft tone
+  - rank: 2
+    ja_name: 電子レンジ
+    caption: 水分子を揺さぶる
+    narration: 第2位、電子レンジ。マイクロ波が水の分子を激しく振動させ、その摩擦で食品が内側から温まります。
+    stock_queries:
+      - microwave oven heating food glowing
+      - water molecules vibrating animation
+    sfx_prompt: warm electric hum
+  - rank: 1
+    ja_name: 雷は光が先、音が後
+    caption: 光と音の速さの差
+    narration: そして第1位、雷は光ってから音が遅れて届きます。光は音よりはるかに速いため、距離が離れるほどズレが大きくなります。
+    stock_queries:
+      - lightning strike slow motion night sky
+      - thunderstorm lightning bolt clouds
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '身近な物理の不思議 TOP5、1位は雷のあの現象 #Shorts'
+  description: |
+    毎日のそばに隠れた物理の不思議 TOP5。
+    1位は雷の光と音がズレて届く理由。
+    氷が浮く話から電子レンジの仕組みまで30秒で。
+    #Shorts #物理 #雑学 #science #ランキング
+  hook_caption: 1位は雷の光と音のズレ

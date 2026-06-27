@@ -1,0 +1,46 @@
+id: physics-strongest-forces-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/physics_anime/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 自然界で最強の力 TOP5
+  subtitle: ''
+  narration: この世界を支える、最強の力ランキング、トップ5。
+  duration_sec: 2.5
+  clip: stock/physics-strongest-forces-top5/rank4__q1/v_envato_6e991eb3.mp4
+entries:
+- rank: 4
+  ja_name: 弱い力
+  en_name: ''
+  caption: 放射線を生む力
+  narration: 第4位、弱い力。原子核の中で働き、放射性崩壊を引き起こす、ごく短い距離だけの力です。
+  duration_sec: 5.5
+  clip: stock/physics-strongest-forces-top5/rank4__q1/v_envato_6e991eb3.mp4
+  clips:
+  - stock/physics-strongest-forces-top5/rank4__q1/v_envato_6e991eb3.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: airy shimmer chime
+- rank: 3
+  ja_name: 電磁気力
+  en_name: ''
+  caption: 光も電気もこの力
+  narration: 第3位、電磁気力。電気も磁石も光も、すべてこの力。重力よりはるかに強く働きます。
+  duration_sec: 5.5
+  clip: stock/physics-strongest-forces-top5/rank3__q0/v_envato_a98138c9.mp4
+  clips:
+  - stock/physics-strongest-forces-top5/rank3__q0/v_envato_a98138c9.mp4
+  - stock/physics-strongest-forces-top5/rank3__q1/v_envato_804b4f23.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: crackling electric zap
+hook:
+  narration: この宇宙は、たった数種類の力で動いています。どの力が一番強いか、知っていますか。
+  duration_sec: 4.0
+  clips:
+  - stock/physics-strongest-forces-top5/hook_q1/v_envato_e1b07362.mp4
+  - stock/physics-strongest-forces-top5/hook_q2/v_envato_ad88427d.mp4

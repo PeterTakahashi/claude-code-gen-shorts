@@ -1,0 +1,50 @@
+id: money-retirement-mistakes
+composition: remotion-toplist
+voice_style_id: 1310138977
+voice_speed: 1.35
+title:
+  text: 定年後にやってはいけない投資 TOP5
+  subtitle: ""
+  narration: 定年後に絶対やってはいけない投資、トップ5。
+  duration_sec: 3.0
+  stock_query: japanese senior couple retirement worried thinking
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 高配当の罠
+    caption: 元本を取り崩して配当しているケース
+    narration: 第5位、高配当をうたう金融商品。配当の中身が、元本の取り崩しになっている商品が多く、結果的に資産が減ります。
+    stock_query: stock chart declining loss red graph
+    sfx_prompt: descending chime, sad tone
+  - rank: 4
+    ja_name: 知人・友人の勧める投資
+    caption: 老後資金を失う最頻パターン
+    narration: 第4位、知人や友人が勧める投資商品。老後資金を失った人の、最も多いパターンです。
+    stock_query: handshake businessmen deal contract concerned
+    sfx_prompt: tense ambient, slight unease
+  - rank: 3
+    ja_name: レバレッジ商品
+    caption: FX・先物・信用取引
+    narration: 第3位、FXや先物などのレバレッジ商品。一瞬で老後資金が消える可能性があり、定年後の年齢には不適です。
+    stock_query: forex trading screen multiple monitors stress
+    sfx_prompt: stock market crash alarm, electronic alert
+  - rank: 2
+    ja_name: 暗号資産・新興市場
+    caption: 値動きが激しすぎる
+    narration: 第2位、暗号資産や新興国の個別株。1日で20%動くことも珍しくなく、退職金を入れる先ではありません。
+    stock_query: bitcoin crypto chart volatile crash
+    sfx_prompt: digital glitch volatile beep
+  - rank: 1
+    ja_name: 退職金で初めての一括投資
+    caption: 高値掴みリスクが集中
+    narration: そして第1位、退職金を一括でいきなり投資すること。長期で見ると一括の方が有利という研究もありますが、初心者がやると高値掴みになりやすく、回復までの時間も残っていません。
+    stock_query: japanese elderly man stock market loss worried
+    sfx_prompt: dramatic finale somber chime
+ja:
+  title: '定年後にやってはいけない投資 TOP5、1位は退職金一括投資 #Shorts'
+  description: |
+    退職金を守るために、定年後に絶対やってはいけない投資 TOP5。
+    1位は退職金で初めての一括投資、高値掴みリスクが集中します。
+    老後の資産を守るための投資ルールを30秒で。
+    #Shorts #投資 #定年退職 #老後資金
+  hook_caption: 1位は退職金で一括投資

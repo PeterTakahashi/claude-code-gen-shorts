@@ -75,6 +75,23 @@
 
 ---
 
+## 2つの作り方とコスト（静止画 / ストック動画）
+
+このリポジトリには動画の作り方が **2方式** あり、用途で選べます。
+
+| | ① 静止画の組み合わせ | ② ストック動画の組み合わせ（**デフォルト・推奨**） |
+|---|---|---|
+| 中身 | Gemini で1枚ずつ画像生成 → ffmpeg で繋ぐ | ストック動画素材（Pexels / Pixabay / Envato）＋ Remotion で合成 |
+| コマンド | `python -m src.short_gen <proj> <sid>` | `python -m src.concept_explainer_gen <proj> <sid>`（解説系）／`python -m src.remotion_toplist_gen`（TOP5系） |
+| コスト | **従量課金**：画像生成が枚数×本数に比例（1本 $0.20 前後） | **ほぼ定額／無料**：Pexels・Pixabay は無料API、Envato は月額定額。作るほど1本あたりが安くなる |
+| 見た目 | アニメ/イラスト調 | 実写ストック映像＋アイコン/数式/字幕アニメ |
+
+**学び：大量生産するなら②が有利。** 画像生成は作るほど課金が積み上がりますが、ストック動画は **定額（または無料API）でコストが頭打ち**になります。さらに実データでも、ストック動画の方が **平均再生数が高い**ことが分かりました（平均 1,563 vs 1,084 / 中央値 1,508 vs 1,087）。
+
+そのため **デフォルトはストック動画方式（②）** です。アニメ調が欲しいときだけ①を選びます。Claude には「ストック動画で作って」「静止画（アニメ）で作って」と伝えれば切り替わります（無指定なら②）。作り方の詳細は Skill `/stock-video-shorts`（②）と `/youtube-shorts`（①）にあります。
+
+---
+
 ## セットアップ
 
 ### ① まず動かす
@@ -280,3 +297,7 @@ claude mcp list
   - YouTube のコミュニティ / Shorts ガイドライン
 - AI は "それっぽいけど事実でない" 出力を出すことがあります。内容の **事実性はユーザー側で必ず検証**してください。
 - `.env` / `.youtube_token.*.json` / `client_secret_*.json` は `.gitignore` 済みです。**push 前に必ず `git status` で混入を確認**してください。
+
+### 同梱素材のクレジット
+- BGM: `remotion/public/bgm/calm.mp3` = **"Inspired" by Kevin MacLeod (incompetech.com)** — Licensed under **Creative Commons: By Attribution 4.0** (<https://creativecommons.org/licenses/by/4.0/>)。この曲を使う動画には概要欄にクレジット表記が必要です。帰属不要にしたい場合は Pixabay 等の音源に差し替えてください。
+- 効果音: `remotion/public/sfx/*.wav` は [mixkit](https://mixkit.co) のフリー素材（商用利用可・帰属不要）。

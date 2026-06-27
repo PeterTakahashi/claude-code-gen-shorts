@@ -1,0 +1,65 @@
+id: animals-fastest-top5
+composition: remotion-toplist
+voice_style_id: 1310138977
+voice_speed: 1.4
+title:
+  text: 世界最速の動物 TOP5
+  subtitle: ""
+  narration: 世界最速の動物、トップ5。
+  duration_sec: 2.5
+  stock_query: fast moving animals nature title
+outro:
+  ja_main: 1位はハヤブサ
+  ja_sub: 時速389km
+  duration_sec: 2.0
+  sfx_prompt: short cinematic finale chime, success ding, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: プロングホーン
+    en_name: Pronghorn
+    speed_kmh: 88
+    caption: 持久力で100km走り続ける
+    narration: 第5位、プロングホーン。時速88キロで、100キロ以上を走り続ける、持久力の王者です。
+    stock_query: pronghorn antelope running
+    sfx_prompt: hooves galloping on dry grassland, antelope running fast
+  - rank: 4
+    ja_name: セイルフィッシュ
+    en_name: Sailfish
+    speed_kmh: 110
+    caption: 海の最速、背びれを畳んで突進
+    narration: 第4位、セイルフィッシュ。背びれを畳んで、時速110キロで海中を突き進みます。
+    stock_query: sailfish swimming ocean
+    clip_offset_sec: 5
+    sfx_prompt: a large fish slicing through water at high speed, splash, underwater whoosh
+  - rank: 3
+    ja_name: チーター
+    en_name: Cheetah
+    speed_kmh: 112
+    caption: 陸の最速、3秒で時速100km
+    narration: 第3位、チーター。わずか3秒で時速100キロまで加速する、陸の最速ハンターです。
+    stock_query: cheetah running savanna
+    sfx_prompt: cheetah growl chirp, fast paws on savanna grass
+  - rank: 2
+    ja_name: イヌワシ
+    en_name: Golden Eagle
+    speed_kmh: 322
+    caption: 急降下時、新幹線並みの速さ
+    narration: 第2位、イヌワシ。急降下時の速度は時速322キロ。新幹線と同じ速さです。
+    stock_query: golden eagle flying
+    sfx_prompt: large eagle screech, wind whoosh of a diving bird of prey
+  - rank: 1
+    ja_name: ハヤブサ
+    en_name: Peregrine Falcon
+    speed_kmh: 389
+    caption: 全生物で最速、F1マシンより速い
+    narration: そして第1位、ハヤブサ。急降下時の最高速度は時速389キロ。地球上で最も速い生き物です。
+    stock_query: peregrine falcon dive
+    sfx_prompt: peregrine falcon cry, sharp wind whoosh of a high-speed dive
+ja:
+  title: '世界最速の動物 TOP5、1位はハヤブサ #Shorts'
+  description: |
+    地球上で最も速い動物 TOP5。1位はハヤブサ、急降下時に時速389キロ。
+    陸海空の最速生物を30秒で。
+    #Shorts #動物 #ランキング #最速
+  hook_caption: 1位はハヤブサ、時速389km

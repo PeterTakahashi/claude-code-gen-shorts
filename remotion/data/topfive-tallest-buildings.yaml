@@ -1,0 +1,72 @@
+id: topfive-tallest-buildings
+voice_style_id: 1310138977
+voice_speed: 1.4
+scene_change_sfx: short whoosh transition swoosh, quick
+title:
+  text: 世界一高い建物 TOP5
+  subtitle: ''
+  narration: 世界一高い建物、トップ5。
+  duration_sec: 2.5
+  clip: stock/topfive-tallest-buildings/title/v_00_pexels_4193142.mp4
+entries:
+- rank: 5
+  ja_name: 平安金融センター
+  en_name: Ping An Finance Center
+  caption: 中国・深圳、115階建て
+  narration: 第5位、平安金融センター。中国・深圳の高さ599メートル、115階建てです。
+  duration_sec: 5.5
+  clip: stock/topfive-tallest-buildings/rank5_ping-an-finance-center/v_00_pexels_5127938.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: gentle city ambient, wind at altitude
+  value: 599
+  value_unit: m
+- rank: 4
+  ja_name: メッカ・クロックタワー
+  en_name: Makkah Royal Clock Tower
+  caption: サウジアラビア、世界一大きい時計
+  narration: 第4位、メッカ・ロイヤル・クロックタワー。高さ601メートル、世界最大の時計を持ちます。
+  duration_sec: 5.5
+  clip: stock/topfive-tallest-buildings/rank4_makkah-royal-clock-tower/v_00_pexels_35098681.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: large clock tower bell chime, distant city ambient
+  value: 601
+  value_unit: m
+- rank: 3
+  ja_name: 上海タワー
+  en_name: Shanghai Tower
+  caption: 中国・上海、世界2番目に高い展望台
+  narration: 第3位、上海タワー。高さ632メートル、世界で2番目に高い展望台を持ちます。
+  duration_sec: 5.5
+  clip: stock/topfive-tallest-buildings/rank3_shanghai-tower/v_00_pexels_36926188.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: futuristic city ambient, high altitude wind
+  value: 632
+  value_unit: m
+- rank: 2
+  ja_name: メルデカ118
+  en_name: Merdeka 118
+  caption: マレーシア・クアラルンプール、2023年完成
+  narration: 第2位、メルデカ118。マレーシアのクアラルンプール、2023年完成、高さ679メートルです。
+  duration_sec: 5.5
+  clip: stock/topfive-tallest-buildings/rank2_merdeka-118/v_00_pexels_17398654.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: city ambient, modern construction
+  value: 679
+  value_unit: m
+- rank: 1
+  ja_name: ブルジュ・ハリファ
+  en_name: Burj Khalifa
+  caption: ドバイ、東京タワーの2.5倍
+  narration: そして第1位、ブルジュ・ハリファ。ドバイにそびえる高さ828メートル、東京タワーの2.5倍。
+  duration_sec: 5.5
+  clip: stock/topfive-tallest-buildings/rank1_burj-khalifa/v_00_pexels_8397996.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: cinematic city ambient, wind at extreme altitude, awe
+  value: 828
+  value_unit: m
+outro:
+  ja_main: 1位はブルジュ・ハリファ
+  ja_sub: 高さ828m
+  caption: ドバイの空に聳える
+  narration: 1位はブルジュ・ハリファ。高さ828メートル、東京タワーの約2.5倍の超高層ビルです。
+  duration_sec: 3.0

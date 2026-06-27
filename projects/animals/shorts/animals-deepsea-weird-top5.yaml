@@ -1,0 +1,65 @@
+id: animals-deepsea-weird-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 深海の奇妙な生き物 TOP5
+  subtitle: ""
+  narration: 暗闇の深海に潜む、奇妙すぎる生き物トップ5。
+  duration_sec: 2.5
+  stock_query: deep sea creatures dark ocean abyss
+hook:
+  narration: 太陽の光が届かない深海には、想像を超える姿の生き物がいます。最後の主は、目玉の大きさだけで人間サイズ。
+  stock_queries:
+    - deep sea dark water light beam
+    - bioluminescent creature glowing abyss
+    - giant squid tentacles dark ocean
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: メンダコ
+    caption: 耳のようなヒレで漂う
+    narration: 第5位、メンダコ。頭の左右にある耳のようなヒレをパタパタ動かし、深海をゆっくり漂うタコの仲間です。
+    stock_queries:
+      - dumbo octopus swimming deep sea
+      - small octopus floating dark water
+    sfx_prompt: soft underwater bubbles, gentle deep ambience
+  - rank: 4
+    ja_name: ダイオウグソクムシ
+    caption: 数年間絶食できる大型甲殻類
+    narration: 第4位、ダイオウグソクムシ。ダンゴムシを巨大化したような姿で、なんと数年間も食べずに生きられることが知られています。
+    stock_queries:
+      - giant isopod deep sea floor
+      - large crustacean crawling dark ocean
+    sfx_prompt: eerie deep sea drone, faint clicking
+  - rank: 3
+    ja_name: デメニギス
+    caption: 頭が透明で目が透ける
+    narration: 第3位、デメニギス。頭がドーム状に透明で、その内側にある筒のような目で上方の獲物を見つけます。
+    stock_queries:
+      - barreleye fish transparent head
+      - strange deep sea fish glowing eyes
+    sfx_prompt: mysterious shimmering tone, deep water hush
+  - rank: 2
+    ja_name: チョウチンアンコウ
+    caption: 光るルアーで獲物を誘う
+    narration: 第2位、チョウチンアンコウ。頭から伸びた発光する突起を提灯のように光らせ、暗闇の中で獲物をおびき寄せます。
+    stock_queries:
+      - anglerfish glowing lure dark water
+      - deep sea fish bioluminescent light
+    sfx_prompt: ominous deep tone, faint glowing hum
+  - rank: 1
+    ja_name: ダイオウイカ
+    caption: 目の大きさは世界最大級
+    narration: そして第1位、ダイオウイカ。全長は10メートルを超え、その目玉はサッカーボールほどもある、動物界で最大級の大きさです。
+    stock_queries:
+      - giant squid huge tentacles deep ocean
+      - colossal squid eye closeup dark water
+    sfx_prompt: dramatic deep sea rumble, suspenseful swell
+ja:
+  title: '深海の奇妙な生き物 TOP5、1位はダイオウイカ #Shorts'
+  description: |
+    光の届かない深海に潜む、奇妙すぎる生き物ランキング TOP5。
+    1位は目玉だけでサッカーボール大のダイオウイカ。
+    透明な頭の魚から数年絶食する甲殻類まで、30秒で。
+    #Shorts #動物 #雑学 #深海 #ランキング
+  hook_caption: 1位は目がサッカーボール大のダイオウイカ

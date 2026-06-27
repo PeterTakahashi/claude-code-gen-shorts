@@ -1,0 +1,65 @@
+id: animals-venomous-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 毒が強い動物 TOP5
+  subtitle: ""
+  narration: 一刺しで命を奪う、毒が強い動物トップ5。
+  duration_sec: 2.5
+  stock_query: box jellyfish swimming dark ocean glowing
+hook:
+  narration: 触れただけで、刺されただけで命に関わる。地球には、小さな体に恐ろしい毒を秘めた生き物がいます。
+  stock_queries:
+    - poison dart frog bright colors rainforest
+    - blue ringed octopus glowing rings closeup
+    - box jellyfish floating dark water
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: ヤドクガエル
+    caption: 鮮やかな色は危険信号
+    narration: 第5位、ヤドクガエル。鮮やかな体色は猛毒の警告です。皮膚から出る毒は、かつて吹き矢に使われたほどと言われています。
+    stock_queries:
+      - poison dart frog yellow black leaf
+      - tiny colorful frog rainforest closeup
+    sfx_prompt: tense warning chime, jungle ambience
+  - rank: 4
+    ja_name: インランドタイパン
+    caption: 陸上最強クラスの毒ヘビ
+    narration: 第4位、インランドタイパン。陸上のヘビの中でも特に強力な毒を持つ種と言われ、一咬みに多くの命を奪うほどの毒量を含みます。
+    stock_queries:
+      - venomous snake flicking tongue closeup
+      - snake coiled striking pose desert
+    sfx_prompt: snake hiss, sharp danger sting
+  - rank: 3
+    ja_name: ヒョウモンダコ
+    caption: 噛まれると解毒剤なし
+    narration: 第3位、ヒョウモンダコ。手のひらサイズの小さなタコですが、その毒には有効な解毒剤がないと言われる猛毒の持ち主です。
+    stock_queries:
+      - blue ringed octopus glowing rings reef
+      - small octopus on sand shallow water
+    sfx_prompt: eerie underwater shimmer, danger pulse
+  - rank: 2
+    ja_name: アンボイナガイ
+    caption: 美しい貝が放つ毒の銛
+    narration: 第2位、アンボイナガイ。美しい巻貝ですが、毒の銛を瞬時に撃ち込み、刺された人が命を落とすこともある危険な貝です。
+    stock_queries:
+      - cone snail shell on ocean floor
+      - sea snail crawling sand underwater closeup
+    sfx_prompt: sharp dart whoosh, ominous low tone
+  - rank: 1
+    ja_name: ハコクラゲ
+    caption: 海で最も危険な透明の刺客
+    narration: そして第1位、ハコクラゲ。透明でほぼ見えない体に長い触手を持ち、海で最も危険な生物のひとつと言われています。
+    stock_queries:
+      - box jellyfish swimming clear tentacles
+      - transparent jellyfish dark water glowing
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '毒が強い動物 TOP5、1位はハコクラゲ #Shorts'
+  description: |
+    一刺しで命を奪う、毒が強い動物 TOP5。
+    1位は海で最も危険なハコクラゲ。
+    小さな体に恐ろしい毒を秘めた生き物たち。
+    #Shorts #動物 #雑学 #毒 #ランキング
+  hook_caption: 1位はハコクラゲ

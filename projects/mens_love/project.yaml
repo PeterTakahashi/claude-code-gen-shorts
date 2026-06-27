@@ -16,13 +16,16 @@ chapters: []
 
 narrator:
   voice_style_id: 1310138977
+  voice_caption: "明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。"
+  voice_ref_wav: "irodori_samples/clone_ref2.wav"
+  segment_gap_sec: 0.4
   voice_speed: 1.0
   instructions: |
     Read with calm reflective intensity, first-person memoir tone.
 
 voice:
-  engine: aivis
-  endpoint: "http://127.0.0.1:10101"
+  engine: irodori
+  endpoint: "http://127.0.0.1:10104"
 
 bubbles:
   font_path: /Users/apple/dev/claude-code/webtoon-gen/assets/fonts/NotoSansJP-Regular.otf

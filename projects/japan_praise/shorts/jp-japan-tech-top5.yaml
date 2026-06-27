@@ -1,0 +1,65 @@
+id: jp-japan-tech-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 外国人が驚く日本の技術 TOP5
+  subtitle: ""
+  narration: 外国人が驚く日本の技術、トップ5。
+  duration_sec: 2.5
+  stock_query: shinkansen bullet train passing station japan
+hook:
+  narration: 世界が「どうやって作ったんだ」と驚く日本の技術。実は私たちが毎日当たり前に使っているものばかりです。
+  stock_queries:
+    - shinkansen bullet train high speed passing
+    - japanese factory robot arm assembly line
+    - tokyo city skyline night technology lights
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 全自動タクシードア
+    caption: 運転手がボタンで自動開閉
+    narration: 第5位、自動で開くタクシーのドア。運転手がボタンで開け閉めする仕組みで、海外から来た人がまず驚く技術です。
+    stock_queries:
+      - japanese taxi door opening street
+      - tokyo taxi cab passenger getting in
+    sfx_prompt: soft chime, car door open
+  - rank: 4
+    ja_name: 多機能トイレ
+    caption: 温水・暖房・自動洗浄
+    narration: 第4位、ハイテクトイレ。温水洗浄、便座暖房、自動開閉まで、外国人が一番持ち帰りたがる日本の技術です。
+    stock_queries:
+      - modern japanese toilet control panel buttons
+      - clean bathroom washlet hotel japan
+    sfx_prompt: gentle electronic beep
+  - rank: 3
+    ja_name: 温かい飲み物の自販機
+    caption: 24時間どこでもホット
+    narration: 第3位、ホットもコールドも出る自販機。冬は温かい缶コーヒー、夏は冷えた飲み物が、街のどこでも24時間買えます。
+    stock_queries:
+      - japanese vending machine drinks street night
+      - hot canned coffee vending machine winter
+    sfx_prompt: vending machine button beep, coin drop
+  - rank: 2
+    ja_name: 地震に耐える建築
+    caption: 高層ビルが揺れて守る
+    narration: 第2位、地震に耐える建築技術。免震構造で高層ビルがしなやかに揺れ、世界有数の地震大国を支えています。
+    stock_queries:
+      - tokyo skyscraper high rise building
+      - construction site building structure japan
+    sfx_prompt: low rumble, structural creak
+  - rank: 1
+    ja_name: 新幹線
+    caption: 平均遅延わずか1分未満
+    narration: そして第1位、新幹線。半世紀以上、死亡事故ゼロを続け、平均遅延は1分未満。世界が手本にする日本の誇りです。
+    stock_queries:
+      - shinkansen bullet train passing platform fast
+      - shinkansen train station tokyo departure
+    sfx_prompt: dramatic finale chime, train whoosh
+ja:
+  title: '外国人が驚く日本の技術 TOP5、1位は新幹線 #Shorts'
+  description: |
+    世界が驚く日本の技術トップ5。
+    1位は半世紀以上死亡事故ゼロの新幹線。
+    自販機からトイレまで、毎日使う日本のすごさを30秒で。
+    #Shorts #日本 #技術 #新幹線 #日本礼賛
+  hook_caption: 1位は新幹線、世界が手本にする技術

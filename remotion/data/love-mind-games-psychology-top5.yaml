@@ -1,0 +1,34 @@
+id: love-mind-games-psychology-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/love_psych/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 駆け引きの心理学 TOP5
+  subtitle: ''
+  narration: 恋愛の駆け引きに隠れた、心理学で語られる仕組みトップ5。
+  duration_sec: 2.5
+  clip: stock/love-mind-games-psychology-top5/rank5__q0/v_envato_798e868b.mp4
+entries:
+- rank: 5
+  ja_name: 希少性の原理
+  en_name: ''
+  caption: 手に入りにくいほど惹かれる
+  narration: 第5位、希少性の原理。手に入りにくいものほど価値を感じやすいという心理が働くと言われています。ただし冷たくしすぎると逆効果になりやすいそうです。
+  duration_sec: 5.5
+  clip: stock/love-mind-games-psychology-top5/rank5__q0/v_envato_798e868b.mp4
+  clips:
+  - stock/love-mind-games-psychology-top5/rank5__q0/v_envato_798e868b.mp4
+  - stock/love-mind-games-psychology-top5/rank5__q1/v_envato_0025b4a0.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft tense chime
+hook:
+  narration: 恋愛の駆け引きには心理学で説明される仕組みがあると言われています。ただし使いすぎは逆効果になりやすい点も見ていきましょう。
+  duration_sec: 4.0
+  clips:
+  - stock/love-mind-games-psychology-top5/rank5__q0/v_envato_798e868b.mp4

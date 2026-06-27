@@ -1,0 +1,65 @@
+id: astro-earthlike-exoplanets-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 地球に最も似た系外惑星 TOP5
+  subtitle: ""
+  narration: 第二の地球かもしれない、地球に最も似た系外惑星トップ5。
+  duration_sec: 2.5
+  stock_query: earth like exoplanet rotating space stars
+hook:
+  narration: 宇宙には、地球そっくりの惑星が次々と見つかっています。その中で、最も第二の地球に近いのはどれでしょう。
+  stock_queries:
+    - earth from space blue planet rotating
+    - distant exoplanet orbiting red star space
+    - milky way galaxy stars night sky timelapse
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: ケプラー452b
+    caption: 地球のいとこと呼ばれる星
+    narration: 第5位、ケプラー452b。太陽によく似た恒星をまわり、その軌道は地球とそっくりで、地球のいとこと呼ばれています。
+    stock_queries:
+      - earth like planet orbiting sun like star
+      - rocky exoplanet surface space illustration
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: ケプラー186f
+    caption: 初の地球サイズ生命圏惑星
+    narration: 第4位、ケプラー186f。地球とほぼ同じ大きさで、水が液体でいられる生命居住可能領域に見つかった、最初の惑星です。
+    stock_queries:
+      - earth sized rocky planet habitable zone space
+      - red dwarf star with orbiting planet
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: トラピスト1e
+    caption: 7惑星系の有力候補
+    narration: 第3位、トラピスト1e。ひとつの星を7つの惑星がまわる系の一員で、岩石でできた表面に海がある可能性が指摘されています。
+    stock_queries:
+      - seven planets orbiting small red star space
+      - rocky planet with oceans clouds space view
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: TOI700d
+    caption: TESSが見つけた地球サイズ
+    narration: 第2位、TOI700d。NASAの探査衛星テスが発見した、地球サイズで生命居住可能領域をまわる惑星です。
+    stock_queries:
+      - space telescope satellite observing exoplanet
+      - earth like planet blue oceans rotating space
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: プロキシマb
+    caption: 隣の恒星をまわる最有力候補
+    narration: そして第1位、プロキシマb。太陽から最も近い恒星をまわり、わずか約4.2光年先にある、最も身近な第二の地球候補です。
+    stock_queries:
+      - proxima centauri red dwarf star and planet
+      - earth like exoplanet near bright red star space
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '地球に最も似た系外惑星 TOP5、1位は隣のプロキシマb #Shorts'
+  description: |
+    第二の地球かもしれない、地球によく似た系外惑星をランキング形式で解説。
+    ケプラー452bから、わずか約4.2光年先のプロキシマbまで。
+    人類が次に目指す星はどれでしょう。
+    #Shorts #宇宙 #系外惑星 #第二の地球 #プロキシマ
+  hook_caption: 1位は隣の星をまわるプロキシマb

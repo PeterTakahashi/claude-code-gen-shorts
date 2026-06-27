@@ -1,0 +1,66 @@
+id: jp-traditional-culture-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 外国人が憧れる日本の伝統文化 TOP5
+  subtitle: ""
+  narration: 外国人が憧れる日本の伝統文化、トップ5。
+  duration_sec: 2.5
+  stock_query: kyoto temple traditional japanese architecture
+hook:
+  narration: 何百年も受け継がれてきた、日本の伝統文化。世界中の人が一度は体験したいと憧れる、トップ5を紹介します。
+  stock_queries:
+    - kyoto geisha walking traditional street
+    - japanese tea ceremony matcha bowl
+    - mount fuji cherry blossom temple japan
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 折り紙
+    caption: 一枚の紙が芸術になる
+    narration: 第5位、折り紙。一枚の紙を折るだけで鶴や花を作る日本の伝統。今では世界中で楽しまれ、数学や宇宙工学にも応用されています。
+    stock_queries:
+      - hands folding origami paper crane
+      - colorful origami cranes display japan
+    sfx_prompt: soft paper fold rustle
+  - rank: 4
+    ja_name: 書道
+    caption: 筆と墨で描く心の文字
+    narration: 第4位、書道。筆と墨で文字を美しく描く芸術です。一筆に集中する精神性は、海外でアートとして高く評価されています。
+    stock_queries:
+      - calligraphy brush writing kanji ink japan
+      - hand brushstroke black ink white paper
+    sfx_prompt: brush stroke soft, ink ambient
+  - rank: 3
+    ja_name: 着物
+    caption: 世界が憧れる民族衣装
+    narration: 第3位、着物。繊細な柄と色彩を持つ日本の民族衣装で、観光客が京都で着付けを体験するのが大人気になっています。
+    stock_queries:
+      - woman wearing kimono kyoto street walking
+      - colorful kimono fabric pattern detail
+    sfx_prompt: soft fabric rustle, gentle koto note
+  - rank: 2
+    ja_name: 茶道
+    caption: 一杯のお茶に宿る精神
+    narration: 第2位、茶道。一杯の抹茶を点てる所作に、おもてなしと禅の精神が宿ります。その奥深さに世界中の人が魅了されます。
+    stock_queries:
+      - tea ceremony whisking matcha tatami room
+      - traditional japanese tea house interior
+    sfx_prompt: water pour soft, bamboo whisk
+  - rank: 1
+    ja_name: 寺と神社
+    caption: 千年続く祈りの場
+    narration: そして第1位、寺と神社。京都や奈良には千年以上前の建築が今も残り、人々が祈りを捧げます。その荘厳さは世界遺産にも選ばれています。
+    stock_queries:
+      - kyoto golden temple kinkakuji reflection
+      - shrine torii gate fushimi inari japan
+    sfx_prompt: dramatic finale chime, temple bell
+ja:
+  title: '外国人が憧れる日本の伝統文化 TOP5、1位は寺と神社 #Shorts'
+  description: |
+    何百年も受け継がれてきた、日本の伝統文化。
+    世界中の人が一度は体験したいと憧れる、トップ5。
+    1位は千年続く祈りの場、寺と神社。
+    折り紙・書道・着物・茶道まで30秒で。
+    #Shorts #日本 #伝統文化 #日本文化 #日本礼賛
+  hook_caption: 1位は寺と神社
