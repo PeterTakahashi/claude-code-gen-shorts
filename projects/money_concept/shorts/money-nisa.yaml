@@ -1,0 +1,67 @@
+id: money-nisa
+composition: concept-explainer
+voice_speed: 1.35
+accent: '#34d399'
+background: japanese yen banknotes finance dark background
+scenes:
+- kind: title
+  title: NISAとは？
+  subtitle: 利益に税金がかからない投資制度
+  lottie: lottie/concept.json
+  narration: 投資で得た利益、普通なら税金で約2割も持っていかれます。でもNISAを使えば、その税金がゼロ。知らないと損する非課税制度を30秒で解説します。
+  caption: 利益が非課税になる「NISA」
+  icons:
+  - lucide:landmark
+  - lucide:percent
+  - lucide:piggy-bank
+  - lucide:trending-up
+  - lucide:japanese-yen
+  bg_queries:
+  - japanese yen banknotes counting dark
+  - stock market green candles chart dark
+  - calculator tax documents desk dark
+- kind: diagram
+  header: 通常の投資 vs NISA
+  bg_query: stock market chart green candles dark
+  nodes:
+  - icon: lucide:trending-up
+    label: 投資の利益
+  - icon: lucide:receipt
+    label: 通常は課税
+  - icon: lucide:shield-check
+    label: NISAは非課税
+  narration: 通常の口座では、増えた利益に税金がかかります。ところがNISA口座の中で増えた分には、その税金がかからない。だから手元に残るお金がぐっと増えるんです。
+  caption: 利益への税金がゼロに
+  layout: horizontal
+- kind: points
+  header: NISAが向いている人
+  bg_query: person using smartphone investing app dark
+  items:
+  - icon: lucide:clock
+    text: 長期でじっくり育てたい
+  - icon: lucide:repeat
+    text: 毎月コツコツ積み立てたい
+  - icon: lucide:sprout
+    text: これから投資を始める
+  narration: NISAが力を発揮するのは三つの人。一、長期でじっくり資産を育てたい人。二、毎月コツコツ積み立てたい人。三、これから投資を始める初心者です。
+  caption: 長期・積立・初心者向け
+- kind: diagram
+  header: NISAで気をつけること
+  bg_query: calculator finance desk dark
+  nodes:
+  - icon: lucide:landmark
+    label: 投資枠に上限
+  - icon: lucide:circle-alert
+    label: 元本保証なし
+  - icon: lucide:line-chart
+    label: 値動きはある
+  narration: ただし注意点も。非課税で投資できる枠には上限があります。そして投資なので元本保証はなく、値動きもあります。長く続けてリスクを抑えるのがコツです。
+  caption: 上限あり・元本保証なし
+ja:
+  title: 'NISAとは？利益が非課税になる投資制度を30秒で #Shorts'
+  description: '投資の利益にかかる税金がゼロになる「NISA」。長期・積立・初心者に向いた非課税制度の基本を30秒で解説。
+
+    #Shorts #お金 #投資 #NISA #資産運用 #節税
+
+    '
+  hook_caption: 利益が非課税になる「NISA」

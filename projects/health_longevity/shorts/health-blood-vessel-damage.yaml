@@ -1,0 +1,74 @@
+id: health-blood-vessel-damage
+composition: remotion-toplist
+voice_style_id: 1310138977
+voice_speed: 1.35
+title:
+  text: 血管を詰まらせる朝の習慣 TOP5
+  subtitle: ""
+  narration: 血管を詰まらせる朝の悪い習慣、トップ5。
+  duration_sec: 2.5
+  stock_query: human heart anatomy 3d rendering
+hook:
+  narration: 朝起きてから1時間以内の習慣が、あなたの血管を10年早く老化させているかもしれません。心筋梗塞と脳卒中は、午前中に最も多く発生します。
+  stock_queries:
+    - blood vessels human body anatomy
+    - heart beating animation close up
+    - hospital emergency ambulance siren
+heygen:
+  avatar_id: a175805a5f02471e819a50dd0e2be452
+  opener_text: 血管を詰まらせる朝の習慣、トップ5。
+scene_change_sfx: short low rumble transition, medical alert
+entries:
+  - rank: 5
+    ja_name: 朝の冷水シャワー
+    caption: 血管が急収縮、心筋梗塞リスク
+    narration: 第5位、起き抜けの冷水シャワー。血管が一気に収縮し、特に50代以降は心筋梗塞のリスクが高まります。
+    stock_queries:
+      - cold shower water close up
+      - bathroom shower head spray
+      - elderly person bathroom slip
+    sfx_prompt: cold splash warning chime
+  - rank: 4
+    ja_name: 朝食抜きの空腹コーヒー
+    caption: 胃酸と血糖スパイクのダブル攻撃
+    narration: 第4位、朝食抜きでブラックコーヒーだけ。空腹に強いカフェインで、胃と血管が同時にダメージを受けます。
+    stock_queries:
+      - black coffee morning cup steam
+      - empty stomach acidity diagram
+      - tired person mug morning kitchen
+    sfx_prompt: coffee pour warning tone
+  - rank: 3
+    ja_name: 起き抜けのタバコ
+    caption: 普通の喫煙者より発がんリスク1.6倍
+    narration: 第3位、起床から1時間以内の喫煙。研究で、普通の喫煙者よりも発がんリスクが1.6倍高いと報告されています。
+    stock_queries:
+      - cigarette smoke ashtray morning
+      - lungs xray smoker damage
+      - hand holding cigarette close up
+    sfx_prompt: dim somber warning
+  - rank: 2
+    ja_name: 朝の高塩分食
+    caption: 味噌汁＋漬物＋干物の三重攻撃
+    narration: 第2位、伝統的な高塩分の朝食。味噌汁、漬物、干物の組み合わせで、午前中の血圧が一気に跳ね上がります。
+    stock_queries:
+      - japanese traditional breakfast salty
+      - miso soup pickle plate close
+      - blood pressure cuff measurement
+    sfx_prompt: blood pressure rising alarm
+  - rank: 1
+    ja_name: 起床直後の急な動き
+    caption: 起き上がった直後は脳出血リスク最大
+    narration: そして第1位、起床直後の急な動き。寝起きの30分は血圧が乱高下し、心筋梗塞と脳卒中が最も多発する魔の時間帯です。
+    stock_queries:
+      - person waking up bed morning rushed
+      - alarm clock ringing close up
+      - hospital emergency stretcher rush
+    sfx_prompt: dramatic finale ominous alarm
+ja:
+  title: '血管を詰まらせる朝の習慣 TOP5、1位は起き抜けの急動作 #Shorts'
+  description: |
+    心筋梗塞と脳卒中を呼び込む朝の悪い習慣 TOP5。
+    1位は起床直後の急な動き、寝起き30分は魔の時間帯。
+    血管を10年若返らせるために避けるべき習慣を30秒で。
+    #Shorts #健康 #血管 #心筋梗塞
+  hook_caption: 1位は起き抜けの急動作

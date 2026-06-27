@@ -1,0 +1,56 @@
+id: health-doctor-avoid-supplements
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+title:
+  text: 医者が自分では飲まないサプリ TOP5
+  subtitle: ''
+  narration: 医者が自分では絶対に飲まない、サプリトップ5。
+  duration_sec: 3.0
+  clip: stock/health-doctor-avoid-supplements/title/v_00_pexels_6344516.mp4
+entries:
+- rank: 5
+  ja_name: 鉄サプリの過剰摂取
+  en_name: ''
+  caption: 不足してない人には逆効果
+  narration: 第5位、鉄分サプリの過剰摂取。貧血ではない人が飲むと、肝臓や心臓に負担がかかります。
+  duration_sec: 5.5
+  clip: stock/health-doctor-avoid-supplements/rank5_/v_00_pexels_11075637.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: pill bottle shake, soft warning beep
+- rank: 4
+  ja_name: カルシウム単独の大量摂取
+  en_name: ''
+  caption: 心血管リスクの研究報告あり
+  narration: 第4位、カルシウムをサプリで大量に摂取すること。食事ではなくサプリ単独だと、心血管リスクが上がる研究があります。
+  duration_sec: 5.5
+  clip: stock/health-doctor-avoid-supplements/rank4_/v_00_pexels_4492588.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: medicine bottle clatter, cardiac monitor
+- rank: 3
+  ja_name: 高用量ビタミンE
+  en_name: ''
+  caption: 前立腺がんリスク上昇の報告
+  narration: 第3位、高用量のビタミンE。アメリカの大規模研究、SELECT試験で、前立腺がんリスクが上がる結果が出ています。
+  duration_sec: 5.5
+  clip: stock/health-doctor-avoid-supplements/rank3_e/v_00_pexels_13048931.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: ominous low chime, medical warning
+- rank: 2
+  ja_name: βカロチン高用量
+  en_name: ''
+  caption: 喫煙者では肺がんリスク上昇
+  narration: 第2位、βカロチンサプリの高用量摂取。喫煙者が摂ると肺がんリスクが上がる、複数のメタ解析で示されています。
+  duration_sec: 5.5
+  clip: stock/health-doctor-avoid-supplements/rank2_/v_00_pexels_5793717.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: hospital beep, low warning
+- rank: 1
+  ja_name: 効能をうたう万能サプリ
+  en_name: ''
+  caption: 薬機法違反の広告に注意
+  narration: そして第1位、ガンや認知症に効く、と効能をうたう万能サプリ。日本では薬機法違反の可能性が高く、医者は絶対に手を出しません。
+  duration_sec: 5.5
+  clip: stock/health-doctor-avoid-supplements/rank1_/v_00_pexels_4492623.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: ominous finale, distorted bell

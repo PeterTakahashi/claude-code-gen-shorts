@@ -1,0 +1,86 @@
+id: jp-foreigner-shock-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+heygen:
+  avatar_id: a175805a5f02471e819a50dd0e2be452
+  opener_text: 外国人が日本で衝撃を受けたこと、トップ5。
+title:
+  text: 外国人が日本で衝撃を受けたこと TOP5
+  subtitle: ''
+  narration: 外国人観光客が日本で衝撃を受けたこと、トップ5。
+  duration_sec: 2.5
+  clip: stock/jp-foreigner-shock-top5/title/v_00_pexels_18662635.mp4
+entries:
+- rank: 5
+  ja_name: 自販機で温かい食べ物
+  en_name: ''
+  caption: 24時間どこでも、おでん・パン・たこ焼き
+  narration: 第5位、自販機で温かい食べ物が買えること。おでん、たこ焼き、パンまで24時間、どこでも買える国は日本だけです。
+  duration_sec: 5.5
+  clip: stock/jp-foreigner-shock-top5/rank5__q0/v_00_pexels_17423578.mp4
+  clips:
+  - stock/jp-foreigner-shock-top5/rank5__q0/v_00_pexels_17423578.mp4
+  - stock/jp-foreigner-shock-top5/rank5__q1/v_00_pexels_4834841.mp4
+  - stock/jp-foreigner-shock-top5/rank5__q2/v_00_pexels_35813431.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: vending machine button beep, coin drop
+- rank: 4
+  ja_name: 電車が時刻表通り
+  en_name: ''
+  caption: 平均遅延0.6分、神レベルの正確さ
+  narration: 第4位、電車が時刻表通りに来ること。日本の新幹線の平均遅延は1年で0.6分、世界の交通史で最も正確とされています。
+  duration_sec: 5.5
+  clip: stock/jp-foreigner-shock-top5/rank4__q0/v_00_pexels_35204080.mp4
+  clips:
+  - stock/jp-foreigner-shock-top5/rank4__q0/v_00_pexels_35204080.mp4
+  - stock/jp-foreigner-shock-top5/rank4__q1/v_00_pexels_17371342.mp4
+  - stock/jp-foreigner-shock-top5/rank4__q2/v_00_pexels_6574291.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: train whistle, station ambient
+- rank: 3
+  ja_name: 街にゴミ箱がない
+  en_name: ''
+  caption: なのにゴミも落ちていない
+  narration: 第3位、街中にゴミ箱がほぼ無いのに、ゴミが落ちていないこと。みんな持ち帰るという文化を、外国人は信じられません。
+  duration_sec: 5.5
+  clip: stock/jp-foreigner-shock-top5/rank3__q0/v_00_pexels_6447233.mp4
+  clips:
+  - stock/jp-foreigner-shock-top5/rank3__q0/v_00_pexels_6447233.mp4
+  - stock/jp-foreigner-shock-top5/rank3__q1/v_00_pexels_32979982.mp4
+  - stock/jp-foreigner-shock-top5/rank3__q2/v_00_pexels_7551328.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: gentle wind ambient
+- rank: 2
+  ja_name: コンビニの完成度
+  en_name: ''
+  caption: 食事・ATM・宅配・コピー、全部
+  narration: 第2位、コンビニで何でも揃うこと。食事、ATM、宅配、コピー、税金支払いまで、海外コンビニとは別物のクオリティです。
+  duration_sec: 5.5
+  clip: stock/jp-foreigner-shock-top5/rank2__q0/v_00_pexels_36017334.mp4
+  clips:
+  - stock/jp-foreigner-shock-top5/rank2__q0/v_00_pexels_36017334.mp4
+  - stock/jp-foreigner-shock-top5/rank2__q1/v_00_pexels_36017334.mp4
+  - stock/jp-foreigner-shock-top5/rank2__q2/v_00_pexels_37376123.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: convenience store door chime, bag rustle
+- rank: 1
+  ja_name: 落とし物が戻ってくる
+  en_name: ''
+  caption: 東京で財布の戻る確率は約99%
+  narration: そして第1位、落とし物が戻ってくること。東京で財布を落としても返ってくる確率は約99%、世界トップの治安と道徳観の証拠です。
+  duration_sec: 5.5
+  clip: stock/jp-foreigner-shock-top5/rank1__q0/v_00_pexels_27974578.mp4
+  clips:
+  - stock/jp-foreigner-shock-top5/rank1__q0/v_00_pexels_27974578.mp4
+  - stock/jp-foreigner-shock-top5/rank1__q1/v_00_pexels_6192867.mp4
+  - stock/jp-foreigner-shock-top5/rank1__q2/v_00_pexels_32284502.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: gentle finale chime, respect uplift
+hook:
+  narration: 自分の財布を駅に落として、戻ってくる確率99%。世界中の常識を覆す日本の日常を、外国人はこう驚きます。
+  duration_sec: 4.0
+  clips:
+  - stock/jp-foreigner-shock-top5/hook_q0/v_00_pexels_18624151.mp4
+  - stock/jp-foreigner-shock-top5/hook_q1/v_00_pexels_20666366.mp4
+  - stock/jp-foreigner-shock-top5/hook_q2/v_00_pexels_10481002.mp4

@@ -214,6 +214,35 @@ class ProjectContext:
         return self.raw.get("voice", {}).get("endpoint")
 
     @property
+    def voice_engine(self) -> str:
+        """TTS engine for Japanese narration: 'aivis' (default) or 'irodori'."""
+        return str(self.raw.get("voice", {}).get("engine", "aivis"))
+
+    @property
+    def narrator_voice_caption(self) -> str | None:
+        """VoiceDesign caption (voice description) for the Irodori-TTS backend."""
+        return self.raw.get("narrator", {}).get("voice_caption")
+
+    @property
+    def narrator_voice_ref_wav(self) -> str | None:
+        """Anchor WAV path for Irodori zero-shot timbre locking (pins voice
+        identity across all segments). Relative paths resolve against the
+        project directory. Returns an absolute path string, or None."""
+        v = self.raw.get("narrator", {}).get("voice_ref_wav")
+        if not v:
+            return None
+        p = Path(v)
+        if not p.is_absolute():
+            p = self.project_dir / p
+        return str(p)
+
+    @property
+    def narrator_segment_gap_sec(self) -> float:
+        """Trailing silence (seconds) appended to each Irodori narration segment
+        so consecutive lines have a pause between them. 0 = no gap."""
+        return float(self.raw.get("narrator", {}).get("segment_gap_sec", 0.0) or 0.0)
+
+    @property
     def bubble_font_path(self) -> str:
         return self.raw.get("bubbles", {}).get("font_path", "")
 

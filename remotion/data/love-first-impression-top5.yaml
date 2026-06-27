@@ -1,0 +1,79 @@
+id: love-first-impression-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/love_psych/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 第一印象を決める心理 TOP5
+  subtitle: ''
+  narration: 出会って数秒で印象が決まる、第一印象を左右する心理トップ5。
+  duration_sec: 2.5
+  clip: stock/love-first-impression-top5/rank5__q0/v_envato_0aa98b25.mp4
+entries:
+- rank: 5
+  ja_name: 服装と清潔感
+  en_name: ''
+  caption: 中身の前に目に入る
+  narration: 第5位、服装と清潔感。話す前にまず目に入る要素で、相手の印象を大きく左右する傾向があると言われています。
+  duration_sec: 5.5
+  clip: stock/love-first-impression-top5/rank5__q0/v_envato_0aa98b25.mp4
+  clips:
+  - stock/love-first-impression-top5/rank5__q0/v_envato_0aa98b25.mp4
+  - stock/love-first-impression-top5/rank5__q1/v_envato_98d2fddf.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: 声のトーン
+  en_name: ''
+  caption: 内容より響き
+  narration: 第4位、声のトーン。話す内容そのものより、声の高さや響きが印象に残りやすいと心理学では言われています。
+  duration_sec: 5.5
+  clip: stock/love-first-impression-top5/rank4__q1/v_envato_e1b07362.mp4
+  clips:
+  - stock/love-first-impression-top5/rank4__q1/v_envato_e1b07362.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: gentle tone chime
+- rank: 3
+  ja_name: 姿勢と立ち振る舞い
+  en_name: ''
+  caption: 自信は形に出る
+  narration: 第3位、姿勢と立ち振る舞い。背筋の伸びた落ち着いた所作は、自信があるように見られやすい傾向があるそうです。
+  duration_sec: 5.5
+  clip: stock/love-first-impression-top5/rank3__q0/v_envato_f0fd93ac.mp4
+  clips:
+  - stock/love-first-impression-top5/rank3__q0/v_envato_f0fd93ac.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft rising chime
+- rank: 2
+  ja_name: 笑顔
+  en_name: ''
+  caption: 警戒を一瞬で解く
+  narration: 第2位、笑顔。自然な笑顔は相手の警戒心を和らげ、近づきやすい印象を作ると言われています。
+  duration_sec: 5.5
+  clip: stock/love-first-impression-top5/rank2__q0/v_envato_31115f3e.mp4
+  clips:
+  - stock/love-first-impression-top5/rank2__q0/v_envato_31115f3e.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: bright cheerful chime
+- rank: 1
+  ja_name: 目を見て話す
+  en_name: ''
+  caption: 視線が信頼を生む
+  narration: そして第1位、目を見て話すこと。適度なアイコンタクトは誠実さや関心を伝え、第一印象を決める最大の要素になりやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/love-first-impression-top5/rank1__q0/v_envato_24e5b003.mp4
+  clips:
+  - stock/love-first-impression-top5/rank1__q0/v_envato_24e5b003.mp4
+  - stock/love-first-impression-top5/rank1__q1/v_envato_a306949e.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 第一印象は出会って数秒で決まり、その後も影響し続けると言われています。何が印象を左右するのか見ていきましょう。
+  duration_sec: 4.0
+  clips:
+  - stock/love-first-impression-top5/hook_q1/v_envato_e1b07362.mp4

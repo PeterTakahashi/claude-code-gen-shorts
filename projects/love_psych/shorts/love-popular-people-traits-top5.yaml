@@ -1,0 +1,65 @@
+id: love-popular-people-traits-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: モテる人の心理的特徴 TOP5
+  subtitle: ""
+  narration: 自然と人を惹きつける、モテる人に共通する心理的特徴トップ5。
+  duration_sec: 2.5
+  stock_query: confident smiling woman laughing group friends cafe
+hook:
+  narration: モテる人は顔やスペックではなく、ある心理的なクセを持っていると言われています。今日からまねできる特徴を見ていきましょう。
+  stock_queries:
+    - cheerful man laughing with friends outdoor
+    - woman warm smile eye contact conversation
+    - happy couple talking laughing coffee shop
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 機嫌が安定している
+    caption: 一緒にいて安心できる
+    narration: 第5位、機嫌が安定していること。感情の波が小さい人ほど、一緒にいて安心できると感じられやすい傾向があると言われています。
+    stock_queries:
+      - calm relaxed man smiling park bench
+      - woman peaceful content expression sunlight
+    sfx_prompt: soft warm chime
+  - rank: 4
+    ja_name: よく笑う
+    caption: 笑顔は伝染する
+    narration: 第4位、よく笑うこと。笑顔は周囲に伝染し、その場の空気を明るくする力があると心理学では言われています。
+    stock_queries:
+      - woman laughing joyfully friends restaurant
+      - group friends laughing together outdoor
+    sfx_prompt: bright cheerful chime
+  - rank: 3
+    ja_name: 聞き上手
+    caption: 話すより聴く
+    narration: 第3位、聞き上手であること。自分が話すより相手の話に関心を向ける人は、好意を持たれやすい傾向があるそうです。
+    stock_queries:
+      - woman listening attentively nodding conversation
+      - man leaning in listening to friend cafe
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: 自分を持っている
+    caption: 流されない芯がある
+    narration: 第2位、自分を持っていること。他人に流されすぎない芯のある態度は、魅力として映りやすいと言われています。
+    stock_queries:
+      - confident woman standing city street smiling
+      - determined man calm expression outdoor portrait
+    sfx_prompt: confident rising chime
+  - rank: 1
+    ja_name: 他人を否定しない
+    caption: 一緒にいると自分を好きになれる
+    narration: そして第1位、他人を否定しないこと。相手を受け入れる姿勢が、一緒にいると自分を好きになれるという感覚を生み、最大の魅力になりやすいと言われています。
+    stock_queries:
+      - couple smiling supportive holding hands park
+      - woman encouraging friend warm smile cafe
+    sfx_prompt: dramatic finale chime
+ja:
+  title: 'モテる人の心理的特徴 TOP5、1位は他人を否定しないこと #Shorts'
+  description: |
+    自然と人を惹きつけるモテる人の心理的特徴 TOP5。
+    1位は相手を否定せず受け入れる姿勢。
+    顔やスペックではない、今日からまねできる特徴を30秒で。
+    #Shorts #恋愛心理 #心理学 #モテる #恋愛
+  hook_caption: 1位は他人を否定しないこと

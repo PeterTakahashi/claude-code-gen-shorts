@@ -1,0 +1,65 @@
+id: menslove-reliable-man-traits
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 女性に頼られる男の特徴 TOP5
+  subtitle: ""
+  narration: 女性が思わず頼りたくなる、男の特徴トップ5。
+  duration_sec: 2.5
+  stock_query: dependable man calm confident smiling portrait
+hook:
+  narration: 強がる男より、安心して頼れる男がモテると言われています。頼られる男に共通する特徴を集めました。
+  stock_queries:
+    - reliable man calm confident standing outdoors
+    - man helping woman supportive smiling
+    - calm man steady expression portrait
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 決断が早い
+    caption: 迷わず決められる
+    narration: 第5位、決断が早いこと。どこで食べるか迷ったとき、さっと決めてくれる男性は、頼もしく感じてもらいやすいと言われています。
+    stock_queries:
+      - man making decision confident pointing
+      - man choosing menu restaurant decisive
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: 約束を必ず守る
+    caption: 言ったことを守る
+    narration: 第4位、約束を必ず守ること。小さな約束も守り続ける男性は、信頼の積み重ねで頼れる存在になりやすいです。
+    stock_queries:
+      - man keeping promise handshake trust
+      - man reliable meeting on time street
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: 感情的にならない
+    caption: 慌てず落ち着いている
+    narration: 第3位、トラブルでも感情的にならないこと。慌てず落ち着いて対応できる男性は、いざという時に頼りになると感じてもらいやすいです。
+    stock_queries:
+      - calm man composed problem solving
+      - man staying calm steady expression
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: さりげなく支える
+    caption: 見返りを求めない
+    narration: 第2位、さりげなく支えること。恩着せがましくなく、必要なときにそっと手を貸せる男性は、安心して頼れると言われています。
+    stock_queries:
+      - man quietly helping woman supportive
+      - man offering help kind gesture
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: 自分の弱さも認める
+    caption: 強がらず正直でいる
+    narration: そして第1位、自分の弱さも認められること。できないことを正直に言える男性ほど、かえって信頼され、本当の意味で頼られやすいと言われています。
+    stock_queries:
+      - man honest sincere conversation calm
+      - man humble genuine expression portrait
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '女性に頼られる男の特徴 TOP5、1位は弱さも認められること #Shorts'
+  description: |
+    女性が思わず頼りたくなる男の特徴 TOP5。
+    決断の早さ・約束を守る・感情的にならないなど、頼られる男の共通点を解説。
+    1位は自分の弱さも認められること。
+    #Shorts #恋愛 #モテ #男性心理 #自分磨き
+  hook_caption: 1位は弱さも認められること

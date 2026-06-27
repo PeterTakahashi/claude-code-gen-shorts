@@ -1,0 +1,84 @@
+id: math-history-equations
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/math/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 歴史を変えた数式 TOP5
+  subtitle: ''
+  narration: 歴史を変えた数式トップ5。
+  duration_sec: 2.5
+  clip: stock/math-history-equations/title/v_envato_2e9abdf9.mp4
+entries:
+- rank: 5
+  ja_name: ピタゴラスの定理
+  en_name: ''
+  caption: 建築と測量の土台
+  narration: 第5位、ピタゴラスの定理。直角三角形の斜辺の二乗は、他の二辺の二乗の和。建築や測量の基礎になりました。
+  duration_sec: 5.5
+  clip: stock/math-history-equations/rank5__q0/v_envato_22bf97f5.mp4
+  clips:
+  - stock/math-history-equations/rank5__q0/v_envato_22bf97f5.mp4
+  - stock/math-history-equations/rank5__q1/v_envato_0a467b9f.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: マクスウェル方程式
+  en_name: ''
+  caption: 電波を生んだ式
+  narration: 第4位、マクスウェル方程式。電気と磁気を一つにまとめ、電波の存在を予言。無線通信やスマホの源です。
+  duration_sec: 5.5
+  clip: stock/math-history-equations/rank4__q0/v_envato_7d539506.mp4
+  clips:
+  - stock/math-history-equations/rank4__q0/v_envato_7d539506.mp4
+  - stock/math-history-equations/rank4__q1/v_envato_bc9aa551.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: electronic shimmer
+- rank: 3
+  ja_name: 万有引力の法則
+  en_name: ''
+  caption: 天と地を結んだ式
+  narration: 第3位、ニュートンの万有引力の法則。落ちるリンゴと、回る惑星を、同じ一つの式で説明してみせました。
+  duration_sec: 5.5
+  clip: stock/math-history-equations/rank3__q0/v_envato_6367aee6.mp4
+  clips:
+  - stock/math-history-equations/rank3__q0/v_envato_6367aee6.mp4
+  - stock/math-history-equations/rank3__q1/v_envato_76d2cb76.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: rising sparkle
+- rank: 2
+  ja_name: イコール・エムシー二乗
+  en_name: ''
+  caption: 質量がエネルギーに
+  narration: 第2位、イー・イコール・エムシー二乗。質量とエネルギーは同じもの。わずかな質量が、太陽や原子力の巨大な力に変わります。
+  duration_sec: 5.5
+  clip: stock/math-history-equations/rank2__q0/v_envato_23ad40b1.mp4
+  clips:
+  - stock/math-history-equations/rank2__q0/v_envato_23ad40b1.mp4
+  - stock/math-history-equations/rank2__q1/v_envato_7acd8951.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: bright bell
+- rank: 1
+  ja_name: オイラーの等式
+  en_name: ''
+  caption: 最も美しい数式
+  narration: そして第1位、オイラーの等式。最も重要な五つの数を一行に束ねた、世界一美しいと呼ばれる奇跡の数式です。
+  duration_sec: 5.5
+  clip: stock/math-history-equations/rank1__q0/v_envato_d929202f.mp4
+  clips:
+  - stock/math-history-equations/rank1__q0/v_envato_d929202f.mp4
+  - stock/math-history-equations/rank1__q1/v_envato_99841303.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: たった一行の数式が、世界を作り変えてきました。文明を動かした、伝説の方程式トップ5です。
+  duration_sec: 4.0
+  clips:
+  - stock/math-history-equations/hook_q0/v_envato_ff192107.mp4
+  - stock/math-history-equations/hook_q1/v_envato_6dba3cc6.mp4
+  - stock/math-history-equations/hook_q2/v_envato_9dd9ae51.mp4

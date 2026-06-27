@@ -1,0 +1,43 @@
+# Sample project demonstrating the Irodori-TTS (VoiceDesign) Japanese backend.
+# Male narrator voice is defined by `narrator.voice_caption` (no preset speaker).
+id: irodori_jobs_sample
+title_ja: "Irodori TTS サンプル（偉人伝）"
+title_en: "Irodori TTS Sample (Biography)"
+subject: "スティーブ・ジョブズ"
+language: ja
+
+era: "1970s–1980s"
+locale_hint: "Reed College Oregon / Cupertino California, Silicon Valley"
+
+style:
+  description: "full-color modern anime / webtoon style, soft cel shading, expressive line art, cinematic lighting, biographical drama tone"
+  negative: "speech bubbles, dialogue captions, watermark, extra fingers, distorted face, photorealistic, photograph, 3D render, real brand logos"
+
+chapters: []
+
+narrator:
+  # Voice identity now comes from the cloned reference clip (clone_ref2 = clear
+  # male). Caption only steers DELIVERY (not timbre/age), so it doesn't fight
+  # the reference voice.
+  voice_caption: "落ち着いた語り口で、丁寧に、聞き取りやすく読み上げる。"
+  # Anchor clip generated once from the caption (seed 42). Used as a zero-shot
+  # reference for EVERY segment so the timbre stays identical across the whole
+  # video (caption alone drifts per-segment). Caption still steers style; emoji
+  # in narration text still steers emotion.
+  voice_ref_wav: "irodori_samples/clone_ref2.wav"
+  # Trailing pause after each narration line so the video breathes.
+  segment_gap_sec: 0.45
+  voice_speed: 1.05
+  instructions: |
+    Calm, reflective first-person memoir tone — Steve Jobs looking back.
+
+voice:
+  engine: irodori
+  endpoint: "http://127.0.0.1:10104"
+
+bubbles:
+  font_path: /Users/apple/dev/claude-code/webtoon-gen/assets/fonts/NotoSansJP-Regular.otf
+  font_index: 0
+  font_scale: 4.0
+
+output_targets: []

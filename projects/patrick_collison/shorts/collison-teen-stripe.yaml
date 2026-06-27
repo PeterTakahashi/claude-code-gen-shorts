@@ -1,0 +1,98 @@
+id: collison-teen-stripe
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a present-day modern San Francisco
+      Stripe office hallway, a tall slim Irish-American male in his mid-30s with short
+      light-brown hair, sharp blue eyes and a calm smile, in a simple gray hoodie and dark
+      jeans, standing in front of a clean white wall with a small "/" Stripe logo, the
+      visual of "the teenager whose code now moves a trillion dollars a year".
+      Mid-shot. Same face as subject across all panels.
+  - id: p2
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a quiet 1990s rural Irish countryside
+      cottage in County Limerick at dusk, soft green hills behind, a small boy around age
+      8 in a red sweater sitting on the porch reading a thick programming book under a warm
+      porch lamp, the visual of "at age 8 he was already writing code in rural Ireland".
+      Mid-shot. Quiet rural setting.
+  - id: p3
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 2005 Dublin science exhibition
+      hall, a 16-year-old Irish boy with short light-brown hair and sharp blue eyes wearing
+      a school uniform sweater, standing proudly behind a small computer monitor showing
+      lines of his own programming language code, judges in suits inspecting it, a large
+      banner reading "BT YOUNG SCIENTIST 2005 — WINNER" in plain English, the visual of
+      "at sixteen he won Ireland's top science prize for inventing his own language".
+      Mid-shot.
+  - id: p4
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 2007 cluttered dorm room at MIT
+      in Boston, the same Irish-American teenager now 19, sitting in front of three monitors
+      with chaotic code, an empty pizza box beside him, books on auctions and economics
+      stacked on the desk, the visual of "at nineteen he built and sold a startup for five
+      million dollars from a dorm room". Mid-shot.
+  - id: p5
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 2010 small Palo Alto apartment
+      living room, the SAME Irish-American entrepreneur now 22, and his slightly younger
+      brother with similar features both in casual hoodies, hunched over two laptops, a
+      whiteboard behind them showing the words "7 LINES OF CODE = ACCEPT PAYMENTS", the
+      visual of "the brothers who hated how hard it was to take payments online". Mid-shot.
+  - id: p6
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a modern startup founder's laptop
+      screen close-up, lines of clean JavaScript code visible, a single API call replacing
+      what used to be a hundred-page bank contract shown crumpled to one side, glowing
+      dollar signs animating out of the code, the visual of "seven lines of code unlocked
+      a trillion-dollar payment market".
+  - id: p7
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a present-day large modern San
+      Francisco Stripe headquarters lobby, the SAME entrepreneur in his mid-30s with his
+      brother both in simple casual clothes, standing in front of a sleek wall labeled
+      "STRIPE — POWERING THE INTERNET ECONOMY" in plain English, a digital counter behind
+      them reading "$1,000,000,000,000+" in plain numbers, the visual of "today Stripe
+      processes over a trillion dollars a year".
+  - id: p8
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a present-day cinematic portrait
+      of the SAME Irish-American entrepreneur in his mid-30s, in a simple dark T-shirt,
+      calm steady smile, holding a paper notebook in his hand in front of a soft blurred
+      backdrop of Silicon Valley hills at golden hour, the visual of "from a cottage in
+      Limerick to a company worth a hundred billion dollars". Mid-shot.
+
+ja:
+  title: '16歳でプログラミング言語を発明したアイルランド少年、Stripe創業者 #Shorts'
+  description: |
+    16歳でアイルランドの科学賞を受賞、19歳でMITの寮から起業して5億円で売却、22歳で弟と「ネット決済を7行のコードで」のStripeを創業。今や年間1兆ドルを動かす男、パトリック・コリソンの話。
+
+    #Shorts #偉人伝 #Stripe #起業家 #コリソン
+  hook_caption: 16歳で自作プログラミング言語を発明した少年
+  series_brand: 16歳でプログラム言語を作った男
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: 16歳でアイルランドの科学賞を受賞、22歳で起業した会社が、いまや年間1兆ドルの決済を動かしている、と言ったら信じられますか。
+      caption: 22歳で起業、いま年1兆ドルを動かす男
+    - panel: p2
+      text: 主役は、Stripe共同創業者のパトリック・コリソン。1988年、アイルランドの田舎の村に生まれ、8歳から独学でプログラミングを始めた少年でした。
+      caption: アイルランドの田舎で8歳からコードを書く
+    - panel: p3
+      text: そして2005年、16歳のとき。彼は自作のプログラミング言語で、アイルランド最高峰の科学賞を受賞します。
+      caption: 16歳で自作言語が国家科学賞を受賞
+    - panel: p4
+      text: 19歳でMITに進学した彼は、寮の部屋から起業し、その会社をたった1年で約5億円で売却しました。
+      caption: 19歳でMITの寮から起業、5億円で売却
+    - panel: p5
+      text: 2010年、22歳のとき。弟のジョンと共に、ある不満からStripeを創業します。「ネットで決済を受け取るのが、なぜこんなに大変なんだ」。
+      caption: 2010年、22歳で弟とStripeを創業
+    - panel: p6
+      text: 彼らの答えは「7行のコードで決済を受け取れる」というものでした。100ページの銀行契約を、APIに置き換えたのです。
+      caption: 「7行のコードで決済」をAPIに
+    - panel: p7
+      text: その仕組みは、世界中のスタートアップに広がりました。Stripeは今、年間1兆ドル超の決済を、世界中のネット経済の裏側で動かしています。
+      caption: いまStripeは年1兆ドルの決済を動かす
+    - panel: p8
+      text: 時価総額10兆円超。アイルランドの田舎の少年が、世界最大のフィンテックを作った話でした。
+      caption: 田舎の少年が時価総額10兆円企業を作った

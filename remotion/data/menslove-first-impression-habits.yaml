@@ -1,0 +1,84 @@
+id: menslove-first-impression-habits
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/mens_love/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 第一印象を良くする習慣 TOP5
+  subtitle: ''
+  narration: 第一印象がぐっと良くなる、男の習慣トップ5。
+  duration_sec: 2.5
+  clip: stock/menslove-first-impression-habits/title/v_00_pexels_7326208.mp4
+entries:
+- rank: 5
+  ja_name: 清潔感を整える
+  en_name: ''
+  caption: 清潔感は最強の武器
+  narration: 第5位、清潔感を整えること。髪や爪、シワのない服。特別なお洒落より、清潔感のある男性が好印象を持たれやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-first-impression-habits/rank5__q0/v_00_pexels_7314348.mp4
+  clips:
+  - stock/menslove-first-impression-habits/rank5__q0/v_00_pexels_7314348.mp4
+  - stock/menslove-first-impression-habits/rank5__q1/v_00_pexels_9198209.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: 姿勢を正す
+  en_name: ''
+  caption: 背筋で自信が伝わる
+  narration: 第4位、姿勢を正すこと。背筋が伸びているだけで自信があるように見え、堂々とした印象を与えやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-first-impression-habits/rank4__q0/v_00_pexels_4992554.mp4
+  clips:
+  - stock/menslove-first-impression-habits/rank4__q0/v_00_pexels_4992554.mp4
+  - stock/menslove-first-impression-habits/rank4__q1/v_00_pexels_15615496.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 3
+  ja_name: 明るい声であいさつ
+  en_name: ''
+  caption: 第一声を明るく
+  narration: 第3位、明るい声であいさつすること。最初の一言が明るいだけで、話しかけやすい人だと感じてもらいやすいです。
+  duration_sec: 5.5
+  clip: stock/menslove-first-impression-habits/rank3__q0/v_00_pexels_6648429.mp4
+  clips:
+  - stock/menslove-first-impression-habits/rank3__q0/v_00_pexels_6648429.mp4
+  - stock/menslove-first-impression-habits/rank3__q1/v_00_pexels_5977450.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 2
+  ja_name: 相手の目を見て話す
+  en_name: ''
+  caption: 目を見ると誠実に映る
+  narration: 第2位、相手の目を見て話すこと。適度なアイコンタクトは、誠実で自信のある印象につながりやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-first-impression-habits/rank2__q0/v_00_pexels_6259134.mp4
+  clips:
+  - stock/menslove-first-impression-habits/rank2__q0/v_00_pexels_6259134.mp4
+  - stock/menslove-first-impression-habits/rank2__q1/v_00_pexels_9782713.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 1
+  ja_name: 自然な笑顔
+  en_name: ''
+  caption: 笑顔が安心感を生む
+  narration: そして第1位、自然な笑顔。緊張をほぐすやわらかい笑顔は、初対面の警戒心をほどき、もう一度会いたいと思われやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-first-impression-habits/rank1__q0/v_00_pexels_5181954.mp4
+  clips:
+  - stock/menslove-first-impression-habits/rank1__q0/v_00_pexels_5181954.mp4
+  - stock/menslove-first-impression-habits/rank1__q1/v_00_pexels_7981942.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 第一印象は数秒で決まると言われています。今日から始められる、好印象の習慣を集めました。
+  duration_sec: 4.0
+  clips:
+  - stock/menslove-first-impression-habits/hook_q0/v_00_pexels_9058056.mp4
+  - stock/menslove-first-impression-habits/hook_q1/v_00_pexels_33071103.mp4
+  - stock/menslove-first-impression-habits/hook_q2/v_00_pexels_9251265.mp4

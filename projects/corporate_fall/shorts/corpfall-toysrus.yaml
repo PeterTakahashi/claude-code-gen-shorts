@@ -1,0 +1,93 @@
+id: corpfall-toysrus
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a bright sunlit 1990s American
+      shopping mall parking lot, a massive Toys R Us storefront with the iconic giraffe
+      mascot "GEOFFREY" beside the doors, kids and parents streaming in with empty carts,
+      the visual of "the toy store that was the holy land of childhood for 70 years".
+      Wide mid-shot.
+  - id: p2
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 1948 small Washington DC
+      storefront in black-and-white period setting, an American man in his 20s named
+      Charles Lazarus standing proudly under a small hand-painted sign reading "CHILDREN'S
+      BARGAIN TOWN", the visual of "it started in 1948 as a baby furniture store".
+      Mid-shot.
+  - id: p3
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 1980s vibrant Toys R Us store
+      aisle, every shelf overflowing with branded toys — Barbie boxes, Lego bricks,
+      Transformers, Nintendo NES boxes — kids' faces lit up wide-eyed at the end of the
+      aisle, the visual of "by the 1980s, Toys R Us controlled twenty-five percent of all
+      toy sales in America". Cinematic wide shot.
+  - id: p4
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 2005 American private-equity
+      board meeting in a dark conference room, three sharp-suited executives shaking
+      hands across a large wooden table, an enormous "$6.6 BILLION BUYOUT" document
+      between them in plain English, the visual of "in 2005, two private-equity firms
+      bought the company with mostly borrowed money".
+  - id: p5
+    prompt: |
+      A 9:16 vertical anime/webtoon style infographic-style panel on dark navy background,
+      a clean modern data visualization showing a stack of money labeled "$5,000,000,000+
+      DEBT", and a smaller bar labeled "ANNUAL CASH FLOW", a yellow tagline reading
+      "INTEREST PAYMENTS ATE ALL THE PROFIT". The visual of "the toy giant was suddenly
+      crushed by debt".
+  - id: p6
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a quiet 2010s suburban living
+      room, a young American family relaxed on the couch ordering toys from a laptop
+      showing "AMAZON.COM" in plain English, a small Toys R Us shopping bag sitting in
+      the corner unused, the visual of "while they paid interest, Amazon ate the toy
+      market".
+  - id: p7
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a dim empty Toys R Us store in
+      2018, bare shelves under fluorescent lights, a small handwritten sign reading
+      "STORE CLOSING — EVERYTHING MUST GO" in plain English, the iconic giraffe mascot
+      lying tipped over in the corner, the visual of "in 2018, all eight hundred U.S.
+      stores closed forever". Wide cinematic shot.
+  - id: p8
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a present-day American suburb
+      at dusk, a small kid looking up at a faded empty Toys R Us building in the
+      distance, the giraffe mascot still visible on the worn signage, the visual of
+      "the children of the 70s walk past their empty kingdom". Cinematic wide shot.
+
+ja:
+  title: '70年続いた子供の聖地、トイザらスを倒産させたのは負債 #Shorts'
+  description: |
+    1948年から70年続いた世界最大のおもちゃ屋トイザらス。2005年、プライベートエクイティが約6,600億円の借入で買収し、年間の利益が全て利子に消える状態に。Amazonに市場を奪われ、2018年に全米800店全閉店。負債が消した子供の聖地を30秒で。
+
+    #Shorts #倒産企業 #トイザらス #LBO
+  hook_caption: トイザらスは負債で消えた
+  series_brand: 負債が消した子供の聖地、トイザらス
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: 世界中の子供たちの聖地だった「トイザらス」。70年続いたあの会社が、なぜ消えたのか。実は、Amazonのせいだけではないのです。
+      caption: トイザらス70年の崩壊、Amazonだけが原因ではない
+    - panel: p2
+      text: 始まりは1948年、ワシントンDCの小さなベビー家具店でした。創業者のチャールズ・ラザラスは、後に世界最大のおもちゃ屋を作りあげます。
+      caption: 1948年、ベビー家具店から始まる
+    - panel: p3
+      text: 1980年代、トイザらスはアメリカのおもちゃ販売の約25%を握る、絶対王者になりました。
+      caption: 80年代、米国おもちゃ市場の25%を支配
+    - panel: p4
+      text: そして2005年、運命の取引が起きます。プライベートエクイティ2社が、約6600億円で、ほとんど借入金だけで買収したのです。
+      caption: 2005年、PEが借入で約6600億円買収
+    - panel: p5
+      text: その負債は約5000億円。会社が稼いだ利益のほぼ全てが、毎年、利子に消えていく状態になりました。
+      caption: 負債5000億円、利益が全て利子に消える
+    - panel: p6
+      text: 利子を払うのに精一杯のあいだに、Amazonがおもちゃ市場を、丸ごと奪っていきました。
+      caption: 利子返済で投資できず、Amazonに市場を奪われる
+    - panel: p7
+      text: そして2018年、トイザらスは全米約800店を閉店。70年続いた子供の聖地は、終わりました。
+      caption: 2018年、全米800店閉店
+    - panel: p8
+      text: 「Amazonに殺された」と言われがちですが、本当に殺したのは、買収で背負った巨大な負債でした。
+      caption: 殺したのは負債、Amazonではない

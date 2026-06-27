@@ -1,0 +1,86 @@
+id: money-mortgage-traps
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+heygen:
+  avatar_id: a175805a5f02471e819a50dd0e2be452
+  opener_text: 住宅ローンで人生が詰む、トップ5。
+title:
+  text: 住宅ローンで人生詰む TOP5
+  subtitle: ''
+  narration: 住宅ローンで人生が詰む選択、トップ5。
+  duration_sec: 2.5
+  clip: stock/money-mortgage-traps/title/v_00_pexels_6964246.mp4
+entries:
+- rank: 5
+  ja_name: 親族の連帯保証
+  en_name: ''
+  caption: 自分が死んだら親や兄弟に債務が
+  narration: 第5位、親や兄弟を連帯保証人にすること。返済できなくなったとき、家族の人生まで巻き込みます。
+  duration_sec: 5.5
+  clip: stock/money-mortgage-traps/rank5__q0/v_00_pexels_6963635.mp4
+  clips:
+  - stock/money-mortgage-traps/rank5__q0/v_00_pexels_6963635.mp4
+  - stock/money-mortgage-traps/rank5__q1/v_00_pexels_8061370.mp4
+  - stock/money-mortgage-traps/rank5__q2/v_00_pexels_6964246.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: tense ambient, heavy mood
+- rank: 4
+  ja_name: 諸費用込みオーバーローン
+  en_name: ''
+  caption: 売っても残債が残る最頻パターン
+  narration: 第4位、諸費用まで全部借りるオーバーローン。家を売っても残債が残り、自己破産の引き金になります。
+  duration_sec: 5.5
+  clip: stock/money-mortgage-traps/rank4__q0/v_00_pexels_8471103.mp4
+  clips:
+  - stock/money-mortgage-traps/rank4__q0/v_00_pexels_8471103.mp4
+  - stock/money-mortgage-traps/rank4__q1/v_00_pexels_8814975.mp4
+  - stock/money-mortgage-traps/rank4__q2/v_00_pexels_7816241.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic descend chime, money loss
+- rank: 3
+  ja_name: 変動金利を理解せず選ぶ
+  en_name: ''
+  caption: 1%上がるだけで数百万円増
+  narration: 第3位、変動金利の仕組みを理解せずに選ぶこと。金利が1%上がるだけで、35年で数百万円の返済が増えます。
+  duration_sec: 5.5
+  clip: stock/money-mortgage-traps/rank3__q0/v_00_pexels_8293122.mp4
+  clips:
+  - stock/money-mortgage-traps/rank3__q0/v_00_pexels_8293122.mp4
+  - stock/money-mortgage-traps/rank3__q1/v_00_pexels_5981346.mp4
+  - stock/money-mortgage-traps/rank3__q2/v_00_pexels_7821606.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: rising graph chime, suspense
+- rank: 2
+  ja_name: 共働き前提のペアローン
+  en_name: ''
+  caption: 片方が働けなくなった瞬間に破綻
+  narration: 第2位、共働きを前提にしたペアローン。片方が出産・病気・離職で働けなくなった瞬間、返済が破綻します。
+  duration_sec: 5.5
+  clip: stock/money-mortgage-traps/rank2__q0/v_00_pexels_5853209.mp4
+  clips:
+  - stock/money-mortgage-traps/rank2__q0/v_00_pexels_5853209.mp4
+  - stock/money-mortgage-traps/rank2__q1/v_00_pexels_6964253.mp4
+  - stock/money-mortgage-traps/rank2__q2/v_00_pexels_7415950.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: emotional descending chime
+- rank: 1
+  ja_name: 35年ボーナス払い込み
+  en_name: ''
+  caption: 定年までに完済できる確率は半分以下
+  narration: そして第1位、35年フルローンに、ボーナス払いまで組み込むこと。これが住宅ローン破綻の、最頻パターンです。
+  duration_sec: 5.5
+  clip: stock/money-mortgage-traps/rank1_35_q0/v_00_pexels_6962835.mp4
+  clips:
+  - stock/money-mortgage-traps/rank1_35_q0/v_00_pexels_6962835.mp4
+  - stock/money-mortgage-traps/rank1_35_q1/v_00_pexels_6282184.mp4
+  - stock/money-mortgage-traps/rank1_35_q2/v_00_pexels_11272053.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale somber chime
+hook:
+  narration: ボーナス払い込み、35年フルローン。これだけで定年までに完済できる人は、半分以下です。
+  duration_sec: 4.0
+  clips:
+  - stock/money-mortgage-traps/hook_q0/v_00_pexels_7816382.mp4
+  - stock/money-mortgage-traps/hook_q1/v_00_pexels_7732811.mp4
+  - stock/money-mortgage-traps/hook_q2/v_00_pexels_6266432.mp4

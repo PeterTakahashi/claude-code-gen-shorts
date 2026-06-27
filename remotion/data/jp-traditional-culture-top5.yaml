@@ -1,0 +1,84 @@
+id: jp-traditional-culture-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の語り口で、驚きと感心を込めて、テンポよく読み上げる。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/japan_praise/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.45
+title:
+  text: 外国人が憧れる日本の伝統文化 TOP5
+  subtitle: ''
+  narration: 外国人が憧れる日本の伝統文化、トップ5。
+  duration_sec: 2.5
+  clip: stock/jp-traditional-culture-top5/title/v_envato_5f8eb96f.mp4
+entries:
+- rank: 5
+  ja_name: 折り紙
+  en_name: ''
+  caption: 一枚の紙が芸術になる
+  narration: 第5位、折り紙。一枚の紙を折るだけで鶴や花を作る日本の伝統。今では世界中で楽しまれ、数学や宇宙工学にも応用されています。
+  duration_sec: 5.5
+  clip: stock/jp-traditional-culture-top5/rank5__q0/v_envato_8a1c664d.mp4
+  clips:
+  - stock/jp-traditional-culture-top5/rank5__q0/v_envato_8a1c664d.mp4
+  - stock/jp-traditional-culture-top5/rank5__q1/v_envato_ea2afc11.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft paper fold rustle
+- rank: 4
+  ja_name: 書道
+  en_name: ''
+  caption: 筆と墨で描く心の文字
+  narration: 第4位、書道。筆と墨で文字を美しく描く芸術です。一筆に集中する精神性は、海外でアートとして高く評価されています。
+  duration_sec: 5.5
+  clip: stock/jp-traditional-culture-top5/rank4__q0/v_envato_905cd574.mp4
+  clips:
+  - stock/jp-traditional-culture-top5/rank4__q0/v_envato_905cd574.mp4
+  - stock/jp-traditional-culture-top5/rank4__q1/v_envato_3ea5ad95.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: brush stroke soft, ink ambient
+- rank: 3
+  ja_name: 着物
+  en_name: ''
+  caption: 世界が憧れる民族衣装
+  narration: 第3位、着物。繊細な柄と色彩を持つ日本の民族衣装で、観光客が京都で着付けを体験するのが大人気になっています。
+  duration_sec: 5.5
+  clip: stock/jp-traditional-culture-top5/rank3__q0/v_envato_924cc7d6.mp4
+  clips:
+  - stock/jp-traditional-culture-top5/rank3__q0/v_envato_924cc7d6.mp4
+  - stock/jp-traditional-culture-top5/rank3__q1/v_envato_d806078e.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft fabric rustle, gentle koto note
+- rank: 2
+  ja_name: 茶道
+  en_name: ''
+  caption: 一杯のお茶に宿る精神
+  narration: 第2位、茶道。一杯の抹茶を点てる所作に、おもてなしと禅の精神が宿ります。その奥深さに世界中の人が魅了されます。
+  duration_sec: 5.5
+  clip: stock/jp-traditional-culture-top5/rank2__q0/v_envato_9405737b.mp4
+  clips:
+  - stock/jp-traditional-culture-top5/rank2__q0/v_envato_9405737b.mp4
+  - stock/jp-traditional-culture-top5/rank2__q1/v_envato_310db4f0.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: water pour soft, bamboo whisk
+- rank: 1
+  ja_name: 寺と神社
+  en_name: ''
+  caption: 千年続く祈りの場
+  narration: そして第1位、寺と神社。京都や奈良には千年以上前の建築が今も残り、人々が祈りを捧げます。その荘厳さは世界遺産にも選ばれています。
+  duration_sec: 5.5
+  clip: stock/jp-traditional-culture-top5/rank1__q0/v_envato_a198a8e0.mp4
+  clips:
+  - stock/jp-traditional-culture-top5/rank1__q0/v_envato_a198a8e0.mp4
+  - stock/jp-traditional-culture-top5/rank1__q1/v_envato_a4f0e836.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime, temple bell
+hook:
+  narration: 何百年も受け継がれてきた、日本の伝統文化。世界中の人が一度は体験したいと憧れる、トップ5を紹介します。
+  duration_sec: 4.0
+  clips:
+  - stock/jp-traditional-culture-top5/hook_q0/v_envato_567492c8.mp4
+  - stock/jp-traditional-culture-top5/hook_q1/v_envato_9405737b.mp4
+  - stock/jp-traditional-culture-top5/hook_q2/v_envato_45ce0c69.mp4

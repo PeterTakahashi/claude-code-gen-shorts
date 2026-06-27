@@ -1,0 +1,84 @@
+id: sports-history-changing-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/sports_legends/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: スポーツ史を変えた瞬間 TOP5
+  subtitle: ''
+  narration: スポーツの歴史を変えた瞬間、トップ5。
+  duration_sec: 2.5
+  clip: stock/sports-history-changing-top5/title/v_envato_0aba5e8b.mp4
+entries:
+- rank: 5
+  ja_name: 1マイル4分の壁
+  en_name: ''
+  caption: 不可能を初めて破った
+  narration: 第5位、1954年。「人間に1マイルを4分で走るのは不可能」とされた壁を、ロジャー・バニスターが初めて破りました。
+  duration_sec: 5.5
+  clip: stock/sports-history-changing-top5/rank5_1-4_q0/v_envato_77c9578b.mp4
+  clips:
+  - stock/sports-history-changing-top5/rank5_1-4_q0/v_envato_77c9578b.mp4
+  - stock/sports-history-changing-top5/rank5_1-4_q1/v_envato_04f6a3c6.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: 史上初の10点満点
+  en_name: ''
+  caption: 1976年、完璧の証明
+  narration: 第4位、1976年モントリオール五輪。体操で史上初の10点満点が、14歳のナディア・コマネチによって生まれました。
+  duration_sec: 5.5
+  clip: stock/sports-history-changing-top5/rank4_10_q0/v_envato_1e39f1e2.mp4
+  clips:
+  - stock/sports-history-changing-top5/rank4_10_q0/v_envato_1e39f1e2.mp4
+  - stock/sports-history-changing-top5/rank4_10_q1/v_envato_ddb266c2.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 3
+  ja_name: 性別を超えた一戦
+  en_name: ''
+  caption: 女子スポーツの地位を変えた
+  narration: 第3位、1973年。テニスのビリー・ジーン・キングが男子選手との大一番に勝ち、女子スポーツの地位を大きく押し上げました。
+  duration_sec: 5.5
+  clip: stock/sports-history-changing-top5/rank3__q0/v_envato_1a9a9f0f.mp4
+  clips:
+  - stock/sports-history-changing-top5/rank3__q0/v_envato_1a9a9f0f.mp4
+  - stock/sports-history-changing-top5/rank3__q1/v_envato_b23954b4.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 2
+  ja_name: ベルリンで4個の金
+  en_name: ''
+  caption: 偏見を走力で打ち砕いた
+  narration: 第2位、1936年ベルリン五輪。ジェシー・オーエンスが4個の金メダルを獲り、当時の偏見を走力で打ち砕きました。
+  duration_sec: 5.5
+  clip: stock/sports-history-changing-top5/rank2_4_q0/v_envato_227daee5.mp4
+  clips:
+  - stock/sports-history-changing-top5/rank2_4_q0/v_envato_227daee5.mp4
+  - stock/sports-history-changing-top5/rank2_4_q1/v_envato_99a03d3d.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 1
+  ja_name: 人種の壁を破った日
+  en_name: ''
+  caption: 1947年、世界が変わった
+  narration: そして第1位、1947年。ジャッキー・ロビンソンがメジャーリーグの人種の壁を破り、スポーツが社会を変える力を持つと証明しました。
+  duration_sec: 5.5
+  clip: stock/sports-history-changing-top5/rank1__q0/v_envato_5978f678.mp4
+  clips:
+  - stock/sports-history-changing-top5/rank1__q0/v_envato_5978f678.mp4
+  - stock/sports-history-changing-top5/rank1__q1/v_envato_164420c8.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: たった一瞬で、スポーツの常識も、世界の見方も変わってしまった瞬間があります。
+  duration_sec: 4.0
+  clips:
+  - stock/sports-history-changing-top5/hook_q0/v_envato_4587e775.mp4
+  - stock/sports-history-changing-top5/hook_q1/v_envato_8a403688.mp4
+  - stock/sports-history-changing-top5/hook_q2/v_envato_0aba5e8b.mp4

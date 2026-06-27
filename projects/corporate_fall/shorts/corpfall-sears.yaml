@@ -1,0 +1,89 @@
+id: corpfall-sears
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of an early-1900s American family
+      in their farmhouse living room, gathered around a wooden table eagerly flipping
+      through a massive thick mail-order catalog, the cover reading "SEARS, ROEBUCK
+      AND CO." in plain English, golden lamp light, the visual of "the catalog that
+      brought the modern world to rural America". Mid-shot.
+  - id: p2
+    prompt: |
+      A 9:16 vertical anime/webtoon style infographic-style panel on dark navy background,
+      clean modern data visualization showing a single big bold percentage reading "1%" in
+      yellow, a small tagline "1% OF U.S. GDP — SEARS AT ITS PEAK" in plain English, a
+      faded Sears building silhouette behind, the visual of "at its peak, Sears was one
+      percent of the entire American economy".
+  - id: p3
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of the 1973 Chicago skyline with the
+      newly built Sears Tower towering over all other buildings, a small crowd looking up
+      at it, the visual of "in 1973 they built the world's tallest building, just to put
+      their name on it". Wide cinematic shot.
+  - id: p4
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 1990s suburban American mall,
+      a Sears storefront sandwiched between newer brighter Walmart, Target and Best Buy
+      stores, customers walking past Sears into the brighter stores, the visual of "by
+      the 90s, faster rivals were taking the customers".
+  - id: p5
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 2005 Wall Street boardroom, a
+      cold-looking American hedge fund manager Eddie Lampert in a dark suit at the head
+      of a glass conference table, financial charts showing a "KMART + SEARS = $11B
+      MERGER" infographic in plain English on the wall, the visual of "in 2005 a Wall
+      Street investor merged Kmart and Sears to squeeze cash out".
+  - id: p6
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a cluttered crumbling Sears
+      store interior in the 2010s, faded carpets, half-empty shelves, peeling sale signs,
+      a single tired employee restocking, fluorescent flicker, the visual of "instead of
+      reinvesting, they sold buildings and starved the stores". Mid-shot.
+  - id: p7
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 2018 American Sears storefront
+      with a large "STORE CLOSING" sign in the window, abandoned shopping carts in the
+      parking lot, an empty quiet plaza, the visual of "in 2018 Sears finally filed for
+      bankruptcy". Wide cinematic shot.
+  - id: p8
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a present-day cinematic view of
+      a quiet American suburb with a single shuttered Sears building standing empty in
+      the distance, a small floating tagline in plain English "FROM 1% OF GDP TO ZERO
+      STORES", the visual of "the empire that once was America, gone in one century".
+
+ja:
+  title: 'アメリカ経済の1%を握ったシアーズ、なぜ消えたか #Shorts'
+  description: |
+    1893年創業のシアーズは、最盛期にアメリカGDPの約1%を占めた小売の王者。1973年に世界一の超高層ビルを建てたほど。2005年にヘッジファンドが買収し、店舗を売って配当に回す経営に。投資を失い、2018年に破産。アメリカ最大の小売の崩壊を30秒で。
+
+    #Shorts #倒産企業 #シアーズ #小売崩壊
+  hook_caption: アメリカ経済の1%を握った帝国
+  series_brand: GDP1%を占めたシアーズの崩壊
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: かつてアメリカの家庭は、暮らしの全てを、ある1冊の通販カタログから買っていました。
+      caption: 米国家庭の全てをカタログ1冊から買う時代
+    - panel: p2
+      text: それが、1893年創業のシアーズです。最盛期、シアーズの売上は、アメリカ全体のGDPの約1%に達しました。
+      caption: 最盛期、米国GDPの約1%を占める
+    - panel: p3
+      text: 1973年、シアーズは「自社名を掲げるために」世界一高いビル、シアーズ・タワーをシカゴに建てます。圧倒的な絶頂期でした。
+      caption: 1973年、世界一高いビル「シアーズタワー」建設
+    - panel: p4
+      text: しかし1990年代、ウォルマートやターゲットなど、低価格に振った新興チェーンが、シアーズの客を奪い始めます。
+      caption: 90年代、新興チェーンに顧客を奪われる
+    - panel: p5
+      text: そして2005年、運命の出来事が起きます。ヘッジファンドのエディ・ランパートが、シアーズとKマートを合併。経営権を握ったのです。
+      caption: 2005年、ヘッジファンドが経営権を握る
+    - panel: p6
+      text: 彼は店舗の改装に投資せず、保有する不動産を売って、配当と自社株買いに使い続けました。店は、どんどん荒れていきました。
+      caption: 投資せず、不動産売却で配当と自社株買い
+    - panel: p7
+      text: そして2018年、ついにシアーズは連邦倒産法を申請。125年続いたアメリカ小売の王者は、再建のしようがなく、店を閉じていきました。
+      caption: 2018年、125年の歴史で連邦倒産法申請
+    - panel: p8
+      text: 「客を奪われた」のではなく、「未来に投資しなかった」結果でした。GDP1%の帝国を、株主還元が削り尽くした話でした。
+      caption: 殺したのは投資不足、株主還元の結果

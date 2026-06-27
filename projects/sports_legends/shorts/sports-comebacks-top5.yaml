@@ -1,0 +1,65 @@
+id: sports-comebacks-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 衝撃の大逆転劇 TOP5
+  subtitle: ""
+  narration: 誰もが諦めた試合から始まった、衝撃の大逆転劇トップ5。
+  duration_sec: 2.5
+  stock_query: stadium crowd cheering dramatic sports night
+hook:
+  narration: 0対3、もう終わったと誰もが思った。そこから始まる、スポーツ史に残る奇跡の大逆転劇トップ5。
+  stock_queries:
+    - soccer stadium packed crowd night lights
+    - sports scoreboard arena dramatic glowing
+    - fans celebrating victory stadium emotional
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: ダグラスのKO劇
+    caption: 無敵タイソンを撃破
+    narration: 第5位、1990年東京でのバスター・ダグラス。無敵と言われたマイク・タイソンを10ラウンドでKOし、ボクシング史上最大の番狂わせと呼ばれました。
+    stock_queries:
+      - boxing match knockout punch ring
+      - boxer celebrating victory in ring
+    sfx_prompt: heavy impact thud
+  - rank: 4
+    ja_name: ブライトンの奇跡
+    caption: 日本がラグビー強豪撃破
+    narration: 第4位、2015年ラグビーワールドカップの日本代表。優勝候補の南アフリカを試合終了間際の逆転トライで破り、世界を驚かせました。
+    stock_queries:
+      - rugby player scoring try diving stadium
+      - rugby match tackle action field
+    sfx_prompt: crowd roar swell
+  - rank: 3
+    ja_name: レスター・シティ
+    caption: 5000倍の奇跡優勝
+    narration: 第3位、2016年のレスター・シティ。優勝オッズ5000倍と言われた弱小クラブが、イングランドのプレミアリーグを制覇しました。
+    stock_queries:
+      - soccer team lifting trophy celebration
+      - soccer players celebrating goal stadium
+    sfx_prompt: triumphant chime
+  - rank: 2
+    ja_name: 28対3からの逆転
+    caption: 25点差を覆す
+    narration: 第2位、2017年のスーパーボウル。ペイトリオッツが28対3の大差をひっくり返し、延長戦の末に逆転優勝を果たしました。
+    stock_queries:
+      - american football player running touchdown stadium
+      - american football quarterback throwing pass
+    sfx_prompt: stadium roar build
+  - rank: 1
+    ja_name: イスタンブールの奇跡
+    caption: 前半0対3から優勝
+    narration: そして第1位、2005年チャンピオンズリーグ決勝のリバプール。前半で0対3とリードされながら、後半に3点を返してPK戦を制しました。
+    stock_queries:
+      - soccer player scoring goal net stadium
+      - soccer penalty shootout kick goal
+    sfx_prompt: dramatic finale roar
+ja:
+  title: '衝撃の大逆転劇 TOP5、1位は前半0対3からの奇跡 #Shorts'
+  description: |
+    誰もが諦めた試合からの、スポーツ史に残る大逆転劇 TOP5。
+    1位は2005年、前半0対3から優勝したリバプールのイスタンブールの奇跡。
+    鳥肌が立つ逆転の瞬間を30秒で。
+    #Shorts #スポーツ #大逆転 #サッカー #ランキング
+  hook_caption: 1位は0対3からの奇跡

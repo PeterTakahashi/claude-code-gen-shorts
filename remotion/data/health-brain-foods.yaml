@@ -1,0 +1,89 @@
+id: health-brain-foods
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short bright whoosh transition, hopeful
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 落ち着いた説得力のある男性の声で、健康と長寿の知識を分かりやすく、信頼感を込めてテンポよく語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/health_longevity/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 認知症を遠ざける食べ物 TOP5
+  subtitle: ''
+  narration: 脳を守り、認知症を遠ざける食べ物トップ5。
+  duration_sec: 2.5
+  clip: stock/health-brain-foods/title/v_envato_2ec163f6.mp4
+entries:
+- rank: 5
+  ja_name: 緑茶
+  en_name: ''
+  caption: カテキンが脳の老化をやわらげる
+  narration: 第5位、緑茶。豊富なカテキンには抗酸化作用があり、よく飲む人ほど認知機能が保たれやすいと報告されています。
+  duration_sec: 5.5
+  clip: stock/health-brain-foods/rank5__q0/v_envato_01835789.mp4
+  clips:
+  - stock/health-brain-foods/rank5__q0/v_envato_01835789.mp4
+  - stock/health-brain-foods/rank5__q1/v_envato_72c0b1e3.mp4
+  - stock/health-brain-foods/rank5__q2/v_envato_40b60dc3.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: gentle calm chime
+- rank: 4
+  ja_name: ナッツ・くるみ
+  en_name: ''
+  caption: オメガ3とビタミンEで神経を保護
+  narration: 第4位、くるみなどのナッツ類。オメガ3脂肪酸とビタミンEが、脳の神経細胞を酸化ダメージから守ります。
+  duration_sec: 5.5
+  clip: stock/health-brain-foods/rank4__q0/v_envato_d1060a49.mp4
+  clips:
+  - stock/health-brain-foods/rank4__q0/v_envato_d1060a49.mp4
+  - stock/health-brain-foods/rank4__q1/v_envato_ff25f50b.mp4
+  - stock/health-brain-foods/rank4__q2/v_envato_4018d4e9.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft crack pleasant tone
+- rank: 3
+  ja_name: 緑黄色野菜・ほうれん草
+  en_name: ''
+  caption: 葉酸とルテインで脳を若く保つ
+  narration: 第3位、ほうれん草などの緑黄色野菜。葉酸やルテインが豊富で、よく食べる人は脳の老化が遅いという研究があります。
+  duration_sec: 5.5
+  clip: stock/health-brain-foods/rank3__q0/v_envato_76a87a99.mp4
+  clips:
+  - stock/health-brain-foods/rank3__q0/v_envato_76a87a99.mp4
+  - stock/health-brain-foods/rank3__q1/v_envato_deddc374.mp4
+  - stock/health-brain-foods/rank3__q2/v_envato_98cf26f5.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: light fresh chime
+- rank: 2
+  ja_name: 青魚・サバ・イワシ
+  en_name: ''
+  caption: DHA・EPAが脳の主成分を補う
+  narration: 第2位、サバやイワシなどの青魚。DHAとEPAは脳の重要な構成成分で、記憶力の維持に欠かせない栄養素です。
+  duration_sec: 5.5
+  clip: stock/health-brain-foods/rank2__q0/v_envato_717e90e3.mp4
+  clips:
+  - stock/health-brain-foods/rank2__q0/v_envato_717e90e3.mp4
+  - stock/health-brain-foods/rank2__q1/v_envato_ec2054b0.mp4
+  - stock/health-brain-foods/rank2__q2/v_envato_67117ef8.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: warm positive tone
+- rank: 1
+  ja_name: ベリー類・ブルーベリー
+  en_name: ''
+  caption: アントシアニンが記憶を守る
+  narration: そして第1位、ブルーベリーなどのベリー類。強い抗酸化力を持つアントシアニンが、脳の炎症をおさえ、記憶力の低下をやわらげると注目されています。毎日ひとつかみ、続けてみてください。
+  duration_sec: 5.5
+  clip: stock/health-brain-foods/rank1__q0/v_envato_3f82d3d5.mp4
+  clips:
+  - stock/health-brain-foods/rank1__q0/v_envato_3f82d3d5.mp4
+  - stock/health-brain-foods/rank1__q1/v_envato_036ecc76.mp4
+  - stock/health-brain-foods/rank1__q2/v_envato_19516ee8.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: bright finale success chime
+hook:
+  narration: 認知症は、症状が出る20年も前から静かに始まっています。でも逆に言えば、毎日の食事で、その発症を大きく遅らせることができるんです。
+  duration_sec: 4.0
+  clips:
+  - stock/health-brain-foods/hook_q0/v_envato_4fcdc3fd.mp4
+  - stock/health-brain-foods/hook_q1/v_envato_403a554e.mp4
+  - stock/health-brain-foods/hook_q2/v_envato_403a554e.mp4

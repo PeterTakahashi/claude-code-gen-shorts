@@ -1,0 +1,20 @@
+# お金・投資の仕組み解説（concept-explainer フォーマット = 実写不要・コード生成）
+id: money_concept
+title_ja: "バルトゥーンお金の学校"
+title_en: "Baltoon Money School"
+subject: "Money, investing and economics explainers"
+language: ja
+
+narrator:
+  voice_caption: "落ち着いた説得力のある男性の声で、お金と投資の知識を分かりやすく、信頼感を込めてテンポよく語る。"
+  voice_ref_wav: "irodori_samples/clone_ref2.wav"
+  segment_gap_sec: 0.4
+  voice_speed: 1.35
+  instructions: |
+    Clear, trustworthy male narration for money/investing explainers.
+
+voice:
+  engine: irodori
+  endpoint: "http://127.0.0.1:10104"
+
+output_targets: []

@@ -1,0 +1,92 @@
+id: sports-bolt-958
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of the 2009 Berlin World Championships
+      100m starting line at night, eight world-class sprinters in starting blocks, a tall
+      lean Jamaican male sprinter with dreadlocks and a yellow-green-black Jamaica jersey
+      in lane 4, intense focused expression, stadium lights, the visual of "the moment
+      before the fastest run in history". Mid-shot. Same face throughout panels.
+  - id: p2
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of the 2008 Beijing Olympic Village
+      cafeteria interior, the same tall Jamaican sprinter with dreadlocks, around age 21,
+      seated at a long table eating an enormous pile of chicken nuggets from a paper tray,
+      his teammates laughing in the background, the visual of "he ate one thousand chicken
+      nuggets at the Beijing Olympics because he didn't trust the local food".
+  - id: p3
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of the 2008 Beijing Olympic 100m
+      finish line, the same Jamaican sprinter in lane 4, arms outstretched in a relaxed
+      celebration as he crosses the line meters ahead of his competitors, scoreboard
+      behind him reading "9.69 — WORLD RECORD" in plain English, the visual of "even
+      with chicken nuggets, he broke the world record at twenty-one".
+  - id: p4
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of the 2009 Berlin night sky over
+      the stadium during the 100m final, the same Jamaican sprinter mid-stride at full
+      sprint, his dreadlocks streaming behind, a stylized speed-blur trail behind him,
+      stadium lights creating a halo, the visual of "the run that nobody has matched in
+      fifteen years".
+  - id: p5
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a stadium scoreboard close-up at
+      night, the bold numbers "9.58" glowing brightly in plain English digital display,
+      a small "USAIN BOLT — JAMAICA — NEW WORLD RECORD" caption underneath in plain
+      English, the visual of "nine point five eight seconds — the limit of human speed".
+  - id: p6
+    prompt: |
+      A 9:16 vertical anime/webtoon style infographic-style panel on dark navy background,
+      a clean modern data visualization showing a horizontal speed chart with the icon of
+      a sprinter labeled "44.72 km/h", a cheetah icon labeled "120 km/h", a car icon
+      labeled "60 km/h CITY LIMIT" in plain English, the visual of "at his fastest he was
+      running faster than the legal speed limit in town".
+  - id: p7
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of the same Jamaican sprinter in a
+      yellow-green-black tracksuit, doing his iconic "lightning bolt" pose with one arm
+      pointing up and behind, the crowd in the background blurred and cheering, the
+      visual of "the lightning bolt pose became the symbol of speed itself".
+  - id: p8
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a present-day cinematic portrait
+      of the same Jamaican sprinter now in his late 30s in casual clothes, calm smile,
+      soft floating tagline in plain English "9.58 SECONDS — STILL UNBROKEN", behind him
+      a faded silhouette of his younger sprinting self mid-stride, the visual of "the
+      record set fifteen years ago, that the world is still chasing".
+
+ja:
+  title: '9.58秒、人類最速の男ウサイン・ボルト #Shorts'
+  description: |
+    2009年ベルリン世界陸上、ウサイン・ボルトが叩き出した100m9.58秒は、いまだ誰にも破られていない人類最速記録。北京五輪では現地食を信じず、チキンナゲット1000個で世界記録を更新した男の話を30秒で。
+
+    #Shorts #スポーツレジェンド #ウサインボルト #100m
+  hook_caption: 9.58秒、人類最速
+  series_brand: 100mを9.58秒で走った男
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: 100メートルを9.58秒で走った男がいます。世界記録です。そして、もう15年以上、誰も破っていません。
+      caption: 100m9.58秒、いまだ世界記録
+    - panel: p2
+      text: 主役は、ジャマイカ出身のウサイン・ボルト。彼は2008年、21歳で参加した北京五輪で、ある奇行を見せます。
+      caption: 21歳の北京五輪での奇行
+    - panel: p3
+      text: 「現地の食べ物を信じない」と、彼はチキンナゲットを毎日食べ続け、約1000個食べたと本人が後に語ります。それでも100mで世界記録を更新しました。
+      caption: チキンナゲット1000個で世界新
+    - panel: p4
+      text: しかし本当の伝説は、翌年の2009年ベルリン世界陸上で起きます。
+      caption: 翌年2009年ベルリンで本当の伝説
+    - panel: p5
+      text: 100m決勝、彼が叩き出したのは「9.58秒」。スタートで遅れたにもかかわらず、人類が達した最速の数字でした。
+      caption: スタート遅れて9.58秒、人類最速
+    - panel: p6
+      text: 最高速度は時速44.72キロ。日本の市街地の制限速度を、走って超えた人類は、彼ただ一人です。
+      caption: 時速44キロ、市街地制限を走って超えた
+    - panel: p7
+      text: 両手を広げ、空を指す「ライトニングボルト」のポーズは、いまや「速さ」そのものの象徴になりました。
+      caption: ライトニングボルトポーズは速さの象徴に
+    - panel: p8
+      text: 15年経った今も、9.58秒は誰にも破られていません。人類が見た「上限」の話でした。
+      caption: 15年経っても9.58秒は破られず

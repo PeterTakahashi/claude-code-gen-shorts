@@ -1,0 +1,65 @@
+id: sports-mental-monsters-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 規格外のメンタル TOP5
+  subtitle: ""
+  narration: 極限の場面で心が折れない、規格外のメンタルを持つ選手トップ5。
+  duration_sec: 2.5
+  stock_query: athlete focused intense determination close up
+hook:
+  narration: プレッシャーの中で笑えるか。極限の場面でこそ本領を発揮した、鋼のメンタルを持つ選手トップ5。
+  stock_queries:
+    - athlete intense focused eyes close up
+    - athlete deep breath before competition
+    - athlete celebrating clutch moment stadium
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: タイガー・ウッズ
+    caption: 骨折の足で優勝
+    narration: 第5位、2008年全米オープンのタイガー・ウッズ。左足の靭帯断裂と疲労骨折を抱えながらプレーを続け、延長の末に優勝しました。
+    stock_queries:
+      - golfer swinging club on course
+      - golf ball rolling into hole putt
+    sfx_prompt: soft tense chime
+  - rank: 4
+    ja_name: モハメド・アリ
+    caption: ロープ際の頭脳戦
+    narration: 第4位、1974年キンシャサのモハメド・アリ。強打者フォアマンの猛攻をロープに身を預けて受け切り、8ラウンドで逆転KO勝ちを収めました。
+    stock_queries:
+      - boxer leaning on ropes ring
+      - boxing match intense exchange ring
+    sfx_prompt: heavy impact thud
+  - rank: 3
+    ja_name: コービー・ブライアント
+    caption: 断裂直後に2投成功
+    narration: 第3位、2013年のコービー・ブライアント。アキレス腱を断裂した直後、その場でフリースローを2本決めてから自力で歩いてコートを去りました。
+    stock_queries:
+      - basketball player free throw arena
+      - basketball player walking off court
+    sfx_prompt: soft tense chime
+  - rank: 2
+    ja_name: ジョコビッチ
+    caption: 2本の優勝点を凌ぐ
+    narration: 第2位、2019年ウィンブルドン決勝のジョコビッチ。相手に2本のチャンピオンシップポイントを握られながら凌ぎ切り、最後はタイブレークで優勝しました。
+    stock_queries:
+      - tennis player serving on grass court
+      - tennis player hitting forehand match
+    sfx_prompt: tense rally chime
+  - rank: 1
+    ja_name: マイケル・ジョーダン
+    caption: 高熱の中38得点
+    narration: そして第1位、1997年NBAファイナルのマイケル・ジョーダン。立つのもやっとの高熱の中、第5戦で38得点を叩き出してチームを勝利に導きました。
+    stock_queries:
+      - basketball player driving to hoop arena
+      - basketball player shooting jump shot game
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '規格外のメンタル TOP5、1位は高熱で38得点のジョーダン #Shorts'
+  description: |
+    極限のプレッシャーで心が折れない、規格外のメンタルを持つ選手 TOP5。
+    1位は1997年NBAファイナル、高熱の中で38得点を奪ったマイケル・ジョーダン。
+    鋼の精神力が生んだ伝説を30秒で。
+    #Shorts #スポーツ #メンタル #NBA #ランキング
+  hook_caption: 1位は高熱で38得点

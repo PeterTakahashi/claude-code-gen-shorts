@@ -1,0 +1,65 @@
+id: sports-unbreakable-records-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 永遠に破られない世界記録 TOP5
+  subtitle: ""
+  narration: 永遠に破られない、スポーツの世界記録トップ5。
+  duration_sec: 2.5
+  stock_query: athletics stadium track and field competition crowd
+hook:
+  narration: 記録は破られるためにある。でも、何十年も人類が一度も超えられない記録があります。
+  stock_queries:
+    - vintage stadium scoreboard numbers glowing
+    - athletics track stadium empty lanes from above
+    - slow motion runner crossing finish line tape
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 走り幅跳び 8m95
+    caption: 30年以上破られず
+    narration: 第5位、男子走り幅跳び8メートル95。1991年に記録されてから、30年以上誰も超えていません。
+    stock_queries:
+      - athlete long jump leap into sand pit
+      - long jump runway approach slow motion
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: 女子100m 10秒49
+    caption: 1988年から無敵
+    narration: 第4位、女子100メートル10秒49。1988年にフローレンス・ジョイナーが出して以来、無敵のままです。
+    stock_queries:
+      - female sprinter running on track stadium
+      - women sprinters racing from starting blocks
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: NHL通算2857得点
+    caption: 2位に約1000点差
+    narration: 第3位、アイスホッケーNHLの通算2857得点。グレツキーが築いた記録は、2位に約1000点もの差をつけています。
+    stock_queries:
+      - ice hockey player skating with puck arena
+      - ice hockey game fast action on rink
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: 走高跳 2m45
+    caption: 1993年から不動
+    narration: 第2位、男子走高跳2メートル45。1993年にソトマヨルが跳んでから、30年以上更新されていません。
+    stock_queries:
+      - high jumper clearing the bar athletics
+      - high jump athlete arching over bar slow motion
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: 女子800m 1分53秒28
+    caption: 陸上で最も古い世界記録
+    narration: そして第1位、女子800メートル1分53秒28。1983年に出たこの記録は、陸上で最も古い世界記録として、今も破られていません。
+    stock_queries:
+      - female middle distance runners racing track
+      - athletics track race runners on curve stadium
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '永遠に破られない世界記録 TOP5、1位は40年前の記録 #Shorts'
+  description: |
+    何十年も人類が超えられないスポーツの世界記録 TOP5。
+    1位は1983年に生まれた、陸上で最も古い世界記録。
+    破られない伝説の数字を30秒で。
+    #Shorts #スポーツ #世界記録 #ランキング #陸上
+  hook_caption: 1位は40年破られず

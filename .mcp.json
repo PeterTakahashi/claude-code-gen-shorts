@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "envato": {
+      "command": "/Users/apple/dev/claude-code/webtoon-gen/.venv/bin/envato-mcp",
+      "transport": { "type": "stdio" }
+    }
+  }
+}

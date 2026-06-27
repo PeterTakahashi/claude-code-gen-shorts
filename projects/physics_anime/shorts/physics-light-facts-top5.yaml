@@ -1,0 +1,65 @@
+id: physics-light-facts-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 光にまつわる驚きの事実 TOP5
+  subtitle: ""
+  narration: 光にまつわる驚きの事実、トップ5。
+  duration_sec: 2.5
+  stock_query: light prism rainbow refraction beams cinematic
+hook:
+  narration: 毎日浴びている光には、信じられないような秘密が隠されています。
+  stock_queries:
+    - light prism splitting rainbow spectrum
+    - sun rays beaming through clouds
+    - laser light beam dark room
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 光速は秒速約30万キロ
+    caption: 1秒で地球7周半
+    narration: 第5位、光の速さは秒速およそ30万キロ。1秒で地球を7周半もできる、とてつもない速さです。
+    stock_queries:
+      - earth globe rotating space fast
+      - light beam streaking high speed
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: 太陽の光は8分前
+    caption: 今見る太陽は過去の姿
+    narration: 第4位、太陽の光が地球に届くまで約8分。今あなたが見ている太陽は、8分前の姿なのです。
+    stock_queries:
+      - sun surface solar flares closeup
+      - sunlight reaching earth from space
+    sfx_prompt: warm shimmer chime
+  - rank: 3
+    ja_name: 空が青い理由
+    caption: 青い光ほど散る
+    narration: 第3位、空が青いのは光の散乱。青い光ほど空気で強く散らばるため、空一面が青く見えます。
+    stock_queries:
+      - clear blue sky sunny day
+      - sunlight scattering blue atmosphere
+    sfx_prompt: airy bright tone
+  - rank: 2
+    ja_name: 光は波であり粒
+    caption: 二つの顔を持つ
+    narration: 第2位、光は波であると同時に粒でもあります。この二面性は量子力学の出発点となりました。
+    stock_queries:
+      - light wave ripple water surface
+      - glowing photon particles dark background
+    sfx_prompt: ethereal dual tone
+  - rank: 1
+    ja_name: 光速は超えられない
+    caption: 宇宙の最高速度
+    narration: そして第1位、何ものも光の速さを超えられません。光速はこの宇宙の絶対的な速度の上限なのです。
+    stock_queries:
+      - light speed warp tunnel motion
+      - stars streaking hyperspace travel
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '光にまつわる驚きの事実 TOP5、1位は宇宙の最高速度 #Shorts'
+  description: |
+    身近な「光」に隠された驚きの事実 TOP5。
+    1位は何も超えられない宇宙の最高速度。
+    太陽の光は8分前、空が青い理由まで30秒で。
+    #Shorts #物理 #光 #science #ランキング
+  hook_caption: 1位は宇宙の最高速度

@@ -1,0 +1,68 @@
+id: animals-fastest-top5
+voice_style_id: 1310138977
+voice_speed: 1.4
+scene_change_sfx: short whoosh transition swoosh, quick
+title:
+  text: 世界最速の動物 TOP5
+  subtitle: ''
+  narration: 世界最速の動物、トップ5。
+  duration_sec: 2.5
+  clip: stock/animals-fastest-top5/title/v_00_pexels_7638388.mp4
+entries:
+- rank: 5
+  ja_name: プロングホーン
+  en_name: Pronghorn
+  caption: 持久力で100km走り続ける
+  narration: 第5位、プロングホーン。時速88キロで、100キロ以上を走り続ける、持久力の王者です。
+  duration_sec: 5.5
+  clip: stock/animals-fastest-top5/rank5_pronghorn/v_00_pexels_4743987.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: hooves galloping on dry grassland, antelope running fast
+  speed_kmh: 88
+- rank: 4
+  ja_name: セイルフィッシュ
+  en_name: Sailfish
+  caption: 海の最速、背びれを畳んで突進
+  narration: 第4位、セイルフィッシュ。背びれを畳んで、時速110キロで海中を突き進みます。
+  duration_sec: 5.5
+  clip: stock/animals-fastest-top5/rank4_sailfish/v_00_pexels_10301578.mp4
+  clip_offset_sec: 5.0
+  sfx_prompt: a large fish slicing through water at high speed, splash, underwater
+    whoosh
+  speed_kmh: 110
+- rank: 3
+  ja_name: チーター
+  en_name: Cheetah
+  caption: 陸の最速、3秒で時速100km
+  narration: 第3位、チーター。わずか3秒で時速100キロまで加速する、陸の最速ハンターです。
+  duration_sec: 5.5
+  clip: stock/animals-fastest-top5/rank3_cheetah/v_00_pexels_4962246.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: cheetah growl chirp, fast paws on savanna grass
+  speed_kmh: 112
+- rank: 2
+  ja_name: イヌワシ
+  en_name: Golden Eagle
+  caption: 急降下時、新幹線並みの速さ
+  narration: 第2位、イヌワシ。急降下時の速度は時速322キロ。新幹線と同じ速さです。
+  duration_sec: 5.5
+  clip: stock/animals-fastest-top5/rank2_golden-eagle/v_00_pexels_35282480.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: large eagle screech, wind whoosh of a diving bird of prey
+  speed_kmh: 322
+- rank: 1
+  ja_name: ハヤブサ
+  en_name: Peregrine Falcon
+  caption: 全生物で最速、F1マシンより速い
+  narration: そして第1位、ハヤブサ。急降下時の最高速度は時速389キロ。地球上で最も速い生き物です。
+  duration_sec: 5.5
+  clip: stock/animals-fastest-top5/rank1_peregrine-falcon/v_00_pexels_12634259.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: peregrine falcon cry, sharp wind whoosh of a high-speed dive
+  speed_kmh: 389
+outro:
+  ja_main: 1位はハヤブサ
+  ja_sub: 時速389km
+  caption: F1マシンよりも速い
+  narration: エフワンマシンよりも速く飛ぶ鳥、それがハヤブサでした。
+  duration_sec: 3.0

@@ -1,0 +1,84 @@
+id: jp-daily-manners-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の語り口で、驚きと感心を込めて、テンポよく読み上げる。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/japan_praise/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.45
+title:
+  text: 外国人が驚く日本の日常マナー TOP5
+  subtitle: ''
+  narration: 外国人が驚く日本の日常マナー、トップ5。
+  duration_sec: 2.5
+  clip: stock/jp-daily-manners-top5/title/v_envato_f4ef0229.mp4
+entries:
+- rank: 5
+  ja_name: 電車で静か
+  en_name: ''
+  caption: 通話は控えるのが常識
+  narration: 第5位、電車での静けさ。日本では電車内での通話は控えるのがマナーで、満員でも驚くほど静かです。外国人はこの静けさに驚きます。
+  duration_sec: 5.5
+  clip: stock/jp-daily-manners-top5/rank5__q0/v_envato_1f0b45d2.mp4
+  clips:
+  - stock/jp-daily-manners-top5/rank5__q0/v_envato_1f0b45d2.mp4
+  - stock/jp-daily-manners-top5/rank5__q1/v_envato_0f195b91.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft train ambient, gentle hush
+- rank: 4
+  ja_name: 並んで待つ
+  en_name: ''
+  caption: 割り込みをしない
+  narration: 第4位、きれいに並ぶ文化。電車もバスもレジも、日本人は当たり前のように一列に並びます。割り込みはほとんど見かけません。
+  duration_sec: 5.5
+  clip: stock/jp-daily-manners-top5/rank4__q0/v_envato_c2da9352.mp4
+  clips:
+  - stock/jp-daily-manners-top5/rank4__q0/v_envato_c2da9352.mp4
+  - stock/jp-daily-manners-top5/rank4__q1/v_envato_5079f1e9.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: footsteps ambient, soft chime
+- rank: 3
+  ja_name: ゴミを持ち帰る
+  en_name: ''
+  caption: ゴミ箱が無くても街は綺麗
+  narration: 第3位、ゴミを持ち帰る習慣。街にゴミ箱が少ないのに、道はとても綺麗。多くの人が自分のゴミを家まで持ち帰ります。
+  duration_sec: 5.5
+  clip: stock/jp-daily-manners-top5/rank3__q0/v_envato_fa05633a.mp4
+  clips:
+  - stock/jp-daily-manners-top5/rank3__q0/v_envato_fa05633a.mp4
+  - stock/jp-daily-manners-top5/rank3__q1/v_envato_8ecb93a6.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft paper rustle, gentle ambient
+- rank: 2
+  ja_name: 靴を脱ぐ
+  en_name: ''
+  caption: 家の中では裸足か靴下
+  narration: 第2位、家で靴を脱ぐ文化。日本では玄関で靴を脱ぐのが当たり前。室内を清潔に保つこの習慣に、多くの外国人が感心します。
+  duration_sec: 5.5
+  clip: stock/jp-daily-manners-top5/rank2__q0/v_envato_fd43b832.mp4
+  clips:
+  - stock/jp-daily-manners-top5/rank2__q0/v_envato_fd43b832.mp4
+  - stock/jp-daily-manners-top5/rank2__q1/v_envato_db7b99a2.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft footstep, wood floor creak
+- rank: 1
+  ja_name: お辞儀
+  en_name: ''
+  caption: 挨拶も感謝も頭を下げる
+  narration: そして第1位、お辞儀の文化。挨拶も、感謝も、謝罪も、すべて頭を下げて伝えます。言葉が通じなくても伝わる、日本人の心です。
+  duration_sec: 5.5
+  clip: stock/jp-daily-manners-top5/rank1__q0/v_envato_b9371682.mp4
+  clips:
+  - stock/jp-daily-manners-top5/rank1__q0/v_envato_b9371682.mp4
+  - stock/jp-daily-manners-top5/rank1__q1/v_envato_660b6c96.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime, uplifting
+hook:
+  narration: 誰も見ていなくても、日本人が自然に守っているマナー。外国人がカルチャーショックを受けた、日常マナーのトップ5です。
+  duration_sec: 4.0
+  clips:
+  - stock/jp-daily-manners-top5/hook_q0/v_envato_cef04ef7.mp4
+  - stock/jp-daily-manners-top5/hook_q1/v_envato_1d7874b4.mp4
+  - stock/jp-daily-manners-top5/hook_q2/v_envato_2c8b5168.mp4

@@ -1,0 +1,65 @@
+id: astro-mysterious-moons-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 太陽系で最も謎めいた衛星 TOP5
+  subtitle: ""
+  narration: 生命がいるかもしれない、太陽系で最も謎めいた衛星トップ5。
+  duration_sec: 2.5
+  stock_query: moon orbiting gas giant planet space
+hook:
+  narration: 太陽系には、惑星よりも不思議な衛星がいくつもあります。その中には、生命の海を隠した星まであります。
+  stock_queries:
+    - moon surface craters closeup space
+    - icy moon orbiting saturn rings space
+    - jupiter and its moons space rotating
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: イオ
+    caption: 太陽系一の火山地獄
+    narration: 第5位、イオ。木星の衛星で、太陽系で最も火山活動が激しく、硫黄の溶岩が絶えず噴き上がっています。
+    stock_queries:
+      - volcanic moon io erupting lava space
+      - sulfur volcanic surface alien moon
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: タイタン
+    caption: メタンの湖がある衛星
+    narration: 第4位、タイタン。土星の衛星で、地球以外で唯一、表面に液体の湖や川を持ちます。ただし中身は水ではなく、メタンです。
+    stock_queries:
+      - titan moon thick orange atmosphere space
+      - methane lakes alien moon surface
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: エウロパ
+    caption: 氷の下に地球以上の海
+    narration: 第3位、エウロパ。木星の衛星で、厚い氷の下に、地球の海をすべて合わせたよりも多い水の海が広がっていると考えられています。
+    stock_queries:
+      - europa icy cracked surface moon space
+      - subsurface ocean under ice illustration
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: トリトン
+    caption: 逆向きにまわる捕獲天体
+    narration: 第2位、トリトン。海王星の衛星なのに、惑星の自転と逆向きにまわる珍しい星で、よそから捕まえられた天体だと考えられています。
+    stock_queries:
+      - triton moon neptune frozen surface space
+      - nitrogen geyser erupting icy moon
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: エンケラドゥス
+    caption: 海を宇宙へ噴き上げる星
+    narration: そして第1位、エンケラドゥス。土星の小さな衛星で、氷の下の海から水を宇宙へ噴き上げており、生命がいる最有力候補とされています。
+    stock_queries:
+      - enceladus icy moon water geysers space
+      - water plumes erupting from icy moon surface
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '太陽系で最も謎めいた衛星 TOP5、1位は海を噴くエンケラドゥス #Shorts'
+  description: |
+    惑星よりも不思議な、太陽系の謎めいた衛星をランキング形式で解説。
+    火山地獄のイオから、海を宇宙へ噴き上げるエンケラドゥスまで。
+    生命がいるとすれば、どの星でしょう。
+    #Shorts #宇宙 #衛星 #エンケラドゥス #地球外生命
+  hook_caption: 1位は海を噴き上げるエンケラドゥス

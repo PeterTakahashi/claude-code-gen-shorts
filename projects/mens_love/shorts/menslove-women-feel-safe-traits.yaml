@@ -1,0 +1,65 @@
+id: menslove-women-feel-safe-traits
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 女性が安心する男の特徴 TOP5
+  subtitle: ""
+  narration: 一緒にいて安心できる、そんな男の特徴トップ5。
+  duration_sec: 2.5
+  stock_query: warm gentle man smiling reassuring portrait
+hook:
+  narration: ドキドキより、安心感で選ばれる男になる。女性が心を開きやすい、男の特徴を集めました。今日から意識できるものばかりです。
+  stock_queries:
+    - couple relaxed comfortable smiling together
+    - man calm gentle smiling outdoors
+    - couple holding hands walking park
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 言うことがブレない
+    caption: 言動に一貫性がある
+    narration: 第5位、言うことがブレないこと。昨日と今日で態度が変わらない男性は、信頼して付き合いやすいと言われています。
+    stock_queries:
+      - man speaking confidently steady calm
+      - couple serious honest conversation table
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: 否定から入らない
+    caption: まず受け止めてくれる
+    narration: 第4位、否定から入らないこと。まず相手の気持ちを受け止めてくれる男性には、安心して本音を話しやすいと言われています。
+    stock_queries:
+      - man nodding listening understanding woman
+      - supportive couple empathy conversation cafe
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: 連絡が誠実
+    caption: レスが誠実で安心
+    narration: 第3位、連絡が誠実なこと。駆け引きで焦らさず、丁寧に返してくれる姿勢が、安心感につながりやすいと言われています。
+    stock_queries:
+      - man texting smiling phone honest
+      - woman happy reading message phone
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: 弱さも見せられる
+    caption: 強がらない素直さ
+    narration: 第2位、自分の弱さも見せられること。強がらず素直に話せる男性には、対等で安心できる関係を感じてもらいやすいです。
+    stock_queries:
+      - couple honest vulnerable heart to heart
+      - man open sincere talking woman
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: 感情が穏やか
+    caption: いつも穏やかでいてくれる
+    narration: そして第1位、感情が穏やかなこと。怒りで威圧せず、いつも落ち着いていられる男性のそばが、一番安心できる場所になると言われています。
+    stock_queries:
+      - calm peaceful man relaxed smiling
+      - couple peaceful relaxing home together
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '女性が安心する男の特徴 TOP5、1位は感情が穏やかなこと #Shorts'
+  description: |
+    ドキドキより安心感で選ばれる、女性が安心する男の特徴 TOP5。
+    言動がブレない・否定しない・弱さも見せられるなど、今日から意識できる特徴を解説。
+    1位は感情が穏やかなこと。
+    #Shorts #恋愛 #モテ #男性心理 #安心感
+  hook_caption: 1位は感情が穏やかなこと

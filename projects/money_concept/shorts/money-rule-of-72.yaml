@@ -1,0 +1,61 @@
+id: money-rule-of-72
+composition: concept-explainer
+voice_speed: 1.35
+accent: '#ffd54a'
+background: stopwatch time counting finance dark background
+scenes:
+- kind: title
+  title: 72の法則
+  subtitle: お金が2倍になる年数
+  lottie: lottie/concept.json
+  narration: 知ってると一生得する、72の法則。お金が2倍になる年数を、暗算で出す裏ワザを30秒で解説します。
+  caption: お金が2倍になる年数
+  icons:
+  - lucide:clock
+  - lucide:hourglass
+  - lucide:percent
+  - lucide:trending-up
+  - lucide:calculator
+  bg_queries:
+  - stopwatch time ticking macro dark
+  - gold coins doubling stack dark
+  - calculator percentage finance dark
+- kind: formula
+  header: 72の法則
+  bg_query: calculator percentage finance dark
+  latex: \text{2倍になる年数} \approx \frac{72}{r}
+  note: r は年利（％）。72を年利で割るだけで、おおよその年数が出る
+  narration: 公式はシンプル。72を年利で割るだけ。これでお金が2倍になる年数が、ざっくり分かります。
+  caption: 72 ÷ 年利 = 年数
+- kind: diagram
+  header: 例えば年利6％なら
+  bg_query: gold coins doubling stack dark
+  nodes:
+  - icon: lucide:percent
+    label: 年利6％
+  - icon: lucide:divide
+    label: 72÷6
+  - icon: lucide:hourglass
+    label: 約12年
+  narration: 例えば年利6パーセントなら、72割る6で約12年。年利3パーセントなら24年、8パーセントなら9年で2倍です。
+  caption: 年利6％→約12年で2倍
+- kind: points
+  header: 使うときの注意
+  bg_query: business person planning finance desk dark
+  items:
+  - icon: lucide:target
+    text: あくまで近似
+  - icon: lucide:trending-up
+    text: 複利が前提
+  - icon: lucide:clock
+    text: 早く始める
+  narration: 注意は三つ。これはあくまで近似、複利運用が前提、そして早く始めるほど効果は絶大です。
+  caption: 近似・複利前提・早く始める
+ja:
+  title: '72の法則とは？お金が2倍になる年数を暗算 #Shorts'
+  description: '72の法則の解説。72を年利（％）で割ると、お金が2倍になるおおよその年数が分かります。
+
+    #Shorts #お金 #投資 #複利
+
+    '
+  hook_caption: お金が2倍になる年数

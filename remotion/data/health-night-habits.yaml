@@ -1,0 +1,87 @@
+id: health-night-habits
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short low whoosh transition, calm night
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 落ち着いた説得力のある男性の声で、健康と長寿の知識を分かりやすく、信頼感を込めてテンポよく語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/health_longevity/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 医者が夜やらない習慣 TOP5
+  subtitle: ''
+  narration: 医者が夜には絶対やらない、寿命を縮める習慣トップ5。
+  duration_sec: 2.5
+  clip: stock/health-night-habits/title/v_envato_039b158d.mp4
+entries:
+- rank: 5
+  ja_name: 寝る直前のスマホ
+  en_name: ''
+  caption: ブルーライトが睡眠ホルモンを抑制
+  narration: 第5位、寝る直前のスマホ。画面のブルーライトが睡眠ホルモン、メラトニンの分泌を抑え、寝つきと眠りの深さを悪くします。
+  duration_sec: 5.5
+  clip: stock/health-night-habits/rank5__q0/v_envato_dfc461f9.mp4
+  clips:
+  - stock/health-night-habits/rank5__q0/v_envato_dfc461f9.mp4
+  - stock/health-night-habits/rank5__q1/v_envato_d2cfb3de.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft notification warning chime
+- rank: 4
+  ja_name: 寝酒・ナイトキャップ
+  en_name: ''
+  caption: 寝つきは良いが睡眠は浅くなる
+  narration: 第4位、寝酒。アルコールは寝つきを良くしますが、後半の睡眠を浅くし、夜中に目が覚めやすくなります。眠りの質はむしろ下がります。
+  duration_sec: 5.5
+  clip: stock/health-night-habits/rank4__q0/v_envato_fc90d4d5.mp4
+  clips:
+  - stock/health-night-habits/rank4__q0/v_envato_fc90d4d5.mp4
+  - stock/health-night-habits/rank4__q1/v_envato_bc3be322.mp4
+  - stock/health-night-habits/rank4__q2/v_envato_493748a6.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: glass clink dim tone
+- rank: 3
+  ja_name: 食後すぐの就寝
+  en_name: ''
+  caption: 逆流・血糖が下がりきらない
+  narration: 第3位、食べてすぐ寝ること。胃酸の逆流を起こしやすく、血糖値も下がりきらないため、脂肪をため込みやすくなります。
+  duration_sec: 5.5
+  clip: stock/health-night-habits/rank3__q0/v_envato_aecff1ff.mp4
+  clips:
+  - stock/health-night-habits/rank3__q0/v_envato_aecff1ff.mp4
+  - stock/health-night-habits/rank3__q1/v_envato_1e7e7f37.mp4
+  - stock/health-night-habits/rank3__q2/v_envato_5e7d3786.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: low uneasy chime
+- rank: 2
+  ja_name: 夜のドカ食い・夜食
+  en_name: ''
+  caption: 脂肪肝と睡眠の質低下
+  narration: 第2位、夜遅くのドカ食いや夜食。深夜の大食いは脂肪肝のリスクを高め、消化のために睡眠の質も大きく下がります。
+  duration_sec: 5.5
+  clip: stock/health-night-habits/rank2__q0/v_envato_904fe6c3.mp4
+  clips:
+  - stock/health-night-habits/rank2__q0/v_envato_904fe6c3.mp4
+  - stock/health-night-habits/rank2__q1/v_envato_7db341e4.mp4
+  - stock/health-night-habits/rank2__q2/v_envato_15327973.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: muted ominous tone
+- rank: 1
+  ja_name: 寝る前のSNS・ニュース
+  en_name: ''
+  caption: 交感神経が高ぶり眠れなくなる
+  narration: そして第1位、寝る前のSNSやニュース。刺激的な情報で交感神経が高ぶり、頭が興奮して入眠を妨げます。寝る1時間前は、情報を断つ。これが医者の習慣です。
+  duration_sec: 5.5
+  clip: stock/health-night-habits/rank1_sns_q0/v_envato_7fc1f374.mp4
+  clips:
+  - stock/health-night-habits/rank1_sns_q0/v_envato_7fc1f374.mp4
+  - stock/health-night-habits/rank1_sns_q1/v_envato_723cb0fa.mp4
+  - stock/health-night-habits/rank1_sns_q2/v_envato_f8759ac1.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: tense finale alert chime
+hook:
+  narration: 寝る前のたった15分の習慣が、あなたの寿命を縮めているかもしれません。睡眠の質が落ちた瞬間、老化も病気のリスクも一気に加速します。
+  duration_sec: 4.0
+  clips:
+  - stock/health-night-habits/hook_q0/v_envato_a863b764.mp4
+  - stock/health-night-habits/hook_q1/v_envato_d5abe475.mp4

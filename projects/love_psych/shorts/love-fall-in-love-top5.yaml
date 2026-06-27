@@ -1,0 +1,65 @@
+id: love-fall-in-love-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 人が恋に落ちる心理 TOP5
+  subtitle: ""
+  narration: 人が恋に落ちる瞬間の心理、トップ5。
+  duration_sec: 2.5
+  stock_query: happy couple laughing eye contact cafe date
+hook:
+  narration: 恋に落ちるのは偶然じゃなく、心が動く「きっかけ」があると言われています。その代表的なパターンを見ていきましょう。
+  stock_queries:
+    - young couple flirting smiling coffee shop
+    - woman blushing looking at man closeup
+    - couple holding hands walking park sunset
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 笑顔の伝染
+    caption: 笑顔は好意に変わる
+    narration: 第5位、笑顔の伝染。よく笑い合う相手には心を開きやすくなると言われています。
+    stock_queries:
+      - couple laughing together happy outdoors
+      - two people smiling talking cafe table
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: ギャップ
+    caption: 意外な一面にドキッ
+    narration: 第4位、ギャップ。普段とは違う意外な一面を見たとき、心が動きやすい傾向があるそうです。
+    stock_queries:
+      - man surprising woman gentle gesture
+      - woman surprised happy expression closeup
+    sfx_prompt: soft sparkle chime
+  - rank: 3
+    ja_name: 自己開示
+    caption: 秘密の共有で距離が縮む
+    narration: 第3位、自己開示。お互いの本音や弱さを打ち明け合うほど、親密さが増すと心理学では言われています。
+    stock_queries:
+      - couple deep conversation candlelight dinner
+      - two people talking closely night bench
+    sfx_prompt: warm soft chime
+  - rank: 2
+    ja_name: 単純接触効果
+    caption: 会うほど好きになる
+    narration: 第2位、単純接触効果。顔を合わせる回数が多いほど好意が高まる傾向があると言われています。
+    stock_queries:
+      - coworkers passing smiling office hallway
+      - couple meeting repeatedly same coffee shop
+    sfx_prompt: light rising chime
+  - rank: 1
+    ja_name: ドキドキの錯覚
+    caption: 緊張を恋と勘違いする
+    narration: そして第1位、ドキドキの錯覚。緊張や興奮の高鳴りを、恋の感情と取り違えてしまうことがあると言われています。
+    stock_queries:
+      - couple excited thrilled amusement park ride
+      - man woman nervous heart racing closeup
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '人が恋に落ちる心理 TOP5、1位はドキドキの錯覚 #Shorts'
+  description: |
+    人が恋に落ちる瞬間の心理 TOP5。
+    1位は緊張を恋と勘違いする「ドキドキの錯覚」。
+    恋の始まりに隠れた心の仕組みを30秒で。
+    #Shorts #恋愛心理 #心理学 #恋愛 #モテ
+  hook_caption: 1位はドキドキの錯覚

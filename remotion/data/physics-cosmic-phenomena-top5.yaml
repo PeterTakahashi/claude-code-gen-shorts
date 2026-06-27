@@ -1,0 +1,84 @@
+id: physics-cosmic-phenomena-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/physics_anime/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 宇宙の不思議な物理現象 TOP5
+  subtitle: ''
+  narration: 宇宙で起きる不思議な物理現象、トップ5。
+  duration_sec: 2.5
+  clip: stock/physics-cosmic-phenomena-top5/title/v_envato_3a2a96c4.mp4
+entries:
+- rank: 5
+  ja_name: 宇宙の加速膨張
+  en_name: ''
+  caption: 銀河が遠ざかる
+  narration: 第5位、宇宙の加速膨張。遠くの銀河ほど速く遠ざかり、空間そのものが今も広がり続けています。
+  duration_sec: 5.5
+  clip: stock/physics-cosmic-phenomena-top5/rank5__q0/v_envato_c89df399.mp4
+  clips:
+  - stock/physics-cosmic-phenomena-top5/rank5__q0/v_envato_c89df399.mp4
+  - stock/physics-cosmic-phenomena-top5/rank5__q1/v_envato_ae62a30f.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft cosmic chime
+- rank: 4
+  ja_name: ニュートリノ
+  en_name: ''
+  caption: 体を貫通する粒子
+  narration: 第4位、ニュートリノ。ほとんど何とも反応せず、今この瞬間も無数の粒子があなたの体を貫いています。
+  duration_sec: 5.5
+  clip: stock/physics-cosmic-phenomena-top5/rank4__q0/v_envato_e51fda31.mp4
+  clips:
+  - stock/physics-cosmic-phenomena-top5/rank4__q0/v_envato_e51fda31.mp4
+  - stock/physics-cosmic-phenomena-top5/rank4__q1/v_envato_7fd9f363.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: airy shimmer chime
+- rank: 3
+  ja_name: 中性子星
+  en_name: ''
+  caption: スプーン一杯で数十億トン
+  narration: 第3位、中性子星。物質が極限まで圧縮され、スプーン一杯でも数十億トンという密度になります。
+  duration_sec: 5.5
+  clip: stock/physics-cosmic-phenomena-top5/rank3__q0/v_envato_6a905735.mp4
+  clips:
+  - stock/physics-cosmic-phenomena-top5/rank3__q0/v_envato_6a905735.mp4
+  - stock/physics-cosmic-phenomena-top5/rank3__q1/v_envato_f97195e7.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: deep resonant hum
+- rank: 2
+  ja_name: 重力による時間の遅れ
+  en_name: ''
+  caption: 強い重力で時間が遅れる
+  narration: 第2位、重力による時間の遅れ。強い重力のそばでは時間がゆっくり進み、これは実際に観測されています。
+  duration_sec: 5.5
+  clip: stock/physics-cosmic-phenomena-top5/rank2__q0/v_envato_511c838a.mp4
+  clips:
+  - stock/physics-cosmic-phenomena-top5/rank2__q0/v_envato_511c838a.mp4
+  - stock/physics-cosmic-phenomena-top5/rank2__q1/v_envato_6d35ee96.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: slow warping tone
+- rank: 1
+  ja_name: ブラックホール
+  en_name: ''
+  caption: 光すら逃げられない
+  narration: そして第1位、ブラックホール。重力があまりに強く、光さえも二度と外へ脱出できない宇宙最強の天体です。
+  duration_sec: 5.5
+  clip: stock/physics-cosmic-phenomena-top5/rank1__q0/v_envato_b33c37e2.mp4
+  clips:
+  - stock/physics-cosmic-phenomena-top5/rank1__q0/v_envato_b33c37e2.mp4
+  - stock/physics-cosmic-phenomena-top5/rank1__q1/v_envato_95e37878.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 宇宙には、私たちの常識がまったく通じない現象があります。最後まで見ると世界の見え方が変わります。
+  duration_sec: 4.0
+  clips:
+  - stock/physics-cosmic-phenomena-top5/hook_q0/v_envato_e368aedb.mp4
+  - stock/physics-cosmic-phenomena-top5/hook_q1/v_envato_1aaff002.mp4
+  - stock/physics-cosmic-phenomena-top5/hook_q2/v_envato_708241fe.mp4

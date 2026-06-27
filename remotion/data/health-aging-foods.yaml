@@ -1,0 +1,89 @@
+id: health-aging-foods
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 落ち着いた説得力のある男性の声で、健康と長寿の知識を分かりやすく、信頼感を込めてテンポよく語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/health_longevity/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 老化を早める食べ物 TOP5
+  subtitle: ''
+  narration: 体を内側から焦がす、老化を早める食べ物トップ5。
+  duration_sec: 2.5
+  clip: stock/health-aging-foods/title/v_envato_fe0aefa4.mp4
+entries:
+- rank: 5
+  ja_name: 菓子パン・甘い朝食パン
+  en_name: ''
+  caption: 血糖スパイク＋糖化のダブルパンチ
+  narration: 第5位、菓子パンや甘い朝食パン。精製された小麦と砂糖で血糖値が急上昇し、糖化が一気に進む、老化を早める朝の定番です。
+  duration_sec: 5.5
+  clip: stock/health-aging-foods/rank5__q0/v_envato_342e65a6.mp4
+  clips:
+  - stock/health-aging-foods/rank5__q0/v_envato_342e65a6.mp4
+  - stock/health-aging-foods/rank5__q1/v_envato_dd1091f7.mp4
+  - stock/health-aging-foods/rank5__q2/v_envato_ac88a596.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft crinkle warning chime
+- rank: 4
+  ja_name: 加糖飲料・清涼飲料
+  en_name: ''
+  caption: 液体の糖は最速で吸収される
+  narration: 第4位、ジュースや清涼飲料などの加糖飲料。液体の糖は吸収が最も速く、糖化を強力に進めます。砂糖入りのコーヒーや甘いお茶も同じです。
+  duration_sec: 5.5
+  clip: stock/health-aging-foods/rank4__q0/v_envato_99162c7d.mp4
+  clips:
+  - stock/health-aging-foods/rank4__q0/v_envato_99162c7d.mp4
+  - stock/health-aging-foods/rank4__q1/v_envato_457903f4.mp4
+  - stock/health-aging-foods/rank4__q2/v_envato_dc856689.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: fizzy pour warning tone
+- rank: 3
+  ja_name: ベーコン・ソーセージ
+  en_name: ''
+  caption: 高温調理で老化物質AGEsが激増
+  narration: 第3位、ベーコンやソーセージなどの加工肉。高温で焼くほど、老化を進める終末糖化産物、AGEsが大量に発生します。
+  duration_sec: 5.5
+  clip: stock/health-aging-foods/rank3__q0/v_envato_8ef26fc8.mp4
+  clips:
+  - stock/health-aging-foods/rank3__q0/v_envato_8ef26fc8.mp4
+  - stock/health-aging-foods/rank3__q1/v_envato_2cc52a19.mp4
+  - stock/health-aging-foods/rank3__q2/v_envato_f0cc3a5e.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: sizzling alert tone
+- rank: 2
+  ja_name: ポテトチップス・揚げ菓子
+  en_name: ''
+  caption: 高温×でんぷんでAGEs最凶クラス
+  narration: 第2位、ポテトチップスや揚げ菓子。でんぷんを高温で揚げる組み合わせは、AGEsが最も多く生まれる食品のひとつです。
+  duration_sec: 5.5
+  clip: stock/health-aging-foods/rank2__q0/v_envato_2a54c6c7.mp4
+  clips:
+  - stock/health-aging-foods/rank2__q0/v_envato_2a54c6c7.mp4
+  - stock/health-aging-foods/rank2__q1/v_envato_f241830b.mp4
+  - stock/health-aging-foods/rank2__q2/v_envato_29f7d014.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: crunch ominous chime
+- rank: 1
+  ja_name: 唐揚げ・フライドポテト
+  en_name: ''
+  caption: こんがり＝老化物質のかたまり
+  narration: そして第1位、唐揚げやフライドポテトなどの高温の揚げ物。あのこんがりした焦げ色こそ、AGEsのかたまり。食べる頻度を減らすだけで、老化のスピードは確実に変わります。
+  duration_sec: 5.5
+  clip: stock/health-aging-foods/rank1__q0/v_envato_33f63cfa.mp4
+  clips:
+  - stock/health-aging-foods/rank1__q0/v_envato_33f63cfa.mp4
+  - stock/health-aging-foods/rank1__q1/v_envato_026c3f06.mp4
+  - stock/health-aging-foods/rank1__q2/v_envato_975d28f3.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale ominous alarm
+hook:
+  narration: 同じ年齢なのに、見た目が10歳も違う人がいますよね。その差の正体が、体の中で進む糖化、いわゆる体のコゲです。肌も血管も、内側から一気に老けさせます。
+  duration_sec: 4.0
+  clips:
+  - stock/health-aging-foods/hook_q0/v_envato_a067c5ca.mp4
+  - stock/health-aging-foods/hook_q1/v_envato_c7b96f7d.mp4
+  - stock/health-aging-foods/hook_q2/v_envato_6b0c35e9.mp4

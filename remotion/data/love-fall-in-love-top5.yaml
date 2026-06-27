@@ -1,0 +1,84 @@
+id: love-fall-in-love-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/love_psych/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 人が恋に落ちる心理 TOP5
+  subtitle: ''
+  narration: 人が恋に落ちる瞬間の心理、トップ5。
+  duration_sec: 2.5
+  clip: stock/love-fall-in-love-top5/title/v_envato_368cc0ce.mp4
+entries:
+- rank: 5
+  ja_name: 笑顔の伝染
+  en_name: ''
+  caption: 笑顔は好意に変わる
+  narration: 第5位、笑顔の伝染。よく笑い合う相手には心を開きやすくなると言われています。
+  duration_sec: 5.5
+  clip: stock/love-fall-in-love-top5/rank5__q0/v_envato_448d5e3c.mp4
+  clips:
+  - stock/love-fall-in-love-top5/rank5__q0/v_envato_448d5e3c.mp4
+  - stock/love-fall-in-love-top5/rank5__q1/v_envato_00e7419f.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: ギャップ
+  en_name: ''
+  caption: 意外な一面にドキッ
+  narration: 第4位、ギャップ。普段とは違う意外な一面を見たとき、心が動きやすい傾向があるそうです。
+  duration_sec: 5.5
+  clip: stock/love-fall-in-love-top5/rank4__q0/v_envato_7487d3de.mp4
+  clips:
+  - stock/love-fall-in-love-top5/rank4__q0/v_envato_7487d3de.mp4
+  - stock/love-fall-in-love-top5/rank4__q1/v_envato_8b8490e4.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft sparkle chime
+- rank: 3
+  ja_name: 自己開示
+  en_name: ''
+  caption: 秘密の共有で距離が縮む
+  narration: 第3位、自己開示。お互いの本音や弱さを打ち明け合うほど、親密さが増すと心理学では言われています。
+  duration_sec: 5.5
+  clip: stock/love-fall-in-love-top5/rank3__q0/v_envato_5a636e38.mp4
+  clips:
+  - stock/love-fall-in-love-top5/rank3__q0/v_envato_5a636e38.mp4
+  - stock/love-fall-in-love-top5/rank3__q1/v_envato_76077533.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: warm soft chime
+- rank: 2
+  ja_name: 単純接触効果
+  en_name: ''
+  caption: 会うほど好きになる
+  narration: 第2位、単純接触効果。顔を合わせる回数が多いほど好意が高まる傾向があると言われています。
+  duration_sec: 5.5
+  clip: stock/love-fall-in-love-top5/rank2__q0/v_envato_585dcdde.mp4
+  clips:
+  - stock/love-fall-in-love-top5/rank2__q0/v_envato_585dcdde.mp4
+  - stock/love-fall-in-love-top5/rank2__q1/v_envato_97025227.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: light rising chime
+- rank: 1
+  ja_name: ドキドキの錯覚
+  en_name: ''
+  caption: 緊張を恋と勘違いする
+  narration: そして第1位、ドキドキの錯覚。緊張や興奮の高鳴りを、恋の感情と取り違えてしまうことがあると言われています。
+  duration_sec: 5.5
+  clip: stock/love-fall-in-love-top5/rank1__q0/v_envato_8a00ca65.mp4
+  clips:
+  - stock/love-fall-in-love-top5/rank1__q0/v_envato_8a00ca65.mp4
+  - stock/love-fall-in-love-top5/rank1__q1/v_envato_72dee717.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 恋に落ちるのは偶然じゃなく、心が動く「きっかけ」があると言われています。その代表的なパターンを見ていきましょう。
+  duration_sec: 4.0
+  clips:
+  - stock/love-fall-in-love-top5/hook_q0/v_envato_d59a931a.mp4
+  - stock/love-fall-in-love-top5/hook_q1/v_envato_97919b89.mp4
+  - stock/love-fall-in-love-top5/hook_q2/v_envato_f0b35edc.mp4

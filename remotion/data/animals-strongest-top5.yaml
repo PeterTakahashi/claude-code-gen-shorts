@@ -1,0 +1,84 @@
+id: animals-strongest-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の語り口で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/animals/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.45
+title:
+  text: 力が強い動物 TOP5
+  subtitle: ''
+  narration: 体の大きさを超えた怪力、力が強い動物トップ5。
+  duration_sec: 2.5
+  clip: stock/animals-strongest-top5/title/v_envato_5143a82a.mp4
+entries:
+- rank: 5
+  ja_name: ゴリラ
+  en_name: ''
+  caption: 人間の数倍のパワー
+  narration: 第5位、ゴリラ。腕力は人間の数倍と言われ、太い木の枝を片手で軽々と折り曲げてしまいます。
+  duration_sec: 5.5
+  clip: stock/animals-strongest-top5/rank5__q0/v_envato_14bb9e7f.mp4
+  clips:
+  - stock/animals-strongest-top5/rank5__q0/v_envato_14bb9e7f.mp4
+  - stock/animals-strongest-top5/rank5__q1/v_envato_7cde6832.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: heavy chest pound thud, deep growl
+- rank: 4
+  ja_name: ゾウ
+  en_name: ''
+  caption: 鼻一本で大木を運ぶ
+  narration: 第4位、ゾウ。鼻だけで数百キロもの重さを持ち上げ、巨大な丸太を軽々と運びます。陸上最大級の怪力です。
+  duration_sec: 5.5
+  clip: stock/animals-strongest-top5/rank4__q0/v_envato_fbf7c730.mp4
+  clips:
+  - stock/animals-strongest-top5/rank4__q0/v_envato_fbf7c730.mp4
+  - stock/animals-strongest-top5/rank4__q1/v_envato_772c07bb.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: deep elephant trumpet, heavy stomp
+- rank: 3
+  ja_name: ワニ
+  en_name: ''
+  caption: 噛む力は地球最強クラス
+  narration: 第3位、ワニ。その噛む力は動物界でも最強クラスで、一度食らいついた獲物は決して逃しません。
+  duration_sec: 5.5
+  clip: stock/animals-strongest-top5/rank3__q0/v_envato_09bc7241.mp4
+  clips:
+  - stock/animals-strongest-top5/rank3__q0/v_envato_09bc7241.mp4
+  - stock/animals-strongest-top5/rank3__q1/v_envato_f88ce8e9.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: powerful jaw snap, bone crunch
+- rank: 2
+  ja_name: ハキリアリ
+  en_name: ''
+  caption: 体重の数十倍を担ぐ
+  narration: 第2位、ハキリアリ。自分の体重の何十倍もある葉を口にくわえ、巣まで延々と運び続ける働き者です。
+  duration_sec: 5.5
+  clip: stock/animals-strongest-top5/rank2__q0/v_envato_83135b12.mp4
+  clips:
+  - stock/animals-strongest-top5/rank2__q0/v_envato_83135b12.mp4
+  - stock/animals-strongest-top5/rank2__q1/v_envato_580dc351.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: tiny scurrying steps, busy chittering
+- rank: 1
+  ja_name: フンコロガシ
+  en_name: ''
+  caption: 体重の1000倍を動かす
+  narration: そして第1位、フンコロガシ。自分の体重の千倍を超える重さを引っ張ることができる、地球上で最も力持ちの生き物のひとつです。
+  duration_sec: 5.5
+  clip: stock/animals-strongest-top5/rank1__q0/v_envato_549d644a.mp4
+  clips:
+  - stock/animals-strongest-top5/rank1__q0/v_envato_549d644a.mp4
+  - stock/animals-strongest-top5/rank1__q1/v_envato_d1eaa295.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 自分の体重の何百倍も持ち上げる虫から、車を踏み潰す巨体まで。自然界の怪力ランキングです。
+  duration_sec: 4.0
+  clips:
+  - stock/animals-strongest-top5/hook_q0/v_envato_e12cd8d4.mp4
+  - stock/animals-strongest-top5/hook_q1/v_envato_fbf7c730.mp4
+  - stock/animals-strongest-top5/hook_q2/v_envato_0d628826.mp4

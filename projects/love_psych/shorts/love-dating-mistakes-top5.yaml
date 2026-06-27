@@ -1,0 +1,65 @@
+id: love-dating-mistakes-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 恋愛で失敗する人の共通点 TOP5
+  subtitle: ""
+  narration: 恋愛でつまずきやすい人に共通する特徴、トップ5。
+  duration_sec: 2.5
+  stock_query: woman looking worried sad phone cafe alone
+hook:
+  narration: 恋愛がうまくいかない人には、心理学が指摘する共通のクセがあると言われています。当てはまっていないか確認してみましょう。
+  stock_queries:
+    - couple arguing tension dinner table
+    - woman anxious checking phone messages alone
+    - man woman awkward distance bench park
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 返信を急かしすぎる
+    caption: 焦りは相手に伝わる
+    narration: 第5位、返信を急かしすぎること。焦りや不安は相手に伝わり、距離を生みやすい傾向があると言われています。
+    stock_queries:
+      - woman impatiently staring at smartphone
+      - hands typing texting anxiously closeup
+    sfx_prompt: soft tense chime
+  - rank: 4
+    ja_name: 減点方式で相手を見る
+    caption: 粗探しが好意を冷ます
+    narration: 第4位、相手を減点方式で見ること。短所ばかりに目が向くと、関係が育ちにくくなると言われています。
+    stock_queries:
+      - woman skeptical frowning on date
+      - couple uncomfortable silence restaurant
+    sfx_prompt: low flat chime
+  - rank: 3
+    ja_name: 自分の話ばかりする
+    caption: 聴く姿勢が足りない
+    narration: 第3位、自分の話ばかりすること。相手への関心を示せないと、好意が芽生えにくい傾向があるそうです。
+    stock_queries:
+      - man talking too much bored woman date
+      - woman looking away distracted conversation
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: 駆け引きしすぎる
+    caption: 心理戦は信頼を壊す
+    narration: 第2位、駆け引きをしすぎること。試すような態度は、かえって信頼を損なうと心理学では言われています。
+    stock_queries:
+      - couple tense suspicious eye contact cafe
+      - woman ignoring man playing games date
+    sfx_prompt: tense rising chime
+  - rank: 1
+    ja_name: 過去の恋を引きずる
+    caption: 比べる癖が今を壊す
+    narration: そして第1位、過去の恋を引きずること。前の相手と比べてしまう癖が、今の関係を壊す最大の要因になりやすいと言われています。
+    stock_queries:
+      - woman looking at old photo melancholy
+      - man distracted thinking sad couple background
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '恋愛で失敗する人の共通点 TOP5、1位は過去を引きずること #Shorts'
+  description: |
+    恋愛でつまずきやすい人の共通点 TOP5。
+    1位は過去の恋を引きずって今と比べてしまうこと。
+    無意識のクセを30秒で見直しましょう。
+    #Shorts #恋愛心理 #心理学 #恋愛 #婚活
+  hook_caption: 1位は過去を引きずること

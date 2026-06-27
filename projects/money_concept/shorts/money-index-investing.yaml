@@ -1,0 +1,67 @@
+id: money-index-investing
+composition: concept-explainer
+voice_speed: 1.35
+accent: '#60a5fa'
+background: world stock market tickers board glowing dark
+scenes:
+- kind: title
+  title: インデックス投資
+  subtitle: 市場全体に分散して長期で持つ
+  lottie: lottie/concept.json
+  narration: どの株が上がるか当てるのは、プロでも至難の業。だったら市場まるごと買えばいい。それがインデックス投資です。初心者に一番人気の理由を30秒で解説します。
+  caption: 市場まるごと買う投資
+  icons:
+  - lucide:globe
+  - lucide:layers
+  - lucide:building-2
+  - lucide:trending-up
+  - lucide:shield
+  bg_queries:
+  - world stock markets board dark
+  - market tickers green numbers dark
+  - long term growth chart upward dark
+- kind: diagram
+  header: 個別株 vs インデックス
+  bg_query: diverse stock market tickers board dark
+  nodes:
+  - icon: lucide:target
+    label: 個別株は1社に賭ける
+  - icon: lucide:layers
+    label: 何百社にまとめて分散
+  - icon: lucide:globe
+    label: 市場全体の成長を取る
+  narration: 個別株は、たった一社の運命に賭ける投資。一方インデックスは、何百もの会社にまとめて分散します。一社が転んでも全体でカバー。市場そのものの成長を丸ごと取りにいくんです。
+  caption: 1社に賭けず全体に分散
+  layout: horizontal
+- kind: points
+  header: インデックスの強み
+  bg_query: long term growth chart upward dark
+  items:
+  - icon: lucide:layers
+    text: 自動で分散される
+  - icon: lucide:percent
+    text: 手数料が安い
+  - icon: lucide:moon
+    text: ほったらかしでOK
+  narration: 強みは三つ。一、何百社に自動で分散されるからリスクが薄まる。二、運用がシンプルなぶん手数料が安い。三、銘柄選びに悩まず、ほったらかしで続けられる。
+  caption: 分散・低コスト・手間いらず
+- kind: diagram
+  header: 失敗しないコツ
+  bg_query: calm investor smartphone app dark
+  nodes:
+  - icon: lucide:calendar
+    label: 毎月コツコツ積立
+  - icon: lucide:clock
+    label: 長期で持ち続ける
+  - icon: lucide:circle-alert
+    label: 短期で売らない
+  narration: 失敗しないコツは、長く持つこと。毎月コツコツ積み立て、値下がりしても慌てて売らない。過去の傾向では、市場は長い目で見れば成長してきました。短期の値動きに振り回されないのが勝ち筋です。
+  caption: 長期・積立・狼狽売りしない
+ja:
+  title: 'インデックス投資とは？市場まるごと買う投資を30秒で #Shorts'
+  description: 'どの株が上がるか当てずに、市場全体へ分散して長期で持つ「インデックス投資」。分散・低コスト・ほったらかしで続けられる、初心者に人気の投資法の基本を30秒で解説。
+
+    #Shorts #お金 #投資 #インデックス投資 #資産運用 #長期投資
+
+    '
+  hook_caption: 市場まるごと買う投資

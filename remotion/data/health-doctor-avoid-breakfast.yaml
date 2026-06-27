@@ -1,0 +1,86 @@
+id: health-doctor-avoid-breakfast
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+heygen:
+  avatar_id: a175805a5f02471e819a50dd0e2be452
+  opener_text: 医者が朝食に絶対食べないもの、トップ5。
+title:
+  text: 医者が朝食べない TOP5
+  subtitle: ''
+  narration: 医者が自分の朝食に絶対食べないもの、トップ5。
+  duration_sec: 2.5
+  clip: stock/health-doctor-avoid-breakfast/title/v_00_pexels_4109542.mp4
+entries:
+- rank: 5
+  ja_name: マーガリン
+  en_name: ''
+  caption: トランス脂肪酸、心疾患リスク
+  narration: 第5位、マーガリン。トランス脂肪酸が含まれ、心筋梗塞のリスクを上げます。バターの方がまだ安全です。
+  duration_sec: 5.5
+  clip: stock/health-doctor-avoid-breakfast/rank5__q0/v_00_pexels_4061894.mp4
+  clips:
+  - stock/health-doctor-avoid-breakfast/rank5__q0/v_00_pexels_4061894.mp4
+  - stock/health-doctor-avoid-breakfast/rank5__q1/v_00_pexels_31587332.mp4
+  - stock/health-doctor-avoid-breakfast/rank5__q2/v_00_pexels_13863535.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: warning chime, dietary alert
+- rank: 4
+  ja_name: フルーツジュース
+  en_name: ''
+  caption: 果糖の塊、血糖スパイク直撃
+  narration: 第4位、フルーツジュース。果物に見えますが、ほぼ砂糖水。血糖スパイクを起こし、脂肪肝のリスクを上げます。
+  duration_sec: 5.5
+  clip: stock/health-doctor-avoid-breakfast/rank4__q0/v_00_pexels_4799859.mp4
+  clips:
+  - stock/health-doctor-avoid-breakfast/rank4__q0/v_00_pexels_4799859.mp4
+  - stock/health-doctor-avoid-breakfast/rank4__q1/v_00_pexels_29846451.mp4
+  - stock/health-doctor-avoid-breakfast/rank4__q2/v_00_pexels_5987593.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: sugar fall sound, soft alert
+- rank: 3
+  ja_name: 砂糖入りシリアル
+  en_name: ''
+  caption: 糖質80%、子供向けに見えて危険
+  narration: 第3位、砂糖入りのシリアル。原材料の80%が糖質、子供向けに見えますが、大人にこそ危険です。
+  duration_sec: 5.5
+  clip: stock/health-doctor-avoid-breakfast/rank3__q0/v_00_pexels_8508895.mp4
+  clips:
+  - stock/health-doctor-avoid-breakfast/rank3__q0/v_00_pexels_8508895.mp4
+  - stock/health-doctor-avoid-breakfast/rank3__q1/v_00_pexels_36074343.mp4
+  - stock/health-doctor-avoid-breakfast/rank3__q2/v_00_pexels_8477791.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: cereal pouring, soft warning
+- rank: 2
+  ja_name: 白い精製パン
+  en_name: ''
+  caption: 食物繊維ゼロ、血糖スパイク
+  narration: 第2位、白い精製パン。食物繊維がほぼゼロで、白米と同じくらい血糖を急上昇させます。
+  duration_sec: 5.5
+  clip: stock/health-doctor-avoid-breakfast/rank2__q0/v_00_pexels_4571350.mp4
+  clips:
+  - stock/health-doctor-avoid-breakfast/rank2__q0/v_00_pexels_4571350.mp4
+  - stock/health-doctor-avoid-breakfast/rank2__q1/v_00_pexels_7405923.mp4
+  - stock/health-doctor-avoid-breakfast/rank2__q2/v_00_pexels_30782430.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dough kneading soft, warning chime
+- rank: 1
+  ja_name: ベーコン・ハム・ソーセージ
+  en_name: ''
+  caption: WHO発がん性分類1、大腸がんリスク
+  narration: そして第1位、ベーコン、ハム、ソーセージなどの加工肉。WHOが発がん性ありと分類した、明確なリスク食品です。
+  duration_sec: 5.5
+  clip: stock/health-doctor-avoid-breakfast/rank1__q0/v_00_pexels_4381364.mp4
+  clips:
+  - stock/health-doctor-avoid-breakfast/rank1__q0/v_00_pexels_4381364.mp4
+  - stock/health-doctor-avoid-breakfast/rank1__q1/v_00_pexels_31750558.mp4
+  - stock/health-doctor-avoid-breakfast/rank1__q2/v_00_pexels_6760602.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale somber chime, medical alert
+hook:
+  narration: ベーコンとハムは、世界保健機関WHOが発がん性ありと分類した食品。毎日食べる人は大腸がんリスクが20%以上、上がります。
+  duration_sec: 4.0
+  clips:
+  - stock/health-doctor-avoid-breakfast/hook_q0/v_00_pexels_8626680.mp4
+  - stock/health-doctor-avoid-breakfast/hook_q1/v_00_pexels_17544014.mp4
+  - stock/health-doctor-avoid-breakfast/hook_q2/v_00_pexels_12178360.mp4

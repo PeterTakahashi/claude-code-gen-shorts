@@ -1,0 +1,65 @@
+id: math-giant-numbers
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 想像を絶する巨大な数 TOP5
+  subtitle: ""
+  narration: 想像を絶する巨大な数トップ5。
+  duration_sec: 2.5
+  stock_query: vast starfield deep space zoom out
+hook:
+  narration: 宇宙にある原子の数すら、軽く超えてしまう数があります。大きすぎて宇宙に書ききれない、桁外れの数を見ていきましょう。
+  stock_queries:
+    - endless galaxies deep space zoom out
+    - grains of sand beach closeup macro
+    - spinning number counter rolling fast
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: グーゴル
+    caption: 1の後にゼロ100個
+    narration: 第5位、グーゴル。1の後にゼロが100個並ぶ数で、観測できる宇宙すべての原子の数よりも、はるかに大きいのです。
+    stock_queries:
+      - galaxies scattered across deep space
+      - zeros typing across digital screen
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: グーゴルプレックス
+    caption: 宇宙に書ききれない
+    narration: 第4位、グーゴルプレックス。10をグーゴル回かけた、ゼロをグーゴル個並べる数で、全部書こうとしても宇宙には到底収まりきりません。
+    stock_queries:
+      - endless paper scroll unrolling closeup
+      - vast nebula slow pan deep space
+    sfx_prompt: rising sparkle
+  - rank: 3
+    ja_name: スキューズ数
+    caption: 証明に現れた巨人
+    narration: 第3位、スキューズ数。素数研究の証明に現れた巨大な数で、かつては真面目な数学に登場した最大の数と呼ばれ、グーゴルプレックスさえ足元に及びません。
+    stock_queries:
+      - prime numbers glowing dark background
+      - mountain peak towering above clouds
+    sfx_prompt: electronic shimmer
+  - rank: 2
+    ja_name: グラハム数
+    caption: 桁数すら書けない
+    narration: 第2位、グラハム数。ある図形問題の答えの上限として現れた数で、あまりに巨大すぎて、専用の記号を使わなければ書き表すことすらできません。
+    stock_queries:
+      - towering skyscraper looking straight up
+      - mind bending fractal zoom infinite
+    sfx_prompt: bright bell
+  - rank: 1
+    ja_name: TREE(3)
+    caption: グラハム数も点に見える
+    narration: そして第1位、ツリー・スリー。木の形を並べる遊びから生まれた数で、あの巨大なグラハム数でさえ、比べれば点のように小さく見える究極の数です。
+    stock_queries:
+      - branching tree fractal growing animation
+      - explosion of light expanding cosmic
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '想像を絶する巨大な数 TOP5、1位はTREE(3) #Shorts'
+  description: |
+    グーゴルからグラハム数、TREE(3)まで、人間の想像を超えた巨大な数をランキングで紹介します。
+    宇宙の原子の数すら小さく見えてしまう世界へ。
+    最後の数の大きさに、きっと驚きます。
+    #Shorts #数学 #巨大数 #グラハム数 #math
+  hook_caption: 1位はTREE(3)

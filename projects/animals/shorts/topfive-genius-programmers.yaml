@@ -1,0 +1,66 @@
+id: topfive-genius-programmers
+composition: remotion-toplist
+voice_style_id: 1310138977
+voice_speed: 1.4
+title:
+  text: 歴史を変えた天才プログラマー TOP5
+  subtitle: ""
+  narration: 歴史を変えた天才プログラマー、トップ5。
+  duration_sec: 3.0
+  stock_query: programmer coding fingers keyboard fast typing
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: グレース・ホッパー
+    en_name: Grace Hopper
+    caption: コンパイラの発明者、コボル開発
+    narration: 第5位、グレース・ホッパー。世界初のコンパイラを発明し、コボル言語を開発した米海軍の伝説です。
+    stock_query: vintage computer 1950s programmer woman
+    wiki: Grace Hopper
+    sfx_prompt: vintage typewriter, old computer beep
+  - rank: 4
+    ja_name: ドナルド・クヌース
+    en_name: Donald Knuth
+    caption: アルゴリズム理論の父
+    narration: 第4位、ドナルド・クヌース。アルゴリズム解析を学問にし、不朽の名著、コンピュータプログラミング技法を執筆しました。
+    stock_query: algorithm code mathematics book whiteboard
+    wiki: Donald Knuth
+    sfx_prompt: pen writing on paper, thoughtful ambient
+  - rank: 3
+    ja_name: デニス・リッチー
+    en_name: Dennis Ritchie
+    caption: C言語とUNIXの生みの親
+    narration: 第3位、デニス・リッチー。C言語とユニックスを作り、現代のソフトウェアの土台を築きました。
+    stock_query: terminal coding screen green text retro
+    wiki: Dennis Ritchie
+    sfx_prompt: classic keyboard clicking, terminal beep
+  - rank: 2
+    ja_name: リーナス・トーバルズ
+    en_name: Linus Torvalds
+    caption: Linuxの作者、Gitの開発者
+    narration: 第2位、リーナス・トーバルズ。リナックスを作り、世界中のサーバーとアンドロイドを動かしました。さらに、バージョン管理ツールのギットも、彼が作ったものです。
+    stock_query: server data center linux code green
+    wiki: Linus Torvalds
+    sfx_prompt: server room hum, fast keyboard typing
+  - rank: 1
+    ja_name: アラン・チューリング
+    en_name: Alan Turing
+    caption: 計算機科学の父、暗号解読の英雄
+    narration: そして第1位、アラン・チューリング。1936年、まだ24歳のときに「チューリングマシン」を考案し、現代コンピュータの理論的な土台を作りました。第二次大戦中はドイツ軍の暗号エニグマを解読し、戦争を2年早く終わらせたとも言われます。しかし戦後、同性愛が違法だった時代に逮捕され、41歳で亡くなりました。現在ノーベル賞に相当する「チューリング賞」は、彼の名にちなんで名付けられています。
+    stock_query: enigma machine codebreaker cipher vintage
+    wiki: Alan Turing
+    extra_photos:
+      - wiki: Bombe
+        wiki_lang: en
+      - wiki: Turing Award
+        wiki_lang: en
+    duration_sec: 12.0
+    sfx_prompt: vintage cipher machine clicking, dramatic suspense
+ja:
+  title: '歴史を変えた天才プログラマー TOP5、1位はチューリング #Shorts'
+  description: |
+    現代のコンピュータを作った天才プログラマー TOP5。
+    1位はアラン・チューリング、計算機科学の父。
+    歴史を変えたエンジニアたちを30秒で。
+    #Shorts #プログラマー #偉人 #ランキング
+  hook_caption: 1位はチューリング、計算機科学の父

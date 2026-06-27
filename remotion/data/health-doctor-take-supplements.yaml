@@ -1,0 +1,86 @@
+id: health-doctor-take-supplements
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+heygen:
+  avatar_id: a175805a5f02471e819a50dd0e2be452
+  opener_text: 医者が家族にだけ飲ませるサプリ、トップ5。
+title:
+  text: 医者がコッソリ飲むサプリ TOP5
+  subtitle: ''
+  narration: 医者が自分の家族にだけ勧めるサプリ、トップ5。
+  duration_sec: 2.5
+  clip: stock/health-doctor-take-supplements/title/v_00_pexels_5867889.mp4
+entries:
+- rank: 5
+  ja_name: マルチビタミンミネラル
+  en_name: ''
+  caption: 不足分の保険として、過剰摂取はNG
+  narration: 第5位、マルチビタミンミネラル。日本人の8割が必要量を満たせていないと、厚生労働省の国民健康栄養調査でも報告されています。
+  duration_sec: 5.5
+  clip: stock/health-doctor-take-supplements/rank5__q0/v_00_pexels_7033922.mp4
+  clips:
+  - stock/health-doctor-take-supplements/rank5__q0/v_00_pexels_7033922.mp4
+  - stock/health-doctor-take-supplements/rank5__q1/v_00_pexels_6865226.mp4
+  - stock/health-doctor-take-supplements/rank5__q2/v_00_pexels_4519058.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: gentle pill rattle, soft chime
+- rank: 4
+  ja_name: マグネシウム
+  en_name: ''
+  caption: 不眠・足のつり・血圧に効く
+  narration: 第4位、マグネシウム。不眠、こむら返り、血圧が気になる人に医者が密かに勧める、現代日本人の隠れ欠乏ナンバーワンミネラルです。
+  duration_sec: 5.5
+  clip: stock/health-doctor-take-supplements/rank4__q0/v_00_pexels_6344516.mp4
+  clips:
+  - stock/health-doctor-take-supplements/rank4__q0/v_00_pexels_6344516.mp4
+  - stock/health-doctor-take-supplements/rank4__q1/v_00_pexels_6639655.mp4
+  - stock/health-doctor-take-supplements/rank4__q2/v_00_pexels_8317320.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: relaxed soft chime
+- rank: 3
+  ja_name: オメガ3 EPA・DHA
+  en_name: ''
+  caption: 中性脂肪と認知機能、両方ケア
+  narration: 第3位、オメガ3、EPAとDHA。中性脂肪を下げて認知機能を保つ、医者の家族の常備サプリです。サンマや青魚を食べない人ほど重要です。
+  duration_sec: 5.5
+  clip: stock/health-doctor-take-supplements/rank3_3-epa-dha_q0/v_00_pexels_13048931.mp4
+  clips:
+  - stock/health-doctor-take-supplements/rank3_3-epa-dha_q0/v_00_pexels_13048931.mp4
+  - stock/health-doctor-take-supplements/rank3_3-epa-dha_q1/v_00_pexels_29560090.mp4
+  - stock/health-doctor-take-supplements/rank3_3-epa-dha_q2/v_00_pexels_5724101.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: ocean wave soft, healthy chime
+- rank: 2
+  ja_name: ビタミンD3
+  en_name: ''
+  caption: 日本人の8割が不足、免疫の要
+  narration: 第2位、ビタミンD3。日本人の約8割が不足していると指摘され、免疫、骨、メンタルすべてに影響する、医者最推薦の1つです。
+  duration_sec: 5.5
+  clip: stock/health-doctor-take-supplements/rank2_d3_q0/v_00_pexels_3922870.mp4
+  clips:
+  - stock/health-doctor-take-supplements/rank2_d3_q0/v_00_pexels_3922870.mp4
+  - stock/health-doctor-take-supplements/rank2_d3_q1/v_00_pexels_6540352.mp4
+  - stock/health-doctor-take-supplements/rank2_d3_q2/v_00_pexels_4101547.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: bright sunshine chime
+- rank: 1
+  ja_name: 高純度プロテイン
+  en_name: ''
+  caption: 50代以降の筋肉量維持に必須
+  narration: そして第1位、高純度プロテイン。50代以降の筋肉維持に決定的に重要で、医者は自分の親や配偶者に必ず飲ませている、本命中の本命です。
+  duration_sec: 5.5
+  clip: stock/health-doctor-take-supplements/rank1__q0/v_00_pexels_10047238.mp4
+  clips:
+  - stock/health-doctor-take-supplements/rank1__q0/v_00_pexels_10047238.mp4
+  - stock/health-doctor-take-supplements/rank1__q1/v_00_pexels_6892969.mp4
+  - stock/health-doctor-take-supplements/rank1__q2/v_00_pexels_31387325.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale strong chime
+hook:
+  narration: 医者が自分や家族には飲ませているのに、患者には積極的に勧めないサプリがあります。なぜなら、保険診療で出せないからです。
+  duration_sec: 4.0
+  clips:
+  - stock/health-doctor-take-supplements/hook_q0/v_00_pexels_4492602.mp4
+  - stock/health-doctor-take-supplements/hook_q1/v_00_pexels_5406021.mp4
+  - stock/health-doctor-take-supplements/hook_q2/v_00_pexels_7033919.mp4

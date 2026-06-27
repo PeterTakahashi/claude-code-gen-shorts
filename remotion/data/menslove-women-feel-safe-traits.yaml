@@ -1,0 +1,84 @@
+id: menslove-women-feel-safe-traits
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/mens_love/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 女性が安心する男の特徴 TOP5
+  subtitle: ''
+  narration: 一緒にいて安心できる、そんな男の特徴トップ5。
+  duration_sec: 2.5
+  clip: stock/menslove-women-feel-safe-traits/title/v_envato_53208a85.mp4
+entries:
+- rank: 5
+  ja_name: 言うことがブレない
+  en_name: ''
+  caption: 言動に一貫性がある
+  narration: 第5位、言うことがブレないこと。昨日と今日で態度が変わらない男性は、信頼して付き合いやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-women-feel-safe-traits/rank5__q0/v_envato_c5f87d40.mp4
+  clips:
+  - stock/menslove-women-feel-safe-traits/rank5__q0/v_envato_c5f87d40.mp4
+  - stock/menslove-women-feel-safe-traits/rank5__q1/v_envato_8dd5cbcb.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: 否定から入らない
+  en_name: ''
+  caption: まず受け止めてくれる
+  narration: 第4位、否定から入らないこと。まず相手の気持ちを受け止めてくれる男性には、安心して本音を話しやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-women-feel-safe-traits/rank4__q0/v_envato_de78311b.mp4
+  clips:
+  - stock/menslove-women-feel-safe-traits/rank4__q0/v_envato_de78311b.mp4
+  - stock/menslove-women-feel-safe-traits/rank4__q1/v_envato_bc315091.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 3
+  ja_name: 連絡が誠実
+  en_name: ''
+  caption: レスが誠実で安心
+  narration: 第3位、連絡が誠実なこと。駆け引きで焦らさず、丁寧に返してくれる姿勢が、安心感につながりやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-women-feel-safe-traits/rank3__q0/v_envato_2be75140.mp4
+  clips:
+  - stock/menslove-women-feel-safe-traits/rank3__q0/v_envato_2be75140.mp4
+  - stock/menslove-women-feel-safe-traits/rank3__q1/v_envato_e2e18650.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 2
+  ja_name: 弱さも見せられる
+  en_name: ''
+  caption: 強がらない素直さ
+  narration: 第2位、自分の弱さも見せられること。強がらず素直に話せる男性には、対等で安心できる関係を感じてもらいやすいです。
+  duration_sec: 5.5
+  clip: stock/menslove-women-feel-safe-traits/rank2__q0/v_envato_0396929b.mp4
+  clips:
+  - stock/menslove-women-feel-safe-traits/rank2__q0/v_envato_0396929b.mp4
+  - stock/menslove-women-feel-safe-traits/rank2__q1/v_envato_f2f77077.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 1
+  ja_name: 感情が穏やか
+  en_name: ''
+  caption: いつも穏やかでいてくれる
+  narration: そして第1位、感情が穏やかなこと。怒りで威圧せず、いつも落ち着いていられる男性のそばが、一番安心できる場所になると言われています。
+  duration_sec: 5.5
+  clip: stock/menslove-women-feel-safe-traits/rank1__q0/v_envato_0c372ace.mp4
+  clips:
+  - stock/menslove-women-feel-safe-traits/rank1__q0/v_envato_0c372ace.mp4
+  - stock/menslove-women-feel-safe-traits/rank1__q1/v_envato_36ead268.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: ドキドキより、安心感で選ばれる男になる。女性が心を開きやすい、男の特徴を集めました。今日から意識できるものばかりです。
+  duration_sec: 4.0
+  clips:
+  - stock/menslove-women-feel-safe-traits/hook_q0/v_envato_4c9c1844.mp4
+  - stock/menslove-women-feel-safe-traits/hook_q1/v_envato_b189119e.mp4
+  - stock/menslove-women-feel-safe-traits/hook_q2/v_envato_bec43a29.mp4

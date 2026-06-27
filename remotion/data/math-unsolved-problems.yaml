@@ -1,0 +1,84 @@
+id: math-unsolved-problems
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/math/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 数学の未解決問題 TOP5
+  subtitle: ''
+  narration: 数学者を悩ませる未解決問題トップ5。
+  duration_sec: 2.5
+  clip: stock/math-unsolved-problems/title/v_00_pexels_5721860.mp4
+entries:
+- rank: 5
+  ja_name: コラッツ予想
+  en_name: ''
+  caption: どんな数も1に落ちる？
+  narration: 第5位、コラッツ予想。偶数は半分、奇数は3倍して1を足す操作を繰り返すと、どんな数も必ず1になるはずですが、まだ誰も証明できていません。
+  duration_sec: 5.5
+  clip: stock/math-unsolved-problems/rank5__q0/v_envato_450236ff.mp4
+  clips:
+  - stock/math-unsolved-problems/rank5__q0/v_envato_450236ff.mp4
+  - stock/math-unsolved-problems/rank5__q1/v_envato_4d5278ff.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: ゴールドバッハ予想
+  en_name: ''
+  caption: 偶数は素数の和？
+  narration: 第4位、ゴールドバッハ予想。4以上のすべての偶数は二つの素数の和で表せる、という予想で、無数の例で確かめられても完全な証明はまだありません。
+  duration_sec: 5.5
+  clip: stock/math-unsolved-problems/rank4__q0/v_00_pexels_34320594.mp4
+  clips:
+  - stock/math-unsolved-problems/rank4__q0/v_00_pexels_34320594.mp4
+  - stock/math-unsolved-problems/rank4__q1/v_00_pexels_11206661.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: rising sparkle
+- rank: 3
+  ja_name: 双子素数予想
+  en_name: ''
+  caption: 隣り合う素数は無限？
+  narration: 第3位、双子素数予想。3と5、11と13のように差が2の素数の組が、無限に存在するのかどうか、いまだに分かっていません。
+  duration_sec: 5.5
+  clip: stock/math-unsolved-problems/rank3__q0/v_envato_e1b07362.mp4
+  clips:
+  - stock/math-unsolved-problems/rank3__q0/v_envato_e1b07362.mp4
+  - stock/math-unsolved-problems/rank3__q1/v_envato_e1b07362.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: electronic shimmer
+- rank: 2
+  ja_name: P対NP問題
+  en_name: ''
+  caption: 賞金100万ドルの難問
+  narration: 第2位、ピー対エヌピー問題。答えの確認は簡単なのに発見は本当に難しいのか、その差を問う難問で、解けば賞金百万ドルがもらえます。
+  duration_sec: 5.5
+  clip: stock/math-unsolved-problems/rank2_p-np_q0/v_envato_20909672.mp4
+  clips:
+  - stock/math-unsolved-problems/rank2_p-np_q0/v_envato_20909672.mp4
+  - stock/math-unsolved-problems/rank2_p-np_q1/v_00_pexels_6266286.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: bright bell
+- rank: 1
+  ja_name: リーマン予想
+  en_name: ''
+  caption: 素数の最大の謎
+  narration: そして第1位、リーマン予想。素数の並び方を支配するゼータ関数の零点が、すべて一直線上に並ぶという予想で、百六十年以上も解かれていない数学最大の謎です。
+  duration_sec: 5.5
+  clip: stock/math-unsolved-problems/rank1__q0/v_00_pexels_29298412.mp4
+  clips:
+  - stock/math-unsolved-problems/rank1__q0/v_00_pexels_29298412.mp4
+  - stock/math-unsolved-problems/rank1__q1/v_00_pexels_30163656.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 天才数学者たちが何十年も挑み、いまだ誰も解けない問題があります。賞金がかかった超難問まで、一気に見ていきましょう。
+  duration_sec: 4.0
+  clips:
+  - stock/math-unsolved-problems/hook_q0/v_00_pexels_35297743.mp4
+  - stock/math-unsolved-problems/hook_q1/v_00_pexels_5923592.mp4
+  - stock/math-unsolved-problems/hook_q2/v_00_pexels_4121861.mp4

@@ -1,0 +1,84 @@
+id: jp-japan-tech-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の語り口で、驚きと感心を込めて、テンポよく読み上げる。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/japan_praise/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.45
+title:
+  text: 外国人が驚く日本の技術 TOP5
+  subtitle: ''
+  narration: 外国人が驚く日本の技術、トップ5。
+  duration_sec: 2.5
+  clip: stock/jp-japan-tech-top5/title/v_envato_1ed2314e.mp4
+entries:
+- rank: 5
+  ja_name: 全自動タクシードア
+  en_name: ''
+  caption: 運転手がボタンで自動開閉
+  narration: 第5位、自動で開くタクシーのドア。運転手がボタンで開け閉めする仕組みで、海外から来た人がまず驚く技術です。
+  duration_sec: 5.5
+  clip: stock/jp-japan-tech-top5/rank5__q0/v_envato_2faef574.mp4
+  clips:
+  - stock/jp-japan-tech-top5/rank5__q0/v_envato_2faef574.mp4
+  - stock/jp-japan-tech-top5/rank5__q1/v_envato_f2bc970d.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime, car door open
+- rank: 4
+  ja_name: 多機能トイレ
+  en_name: ''
+  caption: 温水・暖房・自動洗浄
+  narration: 第4位、ハイテクトイレ。温水洗浄、便座暖房、自動開閉まで、外国人が一番持ち帰りたがる日本の技術です。
+  duration_sec: 5.5
+  clip: stock/jp-japan-tech-top5/rank4__q0/v_envato_47c7f1a4.mp4
+  clips:
+  - stock/jp-japan-tech-top5/rank4__q0/v_envato_47c7f1a4.mp4
+  - stock/jp-japan-tech-top5/rank4__q1/v_envato_cac736a0.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: gentle electronic beep
+- rank: 3
+  ja_name: 温かい飲み物の自販機
+  en_name: ''
+  caption: 24時間どこでもホット
+  narration: 第3位、ホットもコールドも出る自販機。冬は温かい缶コーヒー、夏は冷えた飲み物が、街のどこでも24時間買えます。
+  duration_sec: 5.5
+  clip: stock/jp-japan-tech-top5/rank3__q0/v_envato_37d512a0.mp4
+  clips:
+  - stock/jp-japan-tech-top5/rank3__q0/v_envato_37d512a0.mp4
+  - stock/jp-japan-tech-top5/rank3__q1/v_envato_6bd45a7c.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: vending machine button beep, coin drop
+- rank: 2
+  ja_name: 地震に耐える建築
+  en_name: ''
+  caption: 高層ビルが揺れて守る
+  narration: 第2位、地震に耐える建築技術。免震構造で高層ビルがしなやかに揺れ、世界有数の地震大国を支えています。
+  duration_sec: 5.5
+  clip: stock/jp-japan-tech-top5/rank2__q0/v_envato_b5d24f13.mp4
+  clips:
+  - stock/jp-japan-tech-top5/rank2__q0/v_envato_b5d24f13.mp4
+  - stock/jp-japan-tech-top5/rank2__q1/v_envato_d3727ff3.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: low rumble, structural creak
+- rank: 1
+  ja_name: 新幹線
+  en_name: ''
+  caption: 平均遅延わずか1分未満
+  narration: そして第1位、新幹線。半世紀以上、死亡事故ゼロを続け、平均遅延は1分未満。世界が手本にする日本の誇りです。
+  duration_sec: 5.5
+  clip: stock/jp-japan-tech-top5/rank1__q0/v_envato_ca6e8947.mp4
+  clips:
+  - stock/jp-japan-tech-top5/rank1__q0/v_envato_ca6e8947.mp4
+  - stock/jp-japan-tech-top5/rank1__q1/v_envato_5a5c2578.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime, train whoosh
+hook:
+  narration: 世界が「どうやって作ったんだ」と驚く日本の技術。実は私たちが毎日当たり前に使っているものばかりです。
+  duration_sec: 4.0
+  clips:
+  - stock/jp-japan-tech-top5/hook_q0/v_envato_1ed2314e.mp4
+  - stock/jp-japan-tech-top5/hook_q1/v_envato_8b387d26.mp4
+  - stock/jp-japan-tech-top5/hook_q2/v_envato_4553f600.mp4

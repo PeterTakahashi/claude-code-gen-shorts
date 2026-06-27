@@ -1,0 +1,64 @@
+id: astro-farthest-objects-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 観測史上最も遠い天体 TOP5
+  subtitle: ""
+  narration: 見ているのは大昔の姿、観測史上最も遠い天体トップ5。
+  duration_sec: 2.5
+  stock_query: deep space distant galaxies telescope view
+hook:
+  narration: 遠くを見ることは、過去を見ること。今、私たちが見られる宇宙の果てを旅しましょう。
+  stock_queries:
+    - hubble deep field distant galaxies
+    - james webb telescope deep space image
+    - light traveling through deep space stars
+entries:
+  - rank: 5
+    ja_name: アンドロメダ銀河
+    caption: 約250万光年先
+    narration: 第5位、アンドロメダ銀河。約250万光年先、肉眼で見える最も遠い天体の一つで、見えるのは250万年前の姿です。
+    stock_queries:
+      - andromeda galaxy spiral stars space
+      - distant spiral galaxy deep space
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: クエーサー 3C 273
+    caption: 約24億光年先
+    narration: 第4位、クエーサー3C273。約24億光年先で輝く、超巨大ブラックホールが放つ、宇宙で最も明るい灯台です。
+    stock_queries:
+      - quasar bright jet black hole space
+      - distant glowing quasar deep space
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: 超遠方の銀河団
+    caption: 約100億光年先
+    narration: 第3位、約100億光年先の銀河団。宇宙がまだ若かった頃に放たれた光が、今ようやく地球に届いています。
+    stock_queries:
+      - distant galaxy cluster deep space
+      - faint red galaxies deep field telescope
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: 銀河 JADES-GS-z13-0
+    caption: 約134億年前の光
+    narration: 第2位、ジェイムズ・ウェッブが捉えた初期銀河。およそ134億年前、宇宙誕生の直後に輝いた光です。
+    stock_queries:
+      - james webb early galaxy red dot deep space
+      - earliest galaxies infrared telescope image
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: 宇宙マイクロ波背景放射
+    caption: 約138億年前の光
+    narration: そして第1位、宇宙マイクロ波背景放射。約138億年前、宇宙が初めて透明になった瞬間の、最古の光です。
+    stock_queries:
+      - cosmic microwave background map universe
+      - big bang afterglow cosmic radiation visualization
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '観測史上最も遠い天体 TOP5、1位は138億年前の光 #Shorts'
+  description: |
+    遠くを見ることは、過去を見ること。観測史上最も遠い天体をランキングで解説。
+    アンドロメダ銀河から、宇宙誕生直後の最古の光、宇宙マイクロ波背景放射まで。
+    今見ている光は、すべて遠い過去からの便りです。
+    #Shorts #宇宙 #銀河 #ビッグバン #JWST
+  hook_caption: 1位は138億年前の最古の光

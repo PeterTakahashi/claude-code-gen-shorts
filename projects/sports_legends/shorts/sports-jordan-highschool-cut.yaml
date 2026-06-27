@@ -1,0 +1,90 @@
+id: sports-jordan-highschool-cut
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 1978 American high-school gym
+      bulletin board in North Carolina, a young African-American teenage boy around 15
+      with short hair and a school t-shirt, his eyes scanning the printed varsity roster
+      taped to a wooden board, his face frozen in shock as he realizes his name is not on
+      the list, the visual of "the day he was cut from the high-school varsity team".
+      Mid-shot. Same face throughout.
+  - id: p2
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a quiet 1978 North Carolina
+      suburban bedroom at dusk, the same teenage boy sitting alone on the edge of his bed,
+      a basketball at his feet, tears in his eyes, dim orange sunset light through the
+      window, the visual of "he went home and cried in his bedroom".
+  - id: p3
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 5am empty American high-school
+      gym, the same teenager doing solo basketball drills in the dawn light, sweat dripping,
+      empty bleachers, the visual of "from that day, he was the first one in the gym every
+      morning".
+  - id: p4
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 1981 North Carolina high-school
+      basketball game in full swing, the same teenager now 17, leaping for a dunk in a
+      blue-and-white school jersey, several confused defenders below, the visual of "by
+      his senior year, he averaged a triple-double".
+  - id: p5
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 1982 North Carolina college
+      basketball arena, the same player now 19, in light-blue North Carolina uniform,
+      shooting the championship-winning jump shot, the scoreboard behind reading "NCAA
+      FINAL — 63-62" in plain English, the visual of "as a freshman, his shot won the
+      national championship".
+  - id: p6
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a 1988 NBA arena in Chicago, the
+      same player now in his mid-20s in a black-and-red Bulls jersey "23" on his back, mid-
+      air for an iconic dunk from the free-throw line, the visual of "the boy who got cut
+      became the greatest player who ever lived".
+  - id: p7
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of the same player older, now in his
+      30s with a black-and-red Bulls jersey holding up the 6th Larry O'Brien NBA trophy,
+      his coach beside him, confetti falling, the visual of "six rings, six finals MVPs,
+      never lost a final".
+  - id: p8
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a present-day cinematic portrait
+      of the same legend now in his 60s, calm steady smile in a dark suit, holding a young
+      teenage boy's high-school jersey thoughtfully, a soft floating tagline "I FAILED
+      OVER AND OVER. THAT IS WHY I SUCCEED." in plain English, the visual of "the cut
+      that built the GOAT".
+
+ja:
+  title: '高校の代表選考に落ちた少年、マイケル・ジョーダン #Shorts'
+  description: |
+    1978年、15歳のマイケル・ジョーダンは高校バスケ部の代表チーム選考に落ちた。家に帰って泣いた彼は、その日から毎朝5時に体育館で1人で練習した。後にNBA優勝6回、MVP6回、決勝で一度も負けなかった「史上最高の選手」の起点を30秒で。
+
+    #Shorts #スポーツレジェンド #マイケルジョーダン #バスケ
+  hook_caption: 高校代表に落ちた少年が史上最高に
+  series_brand: 高校代表を落ちたジョーダン
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: 史上最高のバスケットボール選手と言われる男は、高校2年で代表チームの選考に、落ちていました。
+      caption: 高校2年で代表チーム選考に落選
+    - panel: p2
+      text: 1978年、15歳のマイケル・ジョーダンは、貼り出された代表名簿に自分の名前がないのを見て、家に帰って一人で泣きました。
+      caption: 1978年、15歳で家に帰って泣く
+    - panel: p3
+      text: 翌朝から、彼は毎朝5時に体育館の鍵を借りて、1人で練習を始めます。「もう一度、絶対に落ちないようにする」。
+      caption: 翌朝から毎朝5時に1人練習を開始
+    - panel: p4
+      text: 2年後、シニアシーズンに彼はトリプルダブルを記録する怪物選手になり、ノースカロライナ大学からスカラシップを受け取ります。
+      caption: シニアでトリプルダブル、奨学金を獲得
+    - panel: p5
+      text: 1982年、19歳の彼が大学1年で打った決勝シュートは、ノースカロライナ大に全米王座をもたらしました。
+      caption: 大学1年で決勝シュート、全米王者に
+    - panel: p6
+      text: その後NBAに進み、シカゴ・ブルズの背番号23として、彼は世界中の常識を書き換えていきます。
+      caption: NBAで背番号23、世界の常識を書き換える
+    - panel: p7
+      text: NBA優勝6回、決勝MVP6回。決勝の舞台で、彼は一度も負けませんでした。
+      caption: 優勝6回・決勝MVP6回・決勝負けなし
+    - panel: p8
+      text: 「俺は何度も失敗した。だから成功できた」。15歳で泣いた少年は、こう語り続ける男になっていたのです。
+      caption: 「何度も失敗したから成功した」

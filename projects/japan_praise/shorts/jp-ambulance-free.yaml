@@ -1,0 +1,92 @@
+id: jp-ambulance-free
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a sunlit Tokyo street in daytime,
+      a Western tourist in his 30s in casual clothes clutching his sprained ankle on the
+      pavement, a passerby Japanese woman in office wear pulling out her phone to dial "119",
+      a red and white Japanese ambulance approaching in the background, the visual of
+      "in Japan, the ambulance comes for free". Mid-shot.
+  - id: p2
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of the inside of a clean modern
+      Japanese ambulance, two professional paramedics in navy uniforms calmly setting an
+      IV drip and checking vitals on the same Western tourist on a stretcher, a small
+      Japanese flag patch on the paramedic's sleeve, soft blue interior light, the visual
+      of "two paramedics, full medical care, zero bill".
+  - id: p3
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of an American hospital corridor at
+      night, a different American patient holding a paper invoice reading "AMBULANCE BILL —
+      $3,000" in large plain English numbers, shocked face, fluorescent overhead light,
+      the visual of "in the United States, the average ambulance bill is around three
+      thousand dollars".
+  - id: p4
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a bright modern Japanese hospital
+      reception desk, the SAME Western tourist now bandaged at the foot, sliding a small
+      Japanese national health insurance card across the counter to a smiling female
+      receptionist, a small sign reading "30% PATIENT SHARE" in plain English on the wall,
+      the visual of "everyone in Japan has insurance, by law". Mid-shot.
+  - id: p5
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a close-up of a small printed
+      Japanese hospital receipt held in the tourist's hand, the total clearly readable as
+      "¥3,200" in plain large numbers, the tourist's stunned wide-eyed face slightly
+      blurred behind it, the visual of "the bill came out to under thirty US dollars". Close-up.
+  - id: p6
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a clean modern Japanese public
+      hospital ward, soft white walls, the same Western tourist now resting in a clean
+      hospital bed with a friendly female Japanese nurse adjusting his blanket, a small
+      window showing late-afternoon Tokyo light, the visual of "even a one-week hospital
+      stay is capped at about eighty thousand yen a month". Mid-shot.
+  - id: p7
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of the same Western tourist sitting
+      outside the hospital later, video-calling a family member on his phone, mouth open
+      in disbelief saying "It cost almost nothing", a glowing speech-bubble-free thought
+      balloon icon hovering, soft early evening Tokyo street, the visual of "the moment a
+      foreigner realizes the bill is real".
+  - id: p8
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of an evening Tokyo cityscape with a
+      Japanese ambulance crossing a quiet bridge, soft warm sunset light, a quiet small
+      tagline graphic floating over the sky: "FREE AMBULANCE — 30% MAX CO-PAY", the visual
+      of "the silent social contract that protects everyone in Japan". Wide cinematic shot.
+
+ja:
+  title: '日本では救急車が無料、入院しても上限8万円 #Shorts'
+  description: |
+    日本では救急車は税金で無料、健康保険が義務化されているので病院は3割負担、しかも月8万円の自己負担上限がある。アメリカで救急車が約45万円かかるのと真逆。海外の観光客が驚く社会の仕組みを30秒で。
+
+    #Shorts #日本礼賛 #日本の医療 #救急車 #国民皆保険
+  hook_caption: 日本では救急車は無料
+  series_brand: 日本の医療は世界と比べて
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: 日本では、救急車を呼んでも、医療費が請求されません。海外の人が日本で骨折して、最初に驚くのがこれです。
+      caption: 日本では救急車は無料
+    - panel: p2
+      text: 経験豊富な救命士が2人、点滴も応急処置も全部やってくれて、請求はゼロ。すべて、税金で運用されているからです。
+      caption: 救命士2人つきで請求はゼロ
+    - panel: p3
+      text: 一方アメリカでは、救急車の平均料金は約3000ドル。日本円にして、45万円ほどかかります。
+      caption: アメリカは救急車だけで約45万円
+    - panel: p4
+      text: 日本では1961年から、すべての国民が公的健康保険に加入することが、法律で義務化されています。
+      caption: 1961年から国民全員が保険加入義務
+    - panel: p5
+      text: その仕組みのおかげで、観光客が日本の病院で診察を受けても、自由診療枠でも数千円台で済むケースが多いのです。
+      caption: 観光客でも数千円台のケース多数
+    - panel: p6
+      text: さらに日本人は、月の自己負担額が約8万円を超えた分は、後から戻ってきます。高額療養費制度といいます。
+      caption: 月8万円超過分は戻る高額療養費制度
+    - panel: p7
+      text: 「これで本当に終わり？」観光客が請求書を二度見するシーンが、日本中の病院で毎日起きています。
+      caption: 観光客が請求書を二度見する日常
+    - panel: p8
+      text: 救急車無料、保険加入義務、自己負担上限あり。誰一人医療費で破産させない、日本の静かな社会契約の話でした。
+      caption: 誰一人医療費破産させない社会契約

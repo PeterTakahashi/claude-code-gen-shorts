@@ -1,0 +1,84 @@
+id: animals-longest-living-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の語り口で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/animals/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.45
+title:
+  text: 最も長生きする動物 TOP5
+  subtitle: ''
+  narration: 人間よりはるかに長く生きる、長寿の動物トップ5。
+  duration_sec: 2.5
+  clip: stock/animals-longest-living-top5/title/v_envato_d7677cc5.mp4
+entries:
+- rank: 5
+  ja_name: ホッキョククジラ
+  en_name: ''
+  caption: 哺乳類最長、約200年
+  narration: 第5位、ホッキョククジラ。哺乳類で最も長生きし、その寿命は約200年に達するとされています。
+  duration_sec: 5.5
+  clip: stock/animals-longest-living-top5/rank5__q0/v_envato_6fd13329.mp4
+  clips:
+  - stock/animals-longest-living-top5/rank5__q0/v_envato_6fd13329.mp4
+  - stock/animals-longest-living-top5/rank5__q1/v_envato_8dc79cfa.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: deep whale call, low rumble of arctic water
+- rank: 4
+  ja_name: ニシオンデンザメ
+  en_name: ''
+  caption: 脊椎動物で最長寿
+  narration: 第4位、ニシオンデンザメ。深海をゆっくり泳ぐこのサメは、推定でおよそ400年も生きる、脊椎動物で最も長寿な生き物です。
+  duration_sec: 5.5
+  clip: stock/animals-longest-living-top5/rank4__q0/v_envato_648ba395.mp4
+  clips:
+  - stock/animals-longest-living-top5/rank4__q0/v_envato_648ba395.mp4
+  - stock/animals-longest-living-top5/rank4__q1/v_envato_08739d06.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: deep underwater drone, slow ominous swell
+- rank: 3
+  ja_name: アイスランドガイ
+  en_name: ''
+  caption: 殻に刻まれた約500年
+  narration: 第3位、アイスランドガイ。北の海に暮らす二枚貝で、見つかった個体の中には約500年も生きたものが確認されています。
+  duration_sec: 5.5
+  clip: stock/animals-longest-living-top5/rank3__q0/v_envato_4877e469.mp4
+  clips:
+  - stock/animals-longest-living-top5/rank3__q0/v_envato_4877e469.mp4
+  - stock/animals-longest-living-top5/rank3__q1/v_envato_5c328221.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: gentle underwater bubbles, soft current
+- rank: 2
+  ja_name: ガラスカイメン
+  en_name: ''
+  caption: 推定で数千年
+  narration: 第2位、ガラスカイメン。深海の冷たい海でほとんど動かずに暮らし、その寿命は推定で数千年に及ぶと考えられています。
+  duration_sec: 5.5
+  clip: stock/animals-longest-living-top5/rank2__q0/v_envato_8ad05e9b.mp4
+  clips:
+  - stock/animals-longest-living-top5/rank2__q0/v_envato_8ad05e9b.mp4
+  - stock/animals-longest-living-top5/rank2__q1/v_envato_5af8456c.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: eerie deep sea ambience, faint shimmering tone
+- rank: 1
+  ja_name: ベニクラゲ
+  en_name: ''
+  caption: 若返って事実上"不老不死"
+  narration: そして第1位、ベニクラゲ。弱ると体を子どもの姿に若返らせることができ、事実上、不老不死とも呼ばれる驚きの生き物です。
+  duration_sec: 5.5
+  clip: stock/animals-longest-living-top5/rank1__q0/v_envato_becfd65b.mp4
+  clips:
+  - stock/animals-longest-living-top5/rank1__q0/v_envato_becfd65b.mp4
+  - stock/animals-longest-living-top5/rank1__q1/v_envato_62141ef1.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: magical shimmering chime, soft ethereal swell
+hook:
+  narration: 寿命200年なんて、序の口です。中には事実上、死なない生き物まで存在します。
+  duration_sec: 4.0
+  clips:
+  - stock/animals-longest-living-top5/hook_q0/v_envato_9536af5f.mp4
+  - stock/animals-longest-living-top5/hook_q1/v_envato_08739d06.mp4
+  - stock/animals-longest-living-top5/hook_q2/v_envato_87b14899.mp4

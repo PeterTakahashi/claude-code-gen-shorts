@@ -1,0 +1,62 @@
+id: money-dca
+composition: concept-explainer
+voice_speed: 1.35
+accent: '#2dd4bf'
+background: stock market chart up and down volatility dark background
+scenes:
+- kind: title
+  title: ドルコスト平均法
+  subtitle: タイミングを当てなくていい投資法
+  lottie: lottie/concept.json
+  narration: 買い時を当てられなくても大丈夫。ドルコスト平均法を30秒で解説します。
+  caption: タイミングを当てなくていい
+  icons:
+  - lucide:calendar
+  - lucide:repeat
+  - lucide:trending-up
+  - lucide:coins
+  - lucide:scale
+  bg_queries:
+  - calendar monthly schedule pages dark
+  - stock chart volatility up down dark
+  - coins dropping into jar dark
+- kind: diagram
+  header: 毎月一定額で買う
+  bg_query: calendar dates monthly schedule dark
+  nodes:
+  - icon: lucide:banknote
+    label: 毎月1万円
+  - icon: lucide:calendar
+    label: 高い月は少なく
+  - icon: lucide:line-chart
+    label: 平均単価が下がる
+  narration: 毎月同じ1万円分を買うと、高い月は少なく、安い月は多く買えて、平均取得単価が自然と下がります。
+  caption: 安い月に多く買える
+  layout: horizontal
+- kind: points
+  header: 3つのメリット
+  bg_query: business person planning finance desk dark
+  items:
+  - icon: lucide:brain
+    text: 感情に左右されない
+  - icon: lucide:shield
+    text: 高値づかみを防ぐ
+  - icon: lucide:repeat
+    text: 初心者でも続く
+  narration: メリットは三つ。感情に左右されず、高値づかみを防ぎ、自動で続くので初心者向きです。
+  caption: 感情を排除・高値づかみ防止
+- kind: formula
+  header: 平均単価のしくみ
+  bg_query: calculator percentage finance dark
+  latex: \text{平均取得単価} = \frac{\text{投資総額}}{\text{総口数}}
+  note: 定額購入では平均単価が調和平均になり、単純平均より低く抑えられる
+  narration: 定額で買うと平均単価は調和平均になり、単純な平均より低く抑えられるのがポイントです。
+  caption: 平均単価は調和平均に
+ja:
+  title: 'ドルコスト平均法とは？タイミングを当てない投資 #Shorts'
+  description: 'ドルコスト平均法の解説。毎月一定額で買うことで平均取得単価を平準化し、感情に左右されずに投資を続けられます。
+
+    #Shorts #お金 #投資 #積立
+
+    '
+  hook_caption: タイミングを当てなくていい

@@ -1,0 +1,70 @@
+id: health-aging-foods
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 老化を早める食べ物 TOP5
+  subtitle: ""
+  narration: 体を内側から焦がす、老化を早める食べ物トップ5。
+  duration_sec: 2.5
+  stock_query: older woman face skin wrinkles close up
+hook:
+  narration: 同じ年齢なのに、見た目が10歳も違う人がいますよね。その差の正体が、体の中で進む糖化、いわゆる体のコゲです。肌も血管も、内側から一気に老けさせます。
+  stock_queries:
+    - aging skin wrinkles macro close up
+    - two women different ages faces comparison
+    - sugar caramelizing burning in pan
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 菓子パン・甘い朝食パン
+    caption: 血糖スパイク＋糖化のダブルパンチ
+    narration: 第5位、菓子パンや甘い朝食パン。精製された小麦と砂糖で血糖値が急上昇し、糖化が一気に進む、老化を早める朝の定番です。
+    stock_queries:
+      - sweet pastry bread sugar glaze
+      - croissant danish pastry close up
+      - person eating sweet bread breakfast
+    sfx_prompt: soft crinkle warning chime
+  - rank: 4
+    ja_name: 加糖飲料・清涼飲料
+    caption: 液体の糖は最速で吸収される
+    narration: 第4位、ジュースや清涼飲料などの加糖飲料。液体の糖は吸収が最も速く、糖化を強力に進めます。砂糖入りのコーヒーや甘いお茶も同じです。
+    stock_queries:
+      - soda pouring into glass sugary drink
+      - colorful soft drink bottles sugar
+      - person drinking soda close up
+    sfx_prompt: fizzy pour warning tone
+  - rank: 3
+    ja_name: ベーコン・ソーセージ
+    caption: 高温調理で老化物質AGEsが激増
+    narration: 第3位、ベーコンやソーセージなどの加工肉。高温で焼くほど、老化を進める終末糖化産物、AGEsが大量に発生します。
+    stock_queries:
+      - bacon frying pan sizzling close up
+      - sausages grilling barbecue flames
+      - processed ham meat slices close up
+    sfx_prompt: sizzling alert tone
+  - rank: 2
+    ja_name: ポテトチップス・揚げ菓子
+    caption: 高温×でんぷんでAGEs最凶クラス
+    narration: 第2位、ポテトチップスや揚げ菓子。でんぷんを高温で揚げる組み合わせは、AGEsが最も多く生まれる食品のひとつです。
+    stock_queries:
+      - potato chips snack pile close up
+      - fried snacks junk food assortment
+      - person eating potato chips hand
+    sfx_prompt: crunch ominous chime
+  - rank: 1
+    ja_name: 唐揚げ・フライドポテト
+    caption: こんがり＝老化物質のかたまり
+    narration: そして第1位、唐揚げやフライドポテトなどの高温の揚げ物。あのこんがりした焦げ色こそ、AGEsのかたまり。食べる頻度を減らすだけで、老化のスピードは確実に変わります。
+    stock_queries:
+      - deep fried chicken frying oil bubbling
+      - french fries frying golden oil
+      - crispy fried food close up steam
+    sfx_prompt: dramatic finale ominous alarm
+ja:
+  title: '老化を早める食べ物 TOP5、1位は高温の揚げ物 #Shorts'
+  description: |
+    体を内側から焦がす「糖化」で老化を早める食べ物 TOP5。
+    1位は唐揚げ・フライドポテト、こんがり＝老化物質AGEsのかたまり。
+    肌も血管も若く保つために減らしたい食品を30秒で。
+    #Shorts #健康 #老化 #糖化 #アンチエイジング
+  hook_caption: 1位は高温の揚げ物

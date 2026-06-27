@@ -1,0 +1,84 @@
+id: animals-deepsea-weird-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の語り口で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/animals/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.45
+title:
+  text: 深海の奇妙な生き物 TOP5
+  subtitle: ''
+  narration: 暗闇の深海に潜む、奇妙すぎる生き物トップ5。
+  duration_sec: 2.5
+  clip: stock/animals-deepsea-weird-top5/rank5__q0/v_envato_73a7a761.mp4
+entries:
+- rank: 5
+  ja_name: メンダコ
+  en_name: ''
+  caption: 耳のようなヒレで漂う
+  narration: 第5位、メンダコ。頭の左右にある耳のようなヒレをパタパタ動かし、深海をゆっくり漂うタコの仲間です。
+  duration_sec: 5.5
+  clip: stock/animals-deepsea-weird-top5/rank5__q0/v_envato_73a7a761.mp4
+  clips:
+  - stock/animals-deepsea-weird-top5/rank5__q0/v_envato_73a7a761.mp4
+  - stock/animals-deepsea-weird-top5/rank5__q1/v_envato_ba4a2413.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft underwater bubbles, gentle deep ambience
+- rank: 4
+  ja_name: ダイオウグソクムシ
+  en_name: ''
+  caption: 数年間絶食できる大型甲殻類
+  narration: 第4位、ダイオウグソクムシ。ダンゴムシを巨大化したような姿で、なんと数年間も食べずに生きられることが知られています。
+  duration_sec: 5.5
+  clip: stock/animals-deepsea-weird-top5/rank4__q0/v_envato_a22220a2.mp4
+  clips:
+  - stock/animals-deepsea-weird-top5/rank4__q0/v_envato_a22220a2.mp4
+  - stock/animals-deepsea-weird-top5/rank4__q1/v_envato_e6536376.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: eerie deep sea drone, faint clicking
+- rank: 3
+  ja_name: デメニギス
+  en_name: ''
+  caption: 頭が透明で目が透ける
+  narration: 第3位、デメニギス。頭がドーム状に透明で、その内側にある筒のような目で上方の獲物を見つけます。
+  duration_sec: 5.5
+  clip: stock/animals-deepsea-weird-top5/rank3__q0/v_envato_5f55c2c0.mp4
+  clips:
+  - stock/animals-deepsea-weird-top5/rank3__q0/v_envato_5f55c2c0.mp4
+  - stock/animals-deepsea-weird-top5/rank3__q1/v_envato_687884e8.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: mysterious shimmering tone, deep water hush
+- rank: 2
+  ja_name: チョウチンアンコウ
+  en_name: ''
+  caption: 光るルアーで獲物を誘う
+  narration: 第2位、チョウチンアンコウ。頭から伸びた発光する突起を提灯のように光らせ、暗闇の中で獲物をおびき寄せます。
+  duration_sec: 5.5
+  clip: stock/animals-deepsea-weird-top5/rank2__q0/v_envato_4b9b1405.mp4
+  clips:
+  - stock/animals-deepsea-weird-top5/rank2__q0/v_envato_4b9b1405.mp4
+  - stock/animals-deepsea-weird-top5/rank2__q1/v_envato_ae2c5a59.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: ominous deep tone, faint glowing hum
+- rank: 1
+  ja_name: ダイオウイカ
+  en_name: ''
+  caption: 目の大きさは世界最大級
+  narration: そして第1位、ダイオウイカ。全長は10メートルを超え、その目玉はサッカーボールほどもある、動物界で最大級の大きさです。
+  duration_sec: 5.5
+  clip: stock/animals-deepsea-weird-top5/rank1__q0/v_envato_f7dc0f4c.mp4
+  clips:
+  - stock/animals-deepsea-weird-top5/rank1__q0/v_envato_f7dc0f4c.mp4
+  - stock/animals-deepsea-weird-top5/rank1__q1/v_envato_369f3124.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic deep sea rumble, suspenseful swell
+hook:
+  narration: 太陽の光が届かない深海には、想像を超える姿の生き物がいます。最後の主は、目玉の大きさだけで人間サイズ。
+  duration_sec: 4.0
+  clips:
+  - stock/animals-deepsea-weird-top5/hook_q0/v_envato_44155c9e.mp4
+  - stock/animals-deepsea-weird-top5/hook_q1/v_envato_d7638ca8.mp4
+  - stock/animals-deepsea-weird-top5/hook_q2/v_envato_2134018a.mp4

@@ -68,3 +68,26 @@ db/redash_data/
 # ---- yt-pw browser profile (logged-in cookies) ----
 yt-pw-profile/
 news-pw-profile/
+
+# --- Remotion generated / large assets (regenerable; never commit) ---
+remotion/public/stock/
+remotion/public/audio/
+remotion/public/data/
+remotion/public/images/
+remotion/public/video/
+remotion/public/**/.sfx_cache/
+remotion/out/
+remotion/.cache/
+remotion/build/
+# Keep committed: remotion/src, remotion/package*.json, remotion/tsconfig*,
+# remotion/public/{bgm,sfx,lottie} (small assets the compositions reference)
+
+# Daily automation runtime state
+daily/state/
+
+# HeyGen anchor reference drafts (incl. personal reference photos) — do not commit
+remotion/anchor_drafts/
+
+# Keep the small SFX assets the ConceptExplainer composition references (override *.wav)
+!remotion/public/sfx/whoosh.wav
+!remotion/public/sfx/pop.wav

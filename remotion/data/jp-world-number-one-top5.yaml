@@ -1,0 +1,84 @@
+id: jp-world-number-one-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の語り口で、驚きと感心を込めて、テンポよく読み上げる。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/japan_praise/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.45
+title:
+  text: 日本が世界一のもの TOP5
+  subtitle: ''
+  narration: 日本が世界一のもの、トップ5。
+  duration_sec: 2.5
+  clip: stock/jp-world-number-one-top5/title/v_envato_343d8249.mp4
+entries:
+- rank: 5
+  ja_name: 自販機の数
+  en_name: ''
+  caption: 街中どこでも買える国
+  narration: 第5位、自動販売機の普及率。人口あたりの設置数は世界トップクラスで、街のどこでも飲み物が買えます。
+  duration_sec: 5.5
+  clip: stock/jp-world-number-one-top5/rank5__q0/v_envato_37d512a0.mp4
+  clips:
+  - stock/jp-world-number-one-top5/rank5__q0/v_envato_37d512a0.mp4
+  - stock/jp-world-number-one-top5/rank5__q1/v_envato_c135694d.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: vending machine button beep
+- rank: 4
+  ja_name: 老舗企業の数
+  en_name: ''
+  caption: 創業100年超が世界最多
+  narration: 第4位、長寿企業の数。創業100年を超える会社は世界で最も多く、日本の信頼とものづくりの証です。
+  duration_sec: 5.5
+  clip: stock/jp-world-number-one-top5/rank4__q0/v_envato_e4ba54c7.mp4
+  clips:
+  - stock/jp-world-number-one-top5/rank4__q0/v_envato_e4ba54c7.mp4
+  - stock/jp-world-number-one-top5/rank4__q1/v_envato_4ca74b06.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime, wooden knock
+- rank: 3
+  ja_name: 治安の良さ
+  en_name: ''
+  caption: 落とし物が戻る国
+  narration: 第3位、治安の良さ。落とした財布が戻ってくる確率の高さは、世界が驚く日本人の道徳観の高さです。
+  duration_sec: 5.5
+  clip: stock/jp-world-number-one-top5/rank3__q0/v_envato_c764ede1.mp4
+  clips:
+  - stock/jp-world-number-one-top5/rank3__q0/v_envato_c764ede1.mp4
+  - stock/jp-world-number-one-top5/rank3__q1/v_envato_0a376391.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: gentle chime ambient
+- rank: 2
+  ja_name: 鉄道の正確さ
+  en_name: ''
+  caption: 平均遅延わずか数十秒
+  narration: 第2位、鉄道の正確さ。新幹線の年間平均遅延はわずか1分未満、世界の交通史でも群を抜く正確さです。
+  duration_sec: 5.5
+  clip: stock/jp-world-number-one-top5/rank2__q0/v_envato_af4a47cc.mp4
+  clips:
+  - stock/jp-world-number-one-top5/rank2__q0/v_envato_af4a47cc.mp4
+  - stock/jp-world-number-one-top5/rank2__q1/v_envato_3add9e1f.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: train whistle, station ambient
+- rank: 1
+  ja_name: 平均寿命
+  en_name: ''
+  caption: 世界トップクラスの長寿国
+  narration: そして第1位、平均寿命。日本は世界でも有数の長寿国で、健康的な食事と医療が世界中から注目されています。
+  duration_sec: 5.5
+  clip: stock/jp-world-number-one-top5/rank1__q0/v_envato_03cc4253.mp4
+  clips:
+  - stock/jp-world-number-one-top5/rank1__q0/v_envato_03cc4253.mp4
+  - stock/jp-world-number-one-top5/rank1__q1/v_envato_01df94eb.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime, uplifting
+hook:
+  narration: 日本が実は世界一なもの、いくつ知っていますか。意外と知らない、世界に誇る日本のトップ5です。
+  duration_sec: 4.0
+  clips:
+  - stock/jp-world-number-one-top5/hook_q0/v_envato_783669d1.mp4
+  - stock/jp-world-number-one-top5/hook_q1/v_envato_8cb181c5.mp4
+  - stock/jp-world-number-one-top5/hook_q2/v_envato_fcedc584.mp4

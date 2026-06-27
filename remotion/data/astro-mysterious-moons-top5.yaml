@@ -1,0 +1,84 @@
+id: astro-mysterious-moons-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/astronomy/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 太陽系で最も謎めいた衛星 TOP5
+  subtitle: ''
+  narration: 生命がいるかもしれない、太陽系で最も謎めいた衛星トップ5。
+  duration_sec: 2.5
+  clip: stock/astro-mysterious-moons-top5/title/v_envato_475fcd6a.mp4
+entries:
+- rank: 5
+  ja_name: イオ
+  en_name: ''
+  caption: 太陽系一の火山地獄
+  narration: 第5位、イオ。木星の衛星で、太陽系で最も火山活動が激しく、硫黄の溶岩が絶えず噴き上がっています。
+  duration_sec: 5.5
+  clip: stock/astro-mysterious-moons-top5/rank5__q0/v_envato_c45ff7e6.mp4
+  clips:
+  - stock/astro-mysterious-moons-top5/rank5__q0/v_envato_c45ff7e6.mp4
+  - stock/astro-mysterious-moons-top5/rank5__q1/v_envato_f14d7a7f.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: タイタン
+  en_name: ''
+  caption: メタンの湖がある衛星
+  narration: 第4位、タイタン。土星の衛星で、地球以外で唯一、表面に液体の湖や川を持ちます。ただし中身は水ではなく、メタンです。
+  duration_sec: 5.5
+  clip: stock/astro-mysterious-moons-top5/rank4__q0/v_envato_4d8ebba8.mp4
+  clips:
+  - stock/astro-mysterious-moons-top5/rank4__q0/v_envato_4d8ebba8.mp4
+  - stock/astro-mysterious-moons-top5/rank4__q1/v_envato_0c251236.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 3
+  ja_name: エウロパ
+  en_name: ''
+  caption: 氷の下に地球以上の海
+  narration: 第3位、エウロパ。木星の衛星で、厚い氷の下に、地球の海をすべて合わせたよりも多い水の海が広がっていると考えられています。
+  duration_sec: 5.5
+  clip: stock/astro-mysterious-moons-top5/rank3__q0/v_envato_fe224762.mp4
+  clips:
+  - stock/astro-mysterious-moons-top5/rank3__q0/v_envato_fe224762.mp4
+  - stock/astro-mysterious-moons-top5/rank3__q1/v_envato_ad3f99d0.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 2
+  ja_name: トリトン
+  en_name: ''
+  caption: 逆向きにまわる捕獲天体
+  narration: 第2位、トリトン。海王星の衛星なのに、惑星の自転と逆向きにまわる珍しい星で、よそから捕まえられた天体だと考えられています。
+  duration_sec: 5.5
+  clip: stock/astro-mysterious-moons-top5/rank2__q0/v_envato_e3b4c744.mp4
+  clips:
+  - stock/astro-mysterious-moons-top5/rank2__q0/v_envato_e3b4c744.mp4
+  - stock/astro-mysterious-moons-top5/rank2__q1/v_envato_80b61867.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 1
+  ja_name: エンケラドゥス
+  en_name: ''
+  caption: 海を宇宙へ噴き上げる星
+  narration: そして第1位、エンケラドゥス。土星の小さな衛星で、氷の下の海から水を宇宙へ噴き上げており、生命がいる最有力候補とされています。
+  duration_sec: 5.5
+  clip: stock/astro-mysterious-moons-top5/rank1__q0/v_envato_80b61867.mp4
+  clips:
+  - stock/astro-mysterious-moons-top5/rank1__q0/v_envato_80b61867.mp4
+  - stock/astro-mysterious-moons-top5/rank1__q1/v_envato_80b61867.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 太陽系には、惑星よりも不思議な衛星がいくつもあります。その中には、生命の海を隠した星まであります。
+  duration_sec: 4.0
+  clips:
+  - stock/astro-mysterious-moons-top5/hook_q0/v_envato_02ad6e1a.mp4
+  - stock/astro-mysterious-moons-top5/hook_q1/v_envato_69c70a9f.mp4
+  - stock/astro-mysterious-moons-top5/hook_q2/v_envato_7d0443c8.mp4

@@ -1,0 +1,74 @@
+id: jp-foreigner-shock-top5
+composition: remotion-toplist
+voice_style_id: 1310138977
+voice_speed: 1.35
+title:
+  text: 外国人が日本で衝撃を受けたこと TOP5
+  subtitle: ""
+  narration: 外国人観光客が日本で衝撃を受けたこと、トップ5。
+  duration_sec: 2.5
+  stock_query: tokyo street tourists japan
+hook:
+  narration: 自分の財布を駅に落として、戻ってくる確率99%。世界中の常識を覆す日本の日常を、外国人はこう驚きます。
+  stock_queries:
+    - tokyo shibuya crossing tourists
+    - japan train station foreign tourist
+    - japanese wallet money lost found
+heygen:
+  avatar_id: a175805a5f02471e819a50dd0e2be452
+  opener_text: 外国人が日本で衝撃を受けたこと、トップ5。
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 自販機で温かい食べ物
+    caption: 24時間どこでも、おでん・パン・たこ焼き
+    narration: 第5位、自販機で温かい食べ物が買えること。おでん、たこ焼き、パンまで24時間、どこでも買える国は日本だけです。
+    stock_queries:
+      - vending machine japan close up
+      - hot drinks vending machine winter
+      - japanese street vending machine night
+    sfx_prompt: vending machine button beep, coin drop
+  - rank: 4
+    ja_name: 電車が時刻表通り
+    caption: 平均遅延0.6分、神レベルの正確さ
+    narration: 第4位、電車が時刻表通りに来ること。日本の新幹線の平均遅延は1年で0.6分、世界の交通史で最も正確とされています。
+    stock_queries:
+      - shinkansen bullet train japan station
+      - tokyo train platform commuters
+      - japanese train clock punctual
+    sfx_prompt: train whistle, station ambient
+  - rank: 3
+    ja_name: 街にゴミ箱がない
+    caption: なのにゴミも落ちていない
+    narration: 第3位、街中にゴミ箱がほぼ無いのに、ゴミが落ちていないこと。みんな持ち帰るという文化を、外国人は信じられません。
+    stock_queries:
+      - tokyo clean street empty
+      - japan city sidewalk pedestrians
+      - japanese person disposing trash carefully
+    sfx_prompt: gentle wind ambient
+  - rank: 2
+    ja_name: コンビニの完成度
+    caption: 食事・ATM・宅配・コピー、全部
+    narration: 第2位、コンビニで何でも揃うこと。食事、ATM、宅配、コピー、税金支払いまで、海外コンビニとは別物のクオリティです。
+    stock_queries:
+      - japanese convenience store inside aisle
+      - convenience store food bento sushi
+      - lawson family mart 7-eleven japan
+    sfx_prompt: convenience store door chime, bag rustle
+  - rank: 1
+    ja_name: 落とし物が戻ってくる
+    caption: 東京で財布の戻る確率は約99%
+    narration: そして第1位、落とし物が戻ってくること。東京で財布を落としても返ってくる確率は約99%、世界トップの治安と道徳観の証拠です。
+    stock_queries:
+      - japanese koban police box street
+      - lost wallet return found counter
+      - tokyo street person walking respectful
+    sfx_prompt: gentle finale chime, respect uplift
+ja:
+  title: '外国人が日本で衝撃を受けたこと TOP5、1位は落とし物の98%が戻ってくる #Shorts'
+  description: |
+    外国人観光客が日本で衝撃を受ける5つの日常。
+    1位は落とし物が戻ってくる確率99%、東京の治安は世界一。
+    海外では考えられない日本の常識を30秒で。
+    #Shorts #日本 #外国人 #日本礼賛
+  hook_caption: 1位は落とし物99%返却、世界一の治安

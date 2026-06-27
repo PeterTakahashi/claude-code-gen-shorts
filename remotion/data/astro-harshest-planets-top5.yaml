@@ -1,0 +1,84 @@
+id: astro-harshest-planets-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/astronomy/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 太陽系で最も過酷な惑星 TOP5
+  subtitle: ''
+  narration: 人間が一瞬で消し飛ぶ、太陽系で最も過酷な惑星トップ5。
+  duration_sec: 2.5
+  clip: stock/astro-harshest-planets-top5/title/v_envato_5e67525d.mp4
+entries:
+- rank: 5
+  ja_name: 火星
+  en_name: ''
+  caption: 全球を覆う砂嵐
+  narration: 第5位、火星。気温はマイナス60度ほど、惑星全体を覆う巨大な砂嵐が数か月続くこともあります。
+  duration_sec: 5.5
+  clip: stock/astro-harshest-planets-top5/rank5__q0/v_envato_4a6b2ee0.mp4
+  clips:
+  - stock/astro-harshest-planets-top5/rank5__q0/v_envato_4a6b2ee0.mp4
+  - stock/astro-harshest-planets-top5/rank5__q1/v_envato_bc01059b.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: 海王星
+  en_name: ''
+  caption: 秒速600mの暴風
+  narration: 第4位、海王星。太陽系で最も速い風が吹き、その速度は秒速600メートル近くに達すると言われます。
+  duration_sec: 5.5
+  clip: stock/astro-harshest-planets-top5/rank4__q0/v_envato_6c6e517c.mp4
+  clips:
+  - stock/astro-harshest-planets-top5/rank4__q0/v_envato_6c6e517c.mp4
+  - stock/astro-harshest-planets-top5/rank4__q1/v_envato_13aa89a6.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 3
+  ja_name: 木星
+  en_name: ''
+  caption: 押し潰す重力と放射線
+  narration: 第3位、木星。強烈な重力と猛烈な放射線が渦巻き、巨大な嵐、大赤斑が何百年も荒れ続けています。
+  duration_sec: 5.5
+  clip: stock/astro-harshest-planets-top5/rank3__q0/v_envato_5c25fa01.mp4
+  clips:
+  - stock/astro-harshest-planets-top5/rank3__q0/v_envato_5c25fa01.mp4
+  - stock/astro-harshest-planets-top5/rank3__q1/v_envato_18584be2.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 2
+  ja_name: 水星
+  en_name: ''
+  caption: 灼熱と極寒が同居
+  narration: 第2位、水星。昼は約400度の灼熱、夜はマイナス170度の極寒。同じ星で温度差が600度近くもあります。
+  duration_sec: 5.5
+  clip: stock/astro-harshest-planets-top5/rank2__q0/v_envato_169cbcbb.mp4
+  clips:
+  - stock/astro-harshest-planets-top5/rank2__q0/v_envato_169cbcbb.mp4
+  - stock/astro-harshest-planets-top5/rank2__q1/v_envato_d38501f8.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 1
+  ja_name: 金星
+  en_name: ''
+  caption: 90気圧の硫酸地獄
+  narration: そして第1位、金星。表面温度は約460度、気圧は地球の90倍、空からは硫酸の雨が降る、まさに地獄です。
+  duration_sec: 5.5
+  clip: stock/astro-harshest-planets-top5/rank1__q0/v_envato_21a705b6.mp4
+  clips:
+  - stock/astro-harshest-planets-top5/rank1__q0/v_envato_21a705b6.mp4
+  - stock/astro-harshest-planets-top5/rank1__q1/v_envato_7508ff82.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 地球は奇跡の星です。一歩外に出れば、そこは想像を絶する地獄が広がっています。
+  duration_sec: 4.0
+  clips:
+  - stock/astro-harshest-planets-top5/hook_q0/v_envato_4ba4a193.mp4
+  - stock/astro-harshest-planets-top5/hook_q1/v_envato_9f4482e0.mp4
+  - stock/astro-harshest-planets-top5/hook_q2/v_envato_894d1d7e.mp4

@@ -1,0 +1,30 @@
+# Health & longevity shorts-only project (バルトゥーン健康の授業).
+# Stock-video TOP5 format (composition: remotion-toplist) — no image generation.
+id: health_longevity
+title_ja: "バルトゥーン健康の授業"
+title_en: "Baltoon Health Class"
+subject: "Health, nutrition and longevity trivia"
+language: ja
+
+era: "modern"
+locale_hint: "Japan, everyday health"
+
+chapters: []
+
+narrator:
+  # Irodori-TTS (VoiceDesign). Timbre cloned from the clear male reference clip
+  # so it stays identical across segments; the caption only steers DELIVERY.
+  # The opening hook is re-captioned + sped up in the build step for high tension.
+  voice_caption: "落ち着いた説得力のある男性の声で、健康と長寿の知識を分かりやすく、信頼感を込めてテンポよく語る。"
+  voice_ref_wav: "irodori_samples/clone_ref2.wav"
+  segment_gap_sec: 0.4
+  voice_speed: 1.35
+  instructions: |
+    Clear, trustworthy male narration — health/longevity trivia for a general
+    Japanese audience. Calm authority in the body, high energy in the hook.
+
+voice:
+  engine: irodori
+  endpoint: "http://127.0.0.1:10104"
+
+output_targets: []

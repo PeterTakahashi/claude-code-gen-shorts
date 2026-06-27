@@ -45,7 +45,8 @@ Python は **`uv` 管理**。実行は `.venv/bin/python -m src.<module>` また
 |---|---|
 | 「偉人/起業家の人生を動画に」「次の章を作って」 | `/biography-webtoon` |
 | 「ニュースショート」「速報系」 | `/news-shorts` |
-| 「○○のショート作って」（汎用） | `/youtube-shorts` |
+| 「○○のショート作って」（汎用・**デフォルト**＝ストック動画＋Remotion） | `/stock-video-shorts` |
+| 「アニメ/イラスト調で」「静止画で作って」 | `/youtube-shorts` |
 | 「失敗談」「後悔」「住宅ローン地獄」 | `/cautionary-tale-webtoon` |
 | 「小説を webtoon に」 | `/novel-to-webtoon` |
 | パネル設計のルールが欲しい | `/webtoon-scenario-design` |

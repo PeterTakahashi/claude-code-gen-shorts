@@ -1,0 +1,81 @@
+id: physics-counterintuitive-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/physics_anime/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 直感に反する物理現象 TOP5
+  subtitle: ''
+  narration: 常識では信じられない、直感に反する物理現象、トップ5。
+  duration_sec: 2.5
+  clip: stock/physics-counterintuitive-top5/title/v_envato_03e22cfb.mp4
+entries:
+- rank: 5
+  ja_name: 真空での落下
+  en_name: ''
+  caption: 羽と鉄球が同時に落ちる
+  narration: 第5位、真空での落下。空気がなければ、羽根と鉄球はまったく同じ速さで落ちます。実験でも確かめられています。
+  duration_sec: 5.5
+  clip: stock/physics-counterintuitive-top5/rank5__q0/v_envato_d565a07a.mp4
+  clips:
+  - stock/physics-counterintuitive-top5/rank5__q0/v_envato_d565a07a.mp4
+  - stock/physics-counterintuitive-top5/rank5__q1/v_envato_adeafe6b.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft whoosh chime
+- rank: 4
+  ja_name: 時間の遅れ
+  en_name: ''
+  caption: 速く動くと時間が遅れる
+  narration: 第4位、時間の遅れ。速く動く時計ほど、時間の進み方が遅くなります。これは実際に観測されています。
+  duration_sec: 5.5
+  clip: stock/physics-counterintuitive-top5/rank4__q0/v_envato_0b02b5ab.mp4
+  clips:
+  - stock/physics-counterintuitive-top5/rank4__q0/v_envato_0b02b5ab.mp4
+  - stock/physics-counterintuitive-top5/rank4__q1/v_envato_41e52f7e.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: slow warping tone
+- rank: 3
+  ja_name: 量子トンネル効果
+  en_name: ''
+  caption: 壁をすり抜ける粒子
+  narration: 第3位、量子トンネル効果。本来は越えられない壁を、小さな粒子はある確率ですり抜けてしまいます。
+  duration_sec: 5.5
+  clip: stock/physics-counterintuitive-top5/rank3__q0/v_envato_cf191606.mp4
+  clips:
+  - stock/physics-counterintuitive-top5/rank3__q0/v_envato_cf191606.mp4
+  - stock/physics-counterintuitive-top5/rank3__q1/v_envato_1035aefc.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: airy shimmer chime
+- rank: 2
+  ja_name: 量子もつれ
+  en_name: ''
+  caption: 離れても結果が連動
+  narration: 第2位、量子もつれ。離れた二つの粒子が、測定すると必ず相関した結果を示す、不思議なつながりです。
+  duration_sec: 5.5
+  clip: stock/physics-counterintuitive-top5/rank2__q1/v_envato_e1b07362.mp4
+  clips:
+  - stock/physics-counterintuitive-top5/rank2__q1/v_envato_e1b07362.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: ethereal twinkle chime
+- rank: 1
+  ja_name: 光の二重性
+  en_name: ''
+  caption: 波でもあり粒でもある
+  narration: そして第1位、光の二重性。光は波の性質と粒の性質を併せ持ちます。見る実験によって姿を変えるのです。
+  duration_sec: 5.5
+  clip: stock/physics-counterintuitive-top5/rank1__q0/v_envato_ab49a7b9.mp4
+  clips:
+  - stock/physics-counterintuitive-top5/rank1__q0/v_envato_ab49a7b9.mp4
+  - stock/physics-counterintuitive-top5/rank1__q1/v_envato_6cdc6a30.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 物理の世界には、私たちの直感がまったく通じない現象があります。最後まで見ると頭がくらくらします。
+  duration_sec: 4.0
+  clips:
+  - stock/physics-counterintuitive-top5/hook_q0/v_envato_fdab6432.mp4

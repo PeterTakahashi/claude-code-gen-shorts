@@ -1,0 +1,87 @@
+id: astro-mars-lake
+image_style: photorealistic
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      A photorealistic NASA-style 9:16 vertical cinematic view of the southern polar ice
+      cap of Mars from low orbit, vast white-and-rust frozen plains, faint cracks across
+      the ice, dramatic afternoon Martian sun glancing low, the visual of "underneath
+      this ice, scientists found a real lake of liquid water". Realistic astrophotography.
+  - id: p2
+    prompt: |
+      A photorealistic NASA-style 9:16 vertical cross-section diagram view of the Martian
+      south pole, the surface ice cap in cool white-rust, and 1.5 kilometers below the
+      surface a bright blue liquid pool labeled in plain English "LIQUID WATER LAKE",
+      "20 KM WIDE", "1.5 KM DEEP UNDER ICE", scientific cinematic illustration tone.
+  - id: p3
+    prompt: |
+      A photorealistic 9:16 vertical view of the European Mars Express spacecraft orbiting
+      above Mars in 2018, its long radar boom MARSIS extended, beaming a faint signal
+      down into the ice, deep black space behind, the visual of "a European radar built
+      to find what's hidden under the polar ice".
+  - id: p4
+    prompt: |
+      A photorealistic 9:16 vertical scientific data visualization, a clean radar wave-form
+      plot in plain English with one bright spike highlighted in cyan, a label "REFLECTION
+      = LIQUID WATER" in plain English, the visual of "this single radar bounce changed
+      planetary science in 2018".
+  - id: p5
+    prompt: |
+      A photorealistic 9:16 vertical cinematic view of a fictional sub-glacial Martian
+      brine lake, dark cold salty liquid water under transparent thick ice, blue caustic
+      light, a single microbial-scale shadow drifting, the visual of "if anything lives on
+      Mars today, it lives here, in cold dense brine".
+  - id: p6
+    prompt: |
+      A photorealistic 9:16 vertical comparison side-by-side scientific diagram, on the
+      left an Earth subglacial lake under Antarctica labeled "LAKE VOSTOK — EARTH" and on
+      the right the Martian lake labeled "MARS POLAR LAKE — 2018", both as blue pockets
+      under thick ice in cross-section, clean cinematic infographic tone.
+  - id: p7
+    prompt: |
+      A photorealistic 9:16 vertical telescopic view of the Martian polar region from low
+      orbit at dusk, a small glowing pinpoint marker at the lake's location, a faint
+      digital crosshair, the visual of "for the first time, scientists know where to
+      look for life on Mars".
+  - id: p8
+    prompt: |
+      A photorealistic 9:16 vertical cinematic view of Mars rising over the curvature of
+      Earth in deep space, soft floating tagline in plain English "MARS HAS LIQUID WATER",
+      a single small spacecraft silhouette in the corner, the visual of "we are not the
+      only ocean planet anymore". Real astrophotography.
+
+ja:
+  title: '火星に液体の湖が発見された、2018年 #Shorts'
+  description: |
+    2018年、欧州宇宙機関のMars Express搭載レーダーが、火星の南極の氷の下1.5kmに液体の湖を発見。幅約20kmの本物の湖で、地球外で液体の水が安定して存在する初の場所。火星生命探しの最有力候補を30秒で。
+
+    #Shorts #宇宙 #火星 #地球外生命
+  hook_caption: 火星に液体の湖が見つかった
+  series_brand: 火星に液体の湖、2018年発見
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: 火星の南極の、氷の下に、本物の液体の湖が、見つかっています。
+      caption: 火星の南極の氷の下に液体の湖
+    - panel: p2
+      text: 場所は、南極の氷冠の下、約1.5キロ。幅約20キロの、本物の湖です。
+      caption: 氷の下1.5km、幅20kmの本物の湖
+    - panel: p3
+      text: 発見したのは、欧州宇宙機関の探査機マーズ・エクスプレス。火星の地中をスキャンする、専用のレーダーを積んでいました。
+      caption: 欧州マーズエクスプレスのレーダーが発見
+    - panel: p4
+      text: 2018年、そのレーダーが返してきた信号には、明らかに「液体の水」を意味する反射が、はっきりと写っていました。
+      caption: 2018年、レーダーが液体水の反射を捕らえる
+    - panel: p5
+      text: 火星の地表はマイナス60度。液体で存在するためには、塩分濃度の高い、塩水である必要があります。
+      caption: 地表マイナス60度、塩水でしか液体不可
+    - panel: p6
+      text: 地球で言えば、南極の氷の下にある巨大な湖、ボストーク湖と、よく似た構造です。地球でもボストーク湖は、独自の微生物の宝庫でした。
+      caption: 地球の南極ボストーク湖と同じ構造
+    - panel: p7
+      text: もし火星に、いまも生命がいるなら、ここに、います。世界中の科学者が、そう注目しています。
+      caption: 火星生命がいるなら、ここにいる
+    - panel: p8
+      text: 地球の外に、液体の水が安定して存在する場所が、はっきりと特定された、初めての発見でした。
+      caption: 地球外の液体水、初めて場所が特定された

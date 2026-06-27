@@ -1,0 +1,92 @@
+id: animals-orca-grandma
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a Pacific ocean surface at dawn,
+      a large black-and-white orca pod surfacing in formation, an obviously older female
+      orca with a slightly bent dorsal fin leading the group while younger orcas follow,
+      misty calm sea, the visual of "the grandmother orca leading the family". Cinematic
+      wide shot.
+  - id: p2
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of an underwater scene with several
+      orcas circling a school of salmon, the older female orca pointing her nose toward a
+      specific spot in the school as if instructing, two younger orcas watching closely,
+      sun rays cutting through the water, the visual of "she teaches the family where the
+      fish are".
+  - id: p3
+    prompt: |
+      A 9:16 vertical anime/webtoon style infographic-style panel on dark navy underwater
+      background, a clean modern data visualization showing three female orca silhouettes
+      labeled in plain English "REPRODUCTIVE AGE", "POST-MENOPAUSE", "FAMILY MATRIARCH",
+      a yellow tagline reading "ONLY 5 SPECIES KNOWN TO HAVE MENOPAUSE: HUMANS AND 4
+      WHALES". The visual of "orcas are one of the very few species with menopause".
+  - id: p4
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of an underwater Pacific scene, the
+      same grandmother orca swimming protectively above a smaller orca calf, gently
+      guiding it toward the surface with her body, soft sunlight from above, the visual
+      of "calves with a living grandmother survive twice as often".
+  - id: p5
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a year of poor salmon catch, a
+      pod of orcas swimming through dim cold gray water, the grandmother orca leading them
+      far north into a different bay where salmon glint silver, the visual of "in famine
+      years, she remembers where to find food".
+  - id: p6
+    prompt: |
+      A 9:16 vertical anime/webtoon style infographic-style panel on dark navy background,
+      a clean modern data visualization showing one orca silhouette next to the text
+      "GRANDMOTHER" and a small icon of a calf, with a bold percentage reading "x4.5"
+      next to a small calf icon, and the tagline "CALVES OF MOTHERS WHOSE GRANDMOTHER DIED
+      RECENTLY: 4.5× MORE LIKELY TO DIE". The visual of "lose grandmother — calves die more
+      often".
+  - id: p7
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of a present-day surface of the Pacific
+      Ocean at sunset, two orcas leaping side-by-side, one large with bent dorsal fin and
+      one small calf, the visual of "the bond that science finally proved". Wide cinematic
+      shot.
+  - id: p8
+    prompt: |
+      A 9:16 vertical anime/webtoon style illustration of an underwater view of the same orca
+      family swimming peacefully in formation, the grandmother in the lead, calves and
+      mothers behind, soft golden sun rays from above, a small floating tagline
+      "GRANDMOTHER EFFECT", the visual of "the same effect found in humans, also found in
+      orcas". Wide cinematic shot.
+
+ja:
+  title: 'シャチは「おばあちゃん効果」を持つ、世界で5種だけの動物 #Shorts'
+  description: |
+    シャチは、人間とクジラ4種だけが持つ「閉経後に何十年も生きる」種です。閉経後のメスは「おばあちゃん」として、家族に狩り場を教えます。彼女が死ぬと、孫の死亡率が4.5倍に跳ね上がる。シャチの社会を30秒で。
+
+    #Shorts #動物雑学 #シャチ #おばあちゃん効果
+  hook_caption: シャチは閉経後も生きる、世界で5種だけ
+  series_brand: シャチが持つおばあちゃん効果
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: シャチの群れには、リーダーがいます。それは、最年長のおばあちゃんシャチです。
+      caption: シャチの群れのリーダーはおばあちゃん
+    - panel: p2
+      text: 彼女は、群れの誰よりも狩り場を知っています。「サケはここに集まる」「ここは危ない」。すべて、頭の中の地図でメンバーに教えます。
+      caption: 経験で群れに狩り場を教える
+    - panel: p3
+      text: そして驚くべき事実です。閉経後に何十年も生きる動物は、地球上で人間とシャチを含む、たった5種しかいません。
+      caption: 閉経後も長生きする動物は地球で5種だけ
+    - panel: p4
+      text: 母親シャチが子を産むと、おばあちゃんが子守を担当します。彼女がいる子は、いない子の約2倍生き延びるのです。
+      caption: おばあちゃんがいる子は2倍生き延びる
+    - panel: p5
+      text: 特にサケが不漁の年、彼女の記憶が群れ全員を救います。「昔、北の湾に大量にいた」その記憶で、群れは別の漁場へ向かいます。
+      caption: 不漁の年、おばあちゃんの記憶が群れを救う
+    - panel: p6
+      text: イギリスのエクセター大学の研究では、おばあちゃんを亡くした家族の子の死亡率は、最大4.5倍に跳ね上がりました。
+      caption: おばあちゃんを失うと孫の死亡率4.5倍
+    - panel: p7
+      text: 人間と同じく、シャチの社会は、知恵を伝える年長者で成り立っているのです。
+      caption: シャチの社会は年長者の知恵で成り立つ
+    - panel: p8
+      text: 「おばあちゃん効果」と呼ばれるこの現象は、人間とシャチ、両方に観測されている、地球で最も希少な社会構造の話でした。
+      caption: おばあちゃん効果、人とシャチの希少な絆

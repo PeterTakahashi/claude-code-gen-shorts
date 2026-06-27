@@ -1,0 +1,65 @@
+id: sports-history-changing-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: スポーツ史を変えた瞬間 TOP5
+  subtitle: ""
+  narration: スポーツの歴史を変えた瞬間、トップ5。
+  duration_sec: 2.5
+  stock_query: vintage stadium crowd cheering historic sports moment
+hook:
+  narration: たった一瞬で、スポーツの常識も、世界の見方も変わってしまった瞬間があります。
+  stock_queries:
+    - vintage black and white sports stadium crowd
+    - old film grain athlete celebrating victory
+    - stadium crowd standing ovation cheering
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 1マイル4分の壁
+    caption: 不可能を初めて破った
+    narration: 第5位、1954年。「人間に1マイルを4分で走るのは不可能」とされた壁を、ロジャー・バニスターが初めて破りました。
+    stock_queries:
+      - male runner sprinting to finish line track stadium
+      - vintage running track race athlete
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: 史上初の10点満点
+    caption: 1976年、完璧の証明
+    narration: 第4位、1976年モントリオール五輪。体操で史上初の10点満点が、14歳のナディア・コマネチによって生まれました。
+    stock_queries:
+      - female gymnast balance beam routine arena
+      - gymnast uneven bars performance slow motion
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: 性別を超えた一戦
+    caption: 女子スポーツの地位を変えた
+    narration: 第3位、1973年。テニスのビリー・ジーン・キングが男子選手との大一番に勝ち、女子スポーツの地位を大きく押し上げました。
+    stock_queries:
+      - female tennis player serving on court
+      - tennis player hitting forehand stadium crowd
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: ベルリンで4個の金
+    caption: 偏見を走力で打ち砕いた
+    narration: 第2位、1936年ベルリン五輪。ジェシー・オーエンスが4個の金メダルを獲り、当時の偏見を走力で打ち砕きました。
+    stock_queries:
+      - sprinter set in starting blocks track stadium
+      - runner crossing finish line tape slow motion
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: 人種の壁を破った日
+    caption: 1947年、世界が変わった
+    narration: そして第1位、1947年。ジャッキー・ロビンソンがメジャーリーグの人種の壁を破り、スポーツが社会を変える力を持つと証明しました。
+    stock_queries:
+      - baseball player batting at home plate stadium
+      - baseball player sliding into base dust
+    sfx_prompt: dramatic finale chime
+ja:
+  title: 'スポーツ史を変えた瞬間 TOP5、1位は世界を変えた #Shorts'
+  description: |
+    一瞬で常識をくつがえした、スポーツ史を変えた瞬間 TOP5。
+    4分の壁、史上初の満点、性別を超えた一戦。
+    そして1位は、スポーツが社会を変えた歴史的な日。
+    #Shorts #スポーツ #歴史 #ランキング #名場面
+  hook_caption: 1位は社会を変えた日

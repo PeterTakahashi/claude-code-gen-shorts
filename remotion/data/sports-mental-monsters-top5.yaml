@@ -1,0 +1,68 @@
+id: sports-mental-monsters-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/sports_legends/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 規格外のメンタル TOP5
+  subtitle: ''
+  narration: 極限の場面で心が折れない、規格外のメンタルを持つ選手トップ5。
+  duration_sec: 2.5
+  clip: stock/sports-mental-monsters-top5/rank4__q0/v_envato_e1b07362.mp4
+entries:
+- rank: 4
+  ja_name: モハメド・アリ
+  en_name: ''
+  caption: ロープ際の頭脳戦
+  narration: 第4位、1974年キンシャサのモハメド・アリ。強打者フォアマンの猛攻をロープに身を預けて受け切り、8ラウンドで逆転KO勝ちを収めました。
+  duration_sec: 5.5
+  clip: stock/sports-mental-monsters-top5/rank4__q0/v_envato_e1b07362.mp4
+  clips:
+  - stock/sports-mental-monsters-top5/rank4__q0/v_envato_e1b07362.mp4
+  - stock/sports-mental-monsters-top5/rank4__q1/v_envato_80e2b808.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: heavy impact thud
+- rank: 3
+  ja_name: コービー・ブライアント
+  en_name: ''
+  caption: 断裂直後に2投成功
+  narration: 第3位、2013年のコービー・ブライアント。アキレス腱を断裂した直後、その場でフリースローを2本決めてから自力で歩いてコートを去りました。
+  duration_sec: 5.5
+  clip: stock/sports-mental-monsters-top5/rank3__q1/v_envato_e1b07362.mp4
+  clips:
+  - stock/sports-mental-monsters-top5/rank3__q1/v_envato_e1b07362.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft tense chime
+- rank: 2
+  ja_name: ジョコビッチ
+  en_name: ''
+  caption: 2本の優勝点を凌ぐ
+  narration: 第2位、2019年ウィンブルドン決勝のジョコビッチ。相手に2本のチャンピオンシップポイントを握られながら凌ぎ切り、最後はタイブレークで優勝しました。
+  duration_sec: 5.5
+  clip: stock/sports-mental-monsters-top5/rank2__q0/v_envato_d4234ad4.mp4
+  clips:
+  - stock/sports-mental-monsters-top5/rank2__q0/v_envato_d4234ad4.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: tense rally chime
+- rank: 1
+  ja_name: マイケル・ジョーダン
+  en_name: ''
+  caption: 高熱の中38得点
+  narration: そして第1位、1997年NBAファイナルのマイケル・ジョーダン。立つのもやっとの高熱の中、第5戦で38得点を叩き出してチームを勝利に導きました。
+  duration_sec: 5.5
+  clip: stock/sports-mental-monsters-top5/rank1__q0/v_envato_e1b07362.mp4
+  clips:
+  - stock/sports-mental-monsters-top5/rank1__q0/v_envato_e1b07362.mp4
+  - stock/sports-mental-monsters-top5/rank1__q1/v_envato_09ae0b9c.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: プレッシャーの中で笑えるか。極限の場面でこそ本領を発揮した、鋼のメンタルを持つ選手トップ5。
+  duration_sec: 4.0
+  clips:
+  - stock/sports-mental-monsters-top5/hook_q0/v_envato_de9c3f00.mp4

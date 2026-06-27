@@ -1,0 +1,84 @@
+id: math-everyday-hidden
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/math/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 日常に潜む数学 TOP5
+  subtitle: ''
+  narration: 日常に潜む数学トップ5。
+  duration_sec: 2.5
+  clip: stock/math-everyday-hidden/title/v_envato_fa0c4a4f.mp4
+entries:
+- rank: 5
+  ja_name: ハチの巣の六角形
+  en_name: ''
+  caption: 最少の材料で最大
+  narration: 第5位、ハチの巣。正六角形は、同じ長さの壁で最も広い面積を囲める形。蜂は最少の材料で巣を作っているんです。
+  duration_sec: 5.5
+  clip: stock/math-everyday-hidden/rank5__q0/v_envato_f119e12a.mp4
+  clips:
+  - stock/math-everyday-hidden/rank5__q0/v_envato_f119e12a.mp4
+  - stock/math-everyday-hidden/rank5__q1/v_envato_50b2ded5.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: 音楽のハーモニー
+  en_name: ''
+  caption: 心地よさは整数比
+  narration: 第4位、音楽の和音。オクターブ違いの音は、周波数がちょうど二倍。整数の比がきれいなほど、私たちは心地よく感じます。
+  duration_sec: 5.5
+  clip: stock/math-everyday-hidden/rank4__q0/v_envato_8affc336.mp4
+  clips:
+  - stock/math-everyday-hidden/rank4__q0/v_envato_8affc336.mp4
+  - stock/math-everyday-hidden/rank4__q1/v_envato_f7f8fc67.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: rising sparkle
+- rank: 3
+  ja_name: QRコード
+  en_name: ''
+  caption: 汚れても読める理由
+  narration: 第3位、QRコード。一部が汚れたり欠けたりしても読めるのは、誤りを自動で訂正する数学が組み込まれているからです。
+  duration_sec: 5.5
+  clip: stock/math-everyday-hidden/rank3_qr_q0/v_envato_fa0c4a4f.mp4
+  clips:
+  - stock/math-everyday-hidden/rank3_qr_q0/v_envato_fa0c4a4f.mp4
+  - stock/math-everyday-hidden/rank3_qr_q1/v_envato_551dd934.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: electronic shimmer
+- rank: 2
+  ja_name: ネット通信の暗号
+  en_name: ''
+  caption: 素数が守る安全
+  narration: 第2位、ネットの暗号。巨大な素数の掛け算は簡単でも、その答えを素因数に戻すのは超困難。この差があなたの通信を守ります。
+  duration_sec: 5.5
+  clip: stock/math-everyday-hidden/rank2__q0/v_envato_f70b27b6.mp4
+  clips:
+  - stock/math-everyday-hidden/rank2__q0/v_envato_f70b27b6.mp4
+  - stock/math-everyday-hidden/rank2__q1/v_envato_0eba98c2.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: bright bell
+- rank: 1
+  ja_name: クレジットカード番号
+  en_name: ''
+  caption: 打ち間違いを検出
+  narration: そして第1位、クレジットカード番号。末尾の一桁はチェック用の数字で、計算するだけで打ち間違いを瞬時に見抜けるんです。
+  duration_sec: 5.5
+  clip: stock/math-everyday-hidden/rank1__q0/v_envato_549c840e.mp4
+  clips:
+  - stock/math-everyday-hidden/rank1__q0/v_envato_549c840e.mp4
+  - stock/math-everyday-hidden/rank1__q1/v_envato_3012341f.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: あなたの身の回りは、実は数学だらけです。気づかずに使っている、暮らしの中の数学トップ5。
+  duration_sec: 4.0
+  clips:
+  - stock/math-everyday-hidden/hook_q0/v_envato_0911fe39.mp4
+  - stock/math-everyday-hidden/hook_q1/v_envato_3a8701b6.mp4
+  - stock/math-everyday-hidden/hook_q2/v_envato_7d7ad2b8.mp4

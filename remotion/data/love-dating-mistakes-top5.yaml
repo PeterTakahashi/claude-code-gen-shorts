@@ -1,0 +1,84 @@
+id: love-dating-mistakes-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/love_psych/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 恋愛で失敗する人の共通点 TOP5
+  subtitle: ''
+  narration: 恋愛でつまずきやすい人に共通する特徴、トップ5。
+  duration_sec: 2.5
+  clip: stock/love-dating-mistakes-top5/title/v_envato_b006648d.mp4
+entries:
+- rank: 5
+  ja_name: 返信を急かしすぎる
+  en_name: ''
+  caption: 焦りは相手に伝わる
+  narration: 第5位、返信を急かしすぎること。焦りや不安は相手に伝わり、距離を生みやすい傾向があると言われています。
+  duration_sec: 5.5
+  clip: stock/love-dating-mistakes-top5/rank5__q0/v_envato_77d4553a.mp4
+  clips:
+  - stock/love-dating-mistakes-top5/rank5__q0/v_envato_77d4553a.mp4
+  - stock/love-dating-mistakes-top5/rank5__q1/v_envato_c1bf3cb8.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft tense chime
+- rank: 4
+  ja_name: 減点方式で相手を見る
+  en_name: ''
+  caption: 粗探しが好意を冷ます
+  narration: 第4位、相手を減点方式で見ること。短所ばかりに目が向くと、関係が育ちにくくなると言われています。
+  duration_sec: 5.5
+  clip: stock/love-dating-mistakes-top5/rank4__q0/v_envato_6bdd7137.mp4
+  clips:
+  - stock/love-dating-mistakes-top5/rank4__q0/v_envato_6bdd7137.mp4
+  - stock/love-dating-mistakes-top5/rank4__q1/v_envato_1d4d81b0.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: low flat chime
+- rank: 3
+  ja_name: 自分の話ばかりする
+  en_name: ''
+  caption: 聴く姿勢が足りない
+  narration: 第3位、自分の話ばかりすること。相手への関心を示せないと、好意が芽生えにくい傾向があるそうです。
+  duration_sec: 5.5
+  clip: stock/love-dating-mistakes-top5/rank3__q0/v_envato_479ca716.mp4
+  clips:
+  - stock/love-dating-mistakes-top5/rank3__q0/v_envato_479ca716.mp4
+  - stock/love-dating-mistakes-top5/rank3__q1/v_envato_62c7c32d.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 2
+  ja_name: 駆け引きしすぎる
+  en_name: ''
+  caption: 心理戦は信頼を壊す
+  narration: 第2位、駆け引きをしすぎること。試すような態度は、かえって信頼を損なうと心理学では言われています。
+  duration_sec: 5.5
+  clip: stock/love-dating-mistakes-top5/rank2__q0/v_envato_5132e6f9.mp4
+  clips:
+  - stock/love-dating-mistakes-top5/rank2__q0/v_envato_5132e6f9.mp4
+  - stock/love-dating-mistakes-top5/rank2__q1/v_envato_ad0b77bc.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: tense rising chime
+- rank: 1
+  ja_name: 過去の恋を引きずる
+  en_name: ''
+  caption: 比べる癖が今を壊す
+  narration: そして第1位、過去の恋を引きずること。前の相手と比べてしまう癖が、今の関係を壊す最大の要因になりやすいと言われています。
+  duration_sec: 5.5
+  clip: stock/love-dating-mistakes-top5/rank1__q0/v_envato_c6dfbcce.mp4
+  clips:
+  - stock/love-dating-mistakes-top5/rank1__q0/v_envato_c6dfbcce.mp4
+  - stock/love-dating-mistakes-top5/rank1__q1/v_envato_58c2e213.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 恋愛がうまくいかない人には、心理学が指摘する共通のクセがあると言われています。当てはまっていないか確認してみましょう。
+  duration_sec: 4.0
+  clips:
+  - stock/love-dating-mistakes-top5/hook_q0/v_envato_607c5bdf.mp4
+  - stock/love-dating-mistakes-top5/hook_q1/v_envato_6b132445.mp4
+  - stock/love-dating-mistakes-top5/hook_q2/v_envato_0ebb10b9.mp4

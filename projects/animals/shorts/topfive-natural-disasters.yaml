@@ -1,0 +1,70 @@
+id: topfive-natural-disasters
+composition: remotion-toplist
+voice_style_id: 1310138977
+voice_speed: 1.4
+title:
+  text: 人類最大の自然災害 TOP5
+  subtitle: ""
+  narration: 人類が経験した最大の自然災害、トップ5。
+  duration_sec: 3.0
+  stock_query: natural disaster destruction storm cinematic
+outro:
+  ja_main: 1位は陝西地震
+  ja_sub: 83万人犠牲
+  duration_sec: 2.0
+  sfx_prompt: deep cinematic finale boom, somber low tone, brief
+scene_change_sfx: short low rumble transition, deep impact
+entries:
+  - rank: 5
+    ja_name: タンボラ火山噴火
+    en_name: Tambora 1815
+    value: 1815
+    value_unit: 年
+    caption: インドネシア、世界規模の冷夏を起こす
+    narration: 第5位、1815年のタンボラ火山噴火。インドネシアで噴火し、翌年は世界規模の冷夏を引き起こしました。
+    stock_query: volcano eruption lava night
+    sfx_prompt: deep volcanic rumble, lava explosion
+  - rank: 4
+    ja_name: 海原地震
+    en_name: Haiyuan 1920
+    value: 20
+    value_unit: 万人
+    caption: 1920年、中国・寧夏で発生
+    narration: 第4位、1920年の海原地震。中国の寧夏地区で発生し、約20万人が犠牲になりました。
+    stock_query: earthquake aftermath collapsed building dust
+    sfx_prompt: earthquake rumble, debris falling
+  - rank: 3
+    ja_name: スマトラ沖津波
+    en_name: Indian Ocean Tsunami 2004
+    value: 23
+    value_unit: 万人
+    caption: 2004年、史上最悪の津波
+    narration: 第3位、2004年のスマトラ沖津波。14カ国を襲い、約23万人の命を奪いました。
+    stock_query: massive ocean wave tsunami coast
+    sfx_prompt: massive wave crashing, water roar
+  - rank: 2
+    ja_name: 唐山地震
+    en_name: Tangshan 1976
+    value: 24
+    value_unit: 万人
+    caption: 1976年、中国・河北省
+    narration: 第2位、1976年の唐山地震。中国の河北省で発生し、約24万人が亡くなりました。
+    stock_query: earthquake ruins collapsed city aerial
+    sfx_prompt: massive earthquake rumble, structural collapse
+  - rank: 1
+    ja_name: 陝西地震
+    en_name: Shaanxi 1556
+    value: 83
+    value_unit: 万人
+    caption: 1556年、史上最悪の地震
+    narration: そして第1位、1556年の中国・陝西地震。約83万人が犠牲となった、史上最悪の自然災害です。
+    stock_query: ancient ruins stone earthquake aftermath
+    sfx_prompt: deep ominous rumble, ancient destruction
+ja:
+  title: '人類最大の自然災害 TOP5、1位は83万人が犠牲 #Shorts'
+  description: |
+    人類が経験した最も死者の多い自然災害 TOP5。
+    1位は1556年の中国・陝西地震、約83万人が犠牲。
+    歴史を変えた大災害を30秒で。
+    #Shorts #災害 #歴史 #ランキング
+  hook_caption: 1位は83万人犠牲の陝西地震

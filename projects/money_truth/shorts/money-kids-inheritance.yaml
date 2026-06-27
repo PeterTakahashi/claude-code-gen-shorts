@@ -1,0 +1,74 @@
+id: money-kids-inheritance
+composition: remotion-toplist
+voice_style_id: 1310138977
+voice_speed: 1.35
+title:
+  text: 子供にお金を残すと不幸になる理由 TOP5
+  subtitle: ""
+  narration: 子供にお金を残すと不幸になる理由、トップ5。
+  duration_sec: 2.5
+  stock_query: japanese family father son worried home
+hook:
+  narration: 親が残したお金で家族が崩壊する事例、相続税の現場では珍しくありません。
+  stock_queries:
+    - last will inheritance paper signing
+    - family arguing legal documents
+    - judge gavel court inheritance
+heygen:
+  avatar_id: a175805a5f02471e819a50dd0e2be452
+  opener_text: 子供にお金を残すと不幸になる理由、トップ5。
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 兄弟間の遺産争い
+    caption: 7割の家族で発生する分配問題
+    narration: 第5位、兄弟姉妹での遺産争い。仲の良かった家族でも、約7割が分配で揉めると相続専門家は指摘します。
+    stock_queries:
+      - siblings arguing money documents
+      - lawyer office family meeting
+      - house keys divided dispute
+    sfx_prompt: tense rising chime
+  - rank: 4
+    ja_name: 自立心の喪失
+    caption: 働かなくても暮らせる若者の末路
+    narration: 第4位、子供の自立心が育たないこと。働かずに暮らせる遺産は、長期的にキャリア形成と人間関係を破壊します。
+    stock_queries:
+      - young man bored couch lazy
+      - empty mansion luxury bored
+      - sad young person window
+    sfx_prompt: descending sad chime
+  - rank: 3
+    ja_name: 配偶者の選択ミス
+    caption: 財産目当ての結婚を呼び込む
+    narration: 第3位、配偶者の選択を歪めること。財産目当ての結婚相手を引き寄せ、後の離婚で財産の半分を失うパターンが多発します。
+    stock_queries:
+      - couple arguing money divorce
+      - wedding ring divorce paper
+      - sad bride groom argument
+    sfx_prompt: emotional descending tone
+  - rank: 2
+    ja_name: 投資詐欺のターゲット
+    caption: 相続直後は詐欺師の狙い目
+    narration: 第2位、投資詐欺のターゲットになること。相続したばかりの人は金融知識が低く、詐欺師から見れば一番のカモです。
+    stock_queries:
+      - suspicious phone scam call elderly
+      - investment fraud documents shred
+      - empty wallet shock realization
+    sfx_prompt: ominous warning chime
+  - rank: 1
+    ja_name: 高額な相続税で家族崩壊
+    caption: 不動産だけ残された家族の地獄
+    narration: そして第1位、現金がなく不動産だけ残された場合の相続税。10カ月以内に現金で納税が必要で、家を手放す家族が後を絶ちません。
+    stock_queries:
+      - house for sale sign family
+      - tax bill envelope shock family
+      - empty japanese home keys handover
+    sfx_prompt: dramatic finale somber chime
+ja:
+  title: '子供にお金を残すと不幸になる理由 TOP5、1位は相続税で家族崩壊 #Shorts'
+  description: |
+    親が残したお金で子供が不幸になる5つの理由。
+    1位は現金不足で不動産を手放す相続税の罠。
+    遺産を残す前に絶対知るべき真実を30秒で。
+    #Shorts #相続 #遺産 #相続税
+  hook_caption: 1位は相続税で家族崩壊

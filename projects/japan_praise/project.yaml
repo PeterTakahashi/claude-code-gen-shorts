@@ -15,14 +15,20 @@ style:
 chapters: []
 
 narrator:
-  voice_style_id: 1310138977
-  voice_speed: 1.0
+  # Irodori-TTS (VoiceDesign). Timbre is cloned from the male reference clip so
+  # it stays identical across segments; caption only steers DELIVERY.
+  voice_caption: "明るく聞き取りやすい男性の語り口で、驚きと感心を込めて、テンポよく読み上げる。"
+  # Same clear male voice approved on the jobs sample (clone_ref2).
+  voice_ref_wav: "irodori_samples/clone_ref2.wav"
+  # Trailing pause after each narration line so the video breathes.
+  segment_gap_sec: 0.45
+  voice_speed: 1.4
   instructions: |
-    Read with calm reflective intensity, first-person memoir tone.
+    Bright, clear narration with surprise and admiration — "why foreigners love Japan".
 
 voice:
-  engine: aivis
-  endpoint: "http://127.0.0.1:10101"
+  engine: irodori
+  endpoint: "http://127.0.0.1:10104"
 
 bubbles:
   font_path: /Users/apple/dev/claude-code/webtoon-gen/assets/fonts/NotoSansJP-Regular.otf

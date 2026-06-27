@@ -1,0 +1,66 @@
+id: jp-omotenashi-service-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 外国人が感動する日本のサービス TOP5
+  subtitle: ""
+  narration: 外国人が感動する日本のサービス、トップ5。
+  duration_sec: 2.5
+  stock_query: japanese hotel staff welcoming guest bow
+hook:
+  narration: チップもいらないのに、世界一とも言われる日本のサービス。外国人が思わず感動した、おもてなしのトップ5です。
+  stock_queries:
+    - japanese restaurant staff serving customer politely
+    - hotel concierge japan welcoming guests lobby
+    - department store staff bowing entrance japan
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: おしぼり
+    caption: 席に着くと無料で出る
+    narration: 第5位、おしぼり。日本の飲食店では席に着くと、温かいか冷たいおしぼりが無料で出てきます。海外には無い習慣です。
+    stock_queries:
+      - hot towel oshibori served restaurant japan
+      - rolled wet towel tray japanese izakaya
+    sfx_prompt: soft cloth rustle, gentle chime
+  - rank: 4
+    ja_name: 自動ドアのタクシー
+    caption: 後部ドアが自動で開く
+    narration: 第4位、タクシーの自動ドア。日本のタクシーは後部座席のドアが自動で開閉します。乗客が手を触れる必要がありません。
+    stock_queries:
+      - japanese taxi automatic rear door opening
+      - tokyo taxi driver white gloves passenger
+    sfx_prompt: car door open whoosh, soft beep
+  - rank: 3
+    ja_name: 店員のお辞儀
+    caption: 客が見えなくなるまで
+    narration: 第3位、店員のお辞儀。デパートやホテルでは、客が見えなくなるまで頭を下げて見送る店員もいます。丁寧さに外国人は驚きます。
+    stock_queries:
+      - shop staff bowing customer farewell japan
+      - hotel staff deep bow guest departure
+    sfx_prompt: gentle bow chime ambient
+  - rank: 2
+    ja_name: 丁寧な包装
+    caption: 贈り物のような梱包
+    narration: 第2位、丁寧な包装。買い物をすると、まるで贈り物のように美しく包んでくれます。デパートの包装技術は芸術的です。
+    stock_queries:
+      - gift wrapping hands japanese department store
+      - beautiful wrapped present ribbon japan counter
+    sfx_prompt: paper fold rustle, soft ribbon
+  - rank: 1
+    ja_name: おもてなしの心
+    caption: 見返りを求めない心遣い
+    narration: そして第1位、おもてなしの心。チップが無くても、見返りを求めず相手を思いやる。この心遣いこそ、世界が憧れる日本の真髄です。
+    stock_queries:
+      - japanese ryokan host serving tea guest warmly
+      - waitress kneeling serving meal traditional japan
+    sfx_prompt: dramatic finale chime, uplifting
+ja:
+  title: '外国人が感動する日本のサービス TOP5、1位はおもてなしの心 #Shorts'
+  description: |
+    チップがいらないのに世界一とも言われる、日本のサービス。
+    外国人が思わず感動した、おもてなしのトップ5。
+    1位は見返りを求めない、おもてなしの心。
+    おしぼり・自動ドア・お辞儀まで30秒で。
+    #Shorts #日本 #おもてなし #日本のサービス #日本礼賛
+  hook_caption: 1位はおもてなしの心

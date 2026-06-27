@@ -1,0 +1,65 @@
+id: menslove-first-impression-habits
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 第一印象を良くする習慣 TOP5
+  subtitle: ""
+  narration: 第一印象がぐっと良くなる、男の習慣トップ5。
+  duration_sec: 2.5
+  stock_query: well groomed man getting ready mirror confident
+hook:
+  narration: 第一印象は数秒で決まると言われています。今日から始められる、好印象の習慣を集めました。
+  stock_queries:
+    - well dressed man smiling confident portrait
+    - man fixing collar mirror getting ready
+    - clean cut man walking city street stylish
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 清潔感を整える
+    caption: 清潔感は最強の武器
+    narration: 第5位、清潔感を整えること。髪や爪、シワのない服。特別なお洒落より、清潔感のある男性が好印象を持たれやすいと言われています。
+    stock_queries:
+      - man trimming hair grooming bathroom
+      - well groomed man clean shirt portrait
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: 姿勢を正す
+    caption: 背筋で自信が伝わる
+    narration: 第4位、姿勢を正すこと。背筋が伸びているだけで自信があるように見え、堂々とした印象を与えやすいと言われています。
+    stock_queries:
+      - man standing straight confident posture street
+      - man walking upright confident city
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: 明るい声であいさつ
+    caption: 第一声を明るく
+    narration: 第3位、明るい声であいさつすること。最初の一言が明るいだけで、話しかけやすい人だと感じてもらいやすいです。
+    stock_queries:
+      - man greeting smiling friendly handshake
+      - man saying hello cheerful office
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: 相手の目を見て話す
+    caption: 目を見ると誠実に映る
+    narration: 第2位、相手の目を見て話すこと。適度なアイコンタクトは、誠実で自信のある印象につながりやすいと言われています。
+    stock_queries:
+      - man eye contact talking person sincere
+      - two men conversation eye contact meeting
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: 自然な笑顔
+    caption: 笑顔が安心感を生む
+    narration: そして第1位、自然な笑顔。緊張をほぐすやわらかい笑顔は、初対面の警戒心をほどき、もう一度会いたいと思われやすいと言われています。
+    stock_queries:
+      - man warm natural smile portrait outdoors
+      - man genuine smile meeting new person
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '第一印象を良くする習慣 TOP5、1位は自然な笑顔 #Shorts'
+  description: |
+    第一印象がぐっと良くなる男の習慣 TOP5。
+    清潔感・姿勢・明るいあいさつなど、今日から始められる習慣を解説。
+    1位は自然な笑顔。
+    #Shorts #恋愛 #モテ #第一印象 #自分磨き
+  hook_caption: 1位は自然な笑顔

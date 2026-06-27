@@ -1,0 +1,65 @@
+id: love-first-impression-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 第一印象を決める心理 TOP5
+  subtitle: ""
+  narration: 出会って数秒で印象が決まる、第一印象を左右する心理トップ5。
+  duration_sec: 2.5
+  stock_query: man woman first meeting handshake smiling cafe
+hook:
+  narration: 第一印象は出会って数秒で決まり、その後も影響し続けると言われています。何が印象を左右するのか見ていきましょう。
+  stock_queries:
+    - two people meeting greeting smiling outdoor
+    - woman first impression nervous smile date
+    - man woman introduction eye contact cafe
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 服装と清潔感
+    caption: 中身の前に目に入る
+    narration: 第5位、服装と清潔感。話す前にまず目に入る要素で、相手の印象を大きく左右する傾向があると言われています。
+    stock_queries:
+      - well dressed man adjusting shirt mirror
+      - neat woman checking outfit getting ready
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: 声のトーン
+    caption: 内容より響き
+    narration: 第4位、声のトーン。話す内容そのものより、声の高さや響きが印象に残りやすいと心理学では言われています。
+    stock_queries:
+      - woman speaking gently smiling conversation
+      - man talking warm expression coffee shop
+    sfx_prompt: gentle tone chime
+  - rank: 3
+    ja_name: 姿勢と立ち振る舞い
+    caption: 自信は形に出る
+    narration: 第3位、姿勢と立ち振る舞い。背筋の伸びた落ち着いた所作は、自信があるように見られやすい傾向があるそうです。
+    stock_queries:
+      - confident woman good posture standing street
+      - man walking upright relaxed city sidewalk
+    sfx_prompt: soft rising chime
+  - rank: 2
+    ja_name: 笑顔
+    caption: 警戒を一瞬で解く
+    narration: 第2位、笑顔。自然な笑顔は相手の警戒心を和らげ、近づきやすい印象を作ると言われています。
+    stock_queries:
+      - woman bright natural smile greeting
+      - man friendly smile welcoming gesture cafe
+    sfx_prompt: bright cheerful chime
+  - rank: 1
+    ja_name: 目を見て話す
+    caption: 視線が信頼を生む
+    narration: そして第1位、目を見て話すこと。適度なアイコンタクトは誠実さや関心を伝え、第一印象を決める最大の要素になりやすいと言われています。
+    stock_queries:
+      - couple direct eye contact smiling conversation
+      - woman sincere eye contact listening date
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '第一印象を決める心理 TOP5、1位は目を見て話すこと #Shorts'
+  description: |
+    出会って数秒で決まる第一印象を左右する心理 TOP5。
+    1位は適度なアイコンタクト。
+    服装や笑顔より大事な、印象を決める要素を30秒で。
+    #Shorts #恋愛心理 #心理学 #第一印象 #恋愛
+  hook_caption: 1位は目を見て話すこと

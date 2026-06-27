@@ -1,0 +1,65 @@
+id: astro-black-hole-wonders-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: ブラックホールの不思議 TOP5
+  subtitle: ""
+  narration: 常識が通用しない、ブラックホールの不思議トップ5。
+  duration_sec: 2.5
+  stock_query: black hole accretion disk space rotating
+hook:
+  narration: ブラックホールは、宇宙で最も理解しがたい天体です。そこでは時間も光も、私たちの常識を裏切ります。
+  stock_queries:
+    - black hole bending light space
+    - swirling accretion disk black hole glowing
+    - deep space stars galaxy dark void
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: スパゲッティ化
+    caption: 体が麺のように引き伸ばされる
+    narration: 第5位、スパゲッティ化。ブラックホールに落ちると、強烈な重力差で、体が細長い麺のように引き伸ばされてしまいます。
+    stock_queries:
+      - object stretched into black hole space
+      - extreme gravity distortion space illustration
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: 時間の遅れ
+    caption: 近づくほど時間が止まる
+    narration: 第4位、時間の遅れ。ブラックホールに近づくほど時間はゆっくり進み、外から見ると、落ちる物体は止まって見えます。
+    stock_queries:
+      - clock distorted by gravity space
+      - time dilation near black hole illustration
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: ホーキング放射
+    caption: ブラックホールは蒸発する
+    narration: 第3位、ホーキング放射。ブラックホールはわずかにエネルギーを放ち、気の遠くなる時間をかけて、少しずつ蒸発していくと考えられています。
+    stock_queries:
+      - faint glowing radiation around black hole space
+      - black hole slowly fading in deep space
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: 超大質量ブラックホール
+    caption: 太陽の数十億倍の怪物
+    narration: 第2位、超大質量ブラックホール。ほとんどの銀河の中心には、太陽の数百万から数十億倍もの質量を持つ巨大な穴が潜んでいます。
+    stock_queries:
+      - supermassive black hole at galaxy center space
+      - giant black hole pulling stars galaxy
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: 事象の地平線
+    caption: 光すら戻れない境界
+    narration: そして第1位、事象の地平線。これを越えると光さえ抜け出せず、二度と戻れません。2019年、人類は初めてその姿の撮影に成功しました。
+    stock_queries:
+      - event horizon black hole glowing ring space
+      - first image of black hole orange ring
+    sfx_prompt: dramatic finale chime
+ja:
+  title: 'ブラックホールの不思議 TOP5、1位は光も戻れない事象の地平線 #Shorts'
+  description: |
+    常識が通用しない、ブラックホールの不思議をランキング形式で解説。
+    体が引き伸ばされるスパゲッティ化から、光すら戻れない事象の地平線まで。
+    宇宙で最も恐ろしい天体の正体に迫ります。
+    #Shorts #宇宙 #ブラックホール #事象の地平線 #相対性理論
+  hook_caption: 1位は光も戻れない事象の地平線

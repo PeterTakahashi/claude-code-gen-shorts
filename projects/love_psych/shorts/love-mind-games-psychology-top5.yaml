@@ -1,0 +1,65 @@
+id: love-mind-games-psychology-top5
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 駆け引きの心理学 TOP5
+  subtitle: ""
+  narration: 恋愛の駆け引きに隠れた、心理学で語られる仕組みトップ5。
+  duration_sec: 2.5
+  stock_query: man woman playful teasing smiling cafe date
+hook:
+  narration: 恋愛の駆け引きには心理学で説明される仕組みがあると言われています。ただし使いすぎは逆効果になりやすい点も見ていきましょう。
+  stock_queries:
+    - couple flirting playful glances coffee shop
+    - woman smiling looking away teasing date
+    - man woman playful tension eye contact cafe
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 希少性の原理
+    caption: 手に入りにくいほど惹かれる
+    narration: 第5位、希少性の原理。手に入りにくいものほど価値を感じやすいという心理が働くと言われています。ただし冷たくしすぎると逆効果になりやすいそうです。
+    stock_queries:
+      - woman walking away man watching wistful
+      - busy woman smiling checking schedule cafe
+    sfx_prompt: soft tense chime
+  - rank: 4
+    ja_name: ツァイガルニク効果
+    caption: 中途半端が記憶に残る
+    narration: 第4位、ツァイガルニク効果。話を途中で区切られると続きが気になり、記憶に残りやすい傾向があると心理学では言われています。
+    stock_queries:
+      - woman intrigued curious smiling conversation
+      - man thinking curious looking at phone message
+    sfx_prompt: low flat chime
+  - rank: 3
+    ja_name: 単純接触効果
+    caption: 会うほど好きになる
+    narration: 第3位、単純接触効果。会う回数が増えるほど好意も高まりやすいという仕組みで、駆け引きより素直に接する方が効く場面も多いそうです。
+    stock_queries:
+      - couple meeting repeatedly smiling familiar cafe
+      - two people greeting warmly happy reunion
+    sfx_prompt: soft warm chime
+  - rank: 2
+    ja_name: 好意の返報性
+    caption: 好意は好意で返ってくる
+    narration: 第2位、好意の返報性。向けられた好意には好意で返したくなる心理があり、駆け引きより素直な好意が信頼を生みやすいと言われています。
+    stock_queries:
+      - couple smiling exchanging warm glances date
+      - woman touched receiving kind gesture cafe
+    sfx_prompt: gentle rising chime
+  - rank: 1
+    ja_name: 一貫性が信頼を作る
+    caption: 駆け引きより誠実さ
+    narration: そして第1位、一貫性が信頼を作ること。態度をころころ変えるより、誠実で一貫した接し方こそが、長い目で最も人を惹きつけると言われています。
+    stock_queries:
+      - couple trusting calm conversation holding hands
+      - man woman sincere honest talk smiling cafe
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '駆け引きの心理学 TOP5、1位は一貫性が信頼を作ること #Shorts'
+  description: |
+    恋愛の駆け引きに隠れた心理学の仕組み TOP5。
+    1位は誠実で一貫した態度。
+    心理テクニックの使いすぎが逆効果になる理由も30秒で。
+    #Shorts #恋愛心理 #心理学 #駆け引き #恋愛
+  hook_caption: 1位は一貫性が信頼を作ること

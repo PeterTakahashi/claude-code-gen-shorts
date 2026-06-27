@@ -1,0 +1,65 @@
+id: menslove-conversation-attract-tips
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 会話で女性を惹きつけるコツ TOP5
+  subtitle: ""
+  narration: 会話で女性を自然に惹きつける、男のコツトップ5。
+  duration_sec: 2.5
+  stock_query: man talking woman smiling cafe conversation
+hook:
+  narration: 話が上手いより、話しやすい男がモテると言われています。今日から使える、会話のコツを集めました。
+  stock_queries:
+    - man laughing conversation woman coffee shop
+    - couple talking eye contact restaurant table
+    - man smiling listening attentively woman cafe
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 笑顔で相づちを打つ
+    caption: 相づちで安心感を作る
+    narration: 第5位、笑顔で相づちを打つこと。うなずきながら聞いてくれる男性には、女性が安心して話しやすいと言われています。
+    stock_queries:
+      - man nodding smiling listening woman
+      - man warm smile conversation cafe
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: 相手の言葉を広げる
+    caption: 質問で会話を広げる
+    narration: 第4位、相手の言葉を広げること。話を奪わず、それでどうなったのと興味を返す男性は、一緒にいて楽しいと感じてもらいやすいです。
+    stock_queries:
+      - man asking question woman engaged talk
+      - couple animated conversation table laughing
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: 名前で呼びかける
+    caption: 名前を呼ぶと距離が縮む
+    narration: 第3位、さりげなく名前で呼びかけること。会話の中で名前を入れると、特別感が生まれ、距離が縮まりやすいと言われています。
+    stock_queries:
+      - man talking woman friendly close conversation
+      - two people chatting warmly cafe window
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: 結論を急がない
+    caption: 否定せず最後まで聞く
+    narration: 第2位、結論を急がず最後まで聞くこと。途中で否定せず受け止めてくれる男性は、本音を話せる相手として信頼されやすいです。
+    stock_queries:
+      - man calmly listening woman serious talk
+      - couple deep conversation evening cafe
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: 自分のことも素直に話す
+    caption: 弱さも見せられる人
+    narration: そして第1位、自分のことも素直に話すこと。質問ばかりでなく、失敗談や本音も見せられる男性に、女性は心を開きやすいと言われています。
+    stock_queries:
+      - man sharing story smiling woman cafe
+      - couple laughing genuine conversation warm
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '会話で女性を惹きつけるコツ TOP5、1位は素直に自分を話すこと #Shorts'
+  description: |
+    会話で女性を自然に惹きつける男のコツ TOP5。
+    笑顔の相づち・話を広げる・名前で呼ぶなど、今日から使える会話術を解説。
+    1位は自分のことも素直に話すこと。
+    #Shorts #恋愛 #モテ #会話術 #男性心理
+  hook_caption: 1位は素直に自分を話すこと

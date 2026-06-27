@@ -101,6 +101,13 @@ try:
 except ImportError:
     kokoro_default_client = None  # kokoro_tts optional, only required if --language en
 
+# Irodori-TTS client: optional alternative Japanese backend (VoiceDesign / caption-driven).
+# Selected per-project via `voice.engine: irodori` in project.yaml; Aivis remains the default.
+try:
+    from .irodori_tts import default_client as irodori_default_client
+except ImportError:
+    irodori_default_client = None  # irodori_tts optional
+
 # Char description cache: {project_id: {char_id: combined_description_en}}
 _CHAR_CACHE: dict[str, dict[str, str]] = {}
 
@@ -552,7 +559,26 @@ def _tts_segment(
     """
     if out_path.exists() and not force:
         return out_path
-    if language == "ja":
+    if language == "ja" and getattr(project, "voice_engine", "aivis") == "irodori":
+        if irodori_default_client is None:
+            raise RuntimeError(
+                "Irodori-TTS client not available — install httpx and start the server "
+                "at tools/irodori-tts/start.sh (port 10104)."
+            )
+        actual_speed = float(speed) if speed is not None else float(project.narrator_voice_speed or 1.0)
+        endpoint = project.voice_endpoint
+        client = (
+            irodori_default_client().__class__(endpoint=endpoint)
+            if endpoint else irodori_default_client()
+        )
+        client.synthesize(
+            text=text, out_path=out_path,
+            caption=getattr(project, "narrator_voice_caption", None),
+            ref_wav=getattr(project, "narrator_voice_ref_wav", None),
+            gap_sec=float(getattr(project, "narrator_segment_gap_sec", 0.0) or 0.0),
+            speed=actual_speed,
+        )
+    elif language == "ja":
         style_id = int(project.narrator_voice_style_id or 0)
         actual_speed = float(speed) if speed is not None else float(project.narrator_voice_speed or 1.0)
         actual_pitch = float(pitch) if pitch is not None else float(
@@ -648,7 +674,10 @@ def _build_segments(
     mp3_paths: list[Path] = []
     for i, seg in enumerate(narration_cfg):
         out = work_dir / "narration" / f"seg_{i:02d}.mp3"
-        _tts_segment(project, seg["text"], out, force=force, speed=speed,
+        # Per-segment `speed` override (emotional pacing): excited lines can be
+        # faster than the global voice_speed. Falls back to the global speed.
+        seg_speed = float(seg["speed"]) if seg.get("speed") is not None else speed
+        _tts_segment(project, seg["text"], out, force=force, speed=seg_speed,
                      pitch=pitch, language=language, speaker=speaker)
         mp3_paths.append(out)
 

@@ -1,0 +1,59 @@
+id: math-shape-mysteries
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/math/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 図形にまつわる不思議 TOP5
+  subtitle: ''
+  narration: 図形にまつわる数学の不思議トップ5。
+  duration_sec: 2.5
+  clip: stock/math-shape-mysteries/title/v_envato_f61414b5.mp4
+entries:
+- rank: 5
+  ja_name: メビウスの帯
+  en_name: ''
+  caption: 表と裏がない帯
+  narration: 第5位、メビウスの帯。紙を一回ひねって輪にすると表と裏の区別が消え、フチに沿って指でなぞると二周してやっと元に戻ります。
+  duration_sec: 5.5
+  clip: stock/math-shape-mysteries/rank5__q0/v_envato_753bb657.mp4
+  clips:
+  - stock/math-shape-mysteries/rank5__q0/v_envato_753bb657.mp4
+  - stock/math-shape-mysteries/rank5__q1/v_envato_1294973a.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: クラインの壺
+  en_name: ''
+  caption: 内と外の区別がない
+  narration: 第4位、クラインの壺。内側と外側の境目がない容器で、本当の形は三次元には収まらず、四次元の世界でしか作ることができません。
+  duration_sec: 5.5
+  clip: stock/math-shape-mysteries/rank4__q1/v_envato_e1b07362.mp4
+  clips:
+  - stock/math-shape-mysteries/rank4__q1/v_envato_e1b07362.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: electronic shimmer
+- rank: 3
+  ja_name: 四色定理
+  en_name: ''
+  caption: どんな地図も4色で
+  narration: 第3位、四色定理。どんな地図でも隣り合う国を色分けするのにたった4色で足り、これは世界で初めてコンピュータを使って証明された定理です。
+  duration_sec: 5.5
+  clip: stock/math-shape-mysteries/rank3__q0/v_envato_5c4cc22f.mp4
+  clips:
+  - stock/math-shape-mysteries/rank3__q0/v_envato_5c4cc22f.mp4
+  - stock/math-shape-mysteries/rank3__q1/v_envato_c5aa6f40.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: rising sparkle
+hook:
+  narration: 表と裏の区別がない帯や、無限に伸び続けるフチを持つ図形。私たちの常識を裏切る、不思議な形たちを見ていきましょう。
+  duration_sec: 4.0
+  clips:
+  - stock/math-shape-mysteries/rank5__q0/v_envato_753bb657.mp4
+  - stock/math-shape-mysteries/rank4__q1/v_envato_e1b07362.mp4
+  - stock/math-shape-mysteries/rank3__q0/v_envato_5c4cc22f.mp4

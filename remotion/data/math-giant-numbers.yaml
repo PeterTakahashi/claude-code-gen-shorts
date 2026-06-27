@@ -1,0 +1,84 @@
+id: math-giant-numbers
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の声で、好奇心と驚きを込めて、テンポよく雑学を語る。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/math/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.4
+title:
+  text: 想像を絶する巨大な数 TOP5
+  subtitle: ''
+  narration: 想像を絶する巨大な数トップ5。
+  duration_sec: 2.5
+  clip: stock/math-giant-numbers/title/v_envato_1aaff002.mp4
+entries:
+- rank: 5
+  ja_name: グーゴル
+  en_name: ''
+  caption: 1の後にゼロ100個
+  narration: 第5位、グーゴル。1の後にゼロが100個並ぶ数で、観測できる宇宙すべての原子の数よりも、はるかに大きいのです。
+  duration_sec: 5.5
+  clip: stock/math-giant-numbers/rank5__q0/v_envato_9d8854ff.mp4
+  clips:
+  - stock/math-giant-numbers/rank5__q0/v_envato_9d8854ff.mp4
+  - stock/math-giant-numbers/rank5__q1/v_envato_cb5e113f.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: soft chime
+- rank: 4
+  ja_name: グーゴルプレックス
+  en_name: ''
+  caption: 宇宙に書ききれない
+  narration: 第4位、グーゴルプレックス。10をグーゴル回かけた、ゼロをグーゴル個並べる数で、全部書こうとしても宇宙には到底収まりきりません。
+  duration_sec: 5.5
+  clip: stock/math-giant-numbers/rank4__q0/v_envato_1854885e.mp4
+  clips:
+  - stock/math-giant-numbers/rank4__q0/v_envato_1854885e.mp4
+  - stock/math-giant-numbers/rank4__q1/v_envato_ebb94539.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: rising sparkle
+- rank: 3
+  ja_name: スキューズ数
+  en_name: ''
+  caption: 証明に現れた巨人
+  narration: 第3位、スキューズ数。素数研究の証明に現れた巨大な数で、かつては真面目な数学に登場した最大の数と呼ばれ、グーゴルプレックスさえ足元に及びません。
+  duration_sec: 5.5
+  clip: stock/math-giant-numbers/rank3__q0/v_envato_a570a8a1.mp4
+  clips:
+  - stock/math-giant-numbers/rank3__q0/v_envato_a570a8a1.mp4
+  - stock/math-giant-numbers/rank3__q1/v_envato_ddd44da6.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: electronic shimmer
+- rank: 2
+  ja_name: グラハム数
+  en_name: ''
+  caption: 桁数すら書けない
+  narration: 第2位、グラハム数。ある図形問題の答えの上限として現れた数で、あまりに巨大すぎて、専用の記号を使わなければ書き表すことすらできません。
+  duration_sec: 5.5
+  clip: stock/math-giant-numbers/rank2__q0/v_envato_acd5ec60.mp4
+  clips:
+  - stock/math-giant-numbers/rank2__q0/v_envato_acd5ec60.mp4
+  - stock/math-giant-numbers/rank2__q1/v_envato_5777e967.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: bright bell
+- rank: 1
+  ja_name: TREE(3)
+  en_name: ''
+  caption: グラハム数も点に見える
+  narration: そして第1位、ツリー・スリー。木の形を並べる遊びから生まれた数で、あの巨大なグラハム数でさえ、比べれば点のように小さく見える究極の数です。
+  duration_sec: 5.5
+  clip: stock/math-giant-numbers/rank1_tree-3_q0/v_envato_b96471d0.mp4
+  clips:
+  - stock/math-giant-numbers/rank1_tree-3_q0/v_envato_b96471d0.mp4
+  - stock/math-giant-numbers/rank1_tree-3_q1/v_envato_9ceb4e24.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime
+hook:
+  narration: 宇宙にある原子の数すら、軽く超えてしまう数があります。大きすぎて宇宙に書ききれない、桁外れの数を見ていきましょう。
+  duration_sec: 4.0
+  clips:
+  - stock/math-giant-numbers/hook_q0/v_envato_3863bbec.mp4
+  - stock/math-giant-numbers/hook_q1/v_envato_821fd29f.mp4
+  - stock/math-giant-numbers/hook_q2/v_envato_487563bb.mp4

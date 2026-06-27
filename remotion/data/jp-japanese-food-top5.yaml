@@ -1,0 +1,83 @@
+id: jp-japanese-food-top5
+voice_style_id: 1310138977
+voice_speed: 1.35
+scene_change_sfx: short whoosh transition swoosh, quick
+voice:
+  engine: irodori
+  endpoint: http://127.0.0.1:10104
+  caption: 明るく聞き取りやすい男性の語り口で、驚きと感心を込めて、テンポよく読み上げる。
+  ref_wav: /Users/apple/dev/claude-code/claude-code-gen-shorts/projects/japan_praise/irodori_samples/clone_ref2.wav
+  segment_gap_sec: 0.45
+title:
+  text: 世界が絶賛する日本食 TOP5
+  subtitle: ''
+  narration: 世界が絶賛する日本食、トップ5。
+  duration_sec: 2.5
+  clip: stock/jp-japanese-food-top5/title/v_envato_6fa1b3a9.mp4
+entries:
+- rank: 5
+  ja_name: 天ぷら
+  en_name: ''
+  caption: サクサクの揚げの芸術
+  narration: 第5位、天ぷら。薄い衣でサクッと揚げる繊細な技は、素材の味を生かす日本料理の真骨頂です。
+  duration_sec: 5.5
+  clip: stock/jp-japanese-food-top5/rank5__q0/v_envato_a7b128c9.mp4
+  clips:
+  - stock/jp-japanese-food-top5/rank5__q0/v_envato_a7b128c9.mp4
+  - stock/jp-japanese-food-top5/rank5__q1/v_envato_9d56b11c.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: sizzling oil fry, soft chime
+- rank: 4
+  ja_name: 和牛
+  en_name: ''
+  caption: 口の中でとろける霜降り
+  narration: 第4位、和牛。きめ細かい霜降りが口の中でとろけ、世界中の高級店が日本の牛肉を奪い合います。
+  duration_sec: 5.5
+  clip: stock/jp-japanese-food-top5/rank4__q0/v_envato_df682ea5.mp4
+  clips:
+  - stock/jp-japanese-food-top5/rank4__q0/v_envato_df682ea5.mp4
+  - stock/jp-japanese-food-top5/rank4__q1/v_envato_6016a293.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: steak sizzle, soft chime
+- rank: 3
+  ja_name: ラーメン
+  en_name: ''
+  caption: 一杯に詰まる職人の宇宙
+  narration: 第3位、ラーメン。何時間も煮込んだスープと自家製麺の一杯に、世界中の人が行列を作ります。
+  duration_sec: 5.5
+  clip: stock/jp-japanese-food-top5/rank3__q0/v_envato_0dca0f42.mp4
+  clips:
+  - stock/jp-japanese-food-top5/rank3__q0/v_envato_0dca0f42.mp4
+  - stock/jp-japanese-food-top5/rank3__q1/v_envato_aab61b01.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: broth bubbling, slurp ambient
+- rank: 2
+  ja_name: 寿司
+  en_name: ''
+  caption: 米と魚と職人技の結晶
+  narration: 第2位、寿司。新鮮なネタとシャリのバランスを握る職人技は、世界で最も真似される日本食です。
+  duration_sec: 5.5
+  clip: stock/jp-japanese-food-top5/rank2__q0/v_envato_11334b10.mp4
+  clips:
+  - stock/jp-japanese-food-top5/rank2__q0/v_envato_11334b10.mp4
+  - stock/jp-japanese-food-top5/rank2__q1/v_envato_6b5e681c.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: gentle chime, knife slice
+- rank: 1
+  ja_name: 和食（ユネスコ無形文化遺産）
+  en_name: ''
+  caption: 世界が認めた食文化そのもの
+  narration: そして第1位、和食。一汁三菜の美しさと健康さが評価され、ユネスコの無形文化遺産に登録されました。
+  duration_sec: 5.5
+  clip: stock/jp-japanese-food-top5/rank1__q0/v_envato_c73aa49b.mp4
+  clips:
+  - stock/jp-japanese-food-top5/rank1__q0/v_envato_c73aa49b.mp4
+  - stock/jp-japanese-food-top5/rank1__q1/v_envato_086d6008.mp4
+  clip_offset_sec: 0.0
+  sfx_prompt: dramatic finale chime, soft koto
+hook:
+  narration: ミシュランの星が世界一多い街は、実は東京です。世界中の食通をうならせる日本食を、トップ5で紹介します。
+  duration_sec: 4.0
+  clips:
+  - stock/jp-japanese-food-top5/hook_q0/v_envato_14ccab0e.mp4
+  - stock/jp-japanese-food-top5/hook_q1/v_envato_70adea60.mp4

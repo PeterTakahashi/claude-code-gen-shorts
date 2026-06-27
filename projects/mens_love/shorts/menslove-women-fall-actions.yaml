@@ -1,0 +1,65 @@
+id: menslove-women-fall-actions
+composition: remotion-toplist
+voice_speed: 1.35
+title:
+  text: 女性が惚れる男の行動 TOP5
+  subtitle: ""
+  narration: 女性が思わず惚れてしまう、男の行動トップ5。
+  duration_sec: 2.5
+  stock_query: confident man smiling well dressed portrait
+hook:
+  narration: 顔やお金よりも、女性は何気ない行動に惹かれると言われています。今日から真似できる、好印象の行動を集めました。
+  stock_queries:
+    - confident man smiling looking at camera
+    - couple laughing together on date cafe
+    - man listening to woman conversation attentively
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 約束の時間を守る
+    caption: 時間を守る＝信頼の証
+    narration: 第5位、約束の時間を守ること。当たり前のようで、きちんと守れる男性は、女性が安心して信頼しやすいと言われています。
+    stock_queries:
+      - man checking wristwatch waiting street
+      - man arriving on time meeting woman
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: さりげない気遣い
+    caption: 自然な気遣いに弱い
+    narration: 第4位、さりげない気遣い。歩く位置を車道側にする、ドアを押さえる。押し付けがましくない優しさに、女性は好印象を持ちやすいです。
+    stock_queries:
+      - man holding door open for woman
+      - couple walking city street evening
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: 話をちゃんと聞く
+    caption: 聞き上手はモテる
+    narration: 第3位、話をちゃんと聞くこと。答えを返すより、まず相手の言葉に耳を傾ける男性は、一緒にいて心地よいと感じてもらいやすいです。
+    stock_queries:
+      - man listening woman talking coffee shop
+      - couple deep conversation eye contact
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: 機嫌が安定している
+    caption: 感情が安定している人
+    narration: 第2位、いつも機嫌が安定していること。気分の浮き沈みが少なく穏やかな男性は、一緒にいて安心できると言われています。
+    stock_queries:
+      - calm man relaxed smiling outdoors
+      - man laughing relaxed with friends
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: 自分の世界を持っている
+    caption: 夢中になれる何かがある
+    narration: そして第1位、自分の世界を持っていること。仕事でも趣味でも、何かに夢中で打ち込む男性の横顔に、女性は強く惹かれやすいと言われています。
+    stock_queries:
+      - man focused working passion hobby
+      - man playing guitar concentrated studio
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '女性が惚れる男の行動 TOP5、1位は自分の世界を持つこと #Shorts'
+  description: |
+    女性が思わず惚れてしまう男の行動 TOP5。
+    顔やお金より、時間を守る・聞き上手・機嫌が安定など、今日から真似できる行動を解説。
+    1位は自分の世界を持っていること。
+    #Shorts #恋愛 #モテ #男性心理 #自分磨き
+  hook_caption: 1位は自分の世界を持つこと

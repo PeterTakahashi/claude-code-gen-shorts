@@ -1,0 +1,69 @@
+id: animals-biggest-top5
+composition: remotion-toplist
+voice_style_id: 1310138977
+voice_speed: 1.4
+title:
+  text: 世界一大きい動物 TOP5
+  subtitle: ""
+  narration: 世界一大きい動物、トップ5。
+  duration_sec: 2.5
+  stock_query: huge wild animals nature blue planet
+outro:
+  ja_main: 1位はクジラ
+  ja_sub: 体重180トン
+  duration_sec: 2.0
+  sfx_prompt: deep ocean finale chime, awe ambient, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: イリエワニ
+    en_name: Saltwater Crocodile
+    value: 1300
+    value_unit: kg
+    caption: 体長7m、現存最大の爬虫類
+    narration: 第5位、イリエワニ。体重1300キロ、体長7メートル。現存する爬虫類で最大です。
+    stock_query: saltwater crocodile swimming
+    sfx_prompt: deep crocodile growl, water splash
+  - rank: 4
+    ja_name: キリン
+    en_name: Giraffe
+    value: 1600
+    value_unit: kg
+    caption: 身長5.5m、世界一背が高い
+    narration: 第4位、キリン。体重1600キロ、身長5.5メートル。地上で最も背の高い動物です。
+    stock_query: giraffe walking savanna
+    sfx_prompt: gentle giraffe rumble, savanna ambient wind
+  - rank: 3
+    ja_name: アフリカゾウ
+    en_name: African Elephant
+    value: 6000
+    value_unit: kg
+    caption: 6トン、陸上最大の動物
+    narration: 第3位、アフリカゾウ。体重6トン、陸上で最大の動物です。
+    stock_query: african elephant herd walking
+    sfx_prompt: elephant trumpet call, low rumble
+  - rank: 2
+    ja_name: ジンベエザメ
+    en_name: Whale Shark
+    value: 36000
+    value_unit: kg
+    caption: 体長18m、世界最大の魚類
+    narration: 第2位、ジンベエザメ。体重36トン、体長18メートル。世界最大の魚類です。
+    stock_query: whale shark swimming underwater
+    sfx_prompt: deep underwater ambient, large fish movement
+  - rank: 1
+    ja_name: シロナガスクジラ
+    en_name: Blue Whale
+    value: 180000
+    value_unit: kg
+    caption: 体長30m、地球史上最大の動物
+    narration: そして第1位、シロナガスクジラ。体重180トン、体長30メートル。地球の歴史で、最大の生き物です。
+    stock_query: blue whale ocean surface
+    sfx_prompt: blue whale low call, deep ocean ambient
+ja:
+  title: '世界一大きい動物 TOP5、地球史上最大は #Shorts'
+  description: |
+    地球で最も大きな動物 TOP5。1位は史上最大の生き物・シロナガスクジラ。
+    陸海あわせた巨大生物ランキングを30秒で。
+    #Shorts #動物 #ランキング
+  hook_caption: 1位は体長30mの巨大生物

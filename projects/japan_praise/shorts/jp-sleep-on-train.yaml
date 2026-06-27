@@ -1,0 +1,85 @@
+id: jp-sleep-on-train
+parent_chapter: null
+panels:
+  - id: p1
+    prompt: |
+      Square 1:1 anime/webtoon style illustration filling the entire frame edge-to-edge.
+      The interior of a crowded Tokyo commuter train at night, many Japanese passengers
+      fast asleep in their seats and standing, heads nodding, bags resting loosely on
+      laps, while one wide-eyed Western male tourist with a backpack stands among them
+      utterly stunned at the sight, a small decorative English caption "ASLEEP IN TOKYO",
+      the visual of "an entire train fast asleep". Mid-shot. Clearly Tokyo Japan train
+      interior. Decorative English text only. No Japanese text.
+  - id: p2
+    prompt: |
+      Square 1:1 anime/webtoon style illustration filling the frame.
+      A dim, tense subway car in a Western city, a tired commuter clutching his bag with
+      both arms, eyes darting nervously, a shadowy pickpocket hand reaching toward a back
+      pocket in the background, gritty urban mood, the visual of "back home, sleeping means
+      getting robbed". Mid-shot. Clearly a foreign (non-Japanese) subway. Decorative
+      English text only. No Japanese text.
+  - id: p3
+    prompt: |
+      Square 1:1 anime/webtoon style illustration filling the frame.
+      A Japanese businessman in a suit fast asleep on a train seat, his smartphone resting
+      face-up on his thigh and an open bag beside him in plain sight, other passengers
+      calmly minding their own business, nobody paying attention to his belongings, bright
+      clean train interior, a small decorative English caption "NOBODY TOUCHES IT", the
+      visual of "phone in the open, completely safe". Mid-shot. Clearly Japanese train.
+      Decorative English text only. No Japanese text.
+  - id: p4
+    prompt: |
+      Square 1:1 anime/webtoon style infographic-style panel.
+      Clean modern infographic on a soft red-and-white Japanese background, a bold
+      decorative English headline "SAFEST BY FAR", a shield icon labeled in decorative
+      English "WORLD-LOW CRIME RATE" and a circular gauge filled to about 70 percent
+      labeled "70% OF LOST CASH RETURNED", clean educational infographic style, the visual
+      of "a country safe enough to sleep in public". Infographic composition. Decorative
+      English text only. No Japanese text.
+  - id: p5
+    prompt: |
+      Square 1:1 anime/webtoon style illustration filling the frame.
+      Late-night nearly-empty Japanese train, a slightly drunk salaryman who has overslept
+      his stop, a kind fellow passenger gently leaning in to wake him with a light touch on
+      the shoulder, the man's bag and phone still safely beside him, warm gentle lighting,
+      the visual of "a stranger looks out for you". Mid-shot. Clearly Japanese train at
+      night. Decorative English text only. No Japanese text.
+  - id: p6
+    prompt: |
+      Square 1:1 anime/webtoon style illustration filling the frame.
+      Peaceful close-up of a Japanese passenger sleeping serenely against a train window at
+      golden sunset, the warm glow of the passing city outside, a calm safe atmosphere, a
+      thin decorative English caption "WHY JAPAN?", the loop image of "trust as a culture".
+      Subject filling the square center for vertical short layout with blurred padding
+      above/below. Decorative English text only. No Japanese text.
+ja:
+  title: '日本の電車で爆睡する人々を見た外国人が、絶句した理由 #Shorts'
+  description: |
+    東京の満員電車で、誰もが無防備に眠っている。スマホも財布も出したまま。
+    母国ならあり得ないその光景が、なぜ日本では当たり前なのか——「眠れる国」の理由。
+
+    #Shorts #日本 #治安 #海外の反応 #電車
+  hook_caption: 電車で眠れる国、日本
+  series_brand: 電車で眠れる国
+  voice_speed: 1.4
+  narration:
+    - panel: p1
+      text: 東京の電車に乗った外国人が、ある光景に、言葉を失いました。
+      caption: 電車内の光景に絶句した外国人
+    - panel: p2
+      text: 彼の国では、電車で眠るなんてあり得ない。起きた時には、財布もスマホも、消えているからです。
+      caption: 母国では眠れば盗まれる
+    - panel: p3
+      text: ところが日本では、スマホを出したまま眠る人だらけ。なのに、誰一人、手を出さないんです。
+      caption: 無防備に眠っても誰も盗らない
+      speed: 1.7   # 驚きの転換点 — 前のめりに
+    - panel: p4
+      text: 日本の犯罪率は、世界でも最低水準。落とした現金でさえ、毎年40億円を超えて警察に届けられ、その約7割が、持ち主に戻る国です。
+      caption: 世界最低水準の犯罪率
+      speed: 1.5   # 事実の畳みかけ
+    - panel: p5
+      text: 終電で寝過ごしても、持ち物は無事。見知らぬ乗客が、そっと起こしてくれることさえあります。
+      caption: 寝過ごしても持ち物は無事
+    - panel: p6
+      text: なぜ、こんなに安心して眠れるのか。それは、見知らぬ誰かを信じられる、社会そのものだからです。
+      caption: 「他人を信じられる」社会
