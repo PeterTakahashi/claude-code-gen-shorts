@@ -31,13 +31,25 @@
 
 実際に運用しているチャンネルから（サムネをクリックすると動画が開きます）。
 
+### ストック動画フォーマット（Remotion + Pixabay / Envato）← デフォルト
+
+実写のストック映像を組み合わせ、アイコン・字幕アニメを重ねて作ります。
+
+| | 動画 | 再生数 |
+|---|---|---:|
+| [![](https://img.youtube.com/vi/Xzgp2CSDewI/hqdefault.jpg)](https://youtube.com/shorts/Xzgp2CSDewI) | [外国人が驚く日本の技術 TOP5、1位は新幹線](https://youtube.com/shorts/Xzgp2CSDewI) | 6,657 |
+| [![](https://img.youtube.com/vi/CgXuKwDIngg/hqdefault.jpg)](https://youtube.com/shorts/CgXuKwDIngg) | [地球に最も似た系外惑星 TOP5、1位は隣のプロキシマb](https://youtube.com/shorts/CgXuKwDIngg) | 4,736 |
+| [![](https://img.youtube.com/vi/p8Scy0yxVX8/hqdefault.jpg)](https://youtube.com/shorts/p8Scy0yxVX8) | [毒が強い動物 TOP5、1位はハコクラゲ](https://youtube.com/shorts/p8Scy0yxVX8) | 4,506 |
+| [![](https://img.youtube.com/vi/Y6c2VfXo9P4/hqdefault.jpg)](https://youtube.com/shorts/Y6c2VfXo9P4) | [世界一大きい動物 TOP5、地球史上最大は](https://youtube.com/shorts/Y6c2VfXo9P4) | 3,469 |
+
+### 静止画フォーマット（Gemini 画像 / アニメ調）
+
 | | 動画 | 再生数 |
 |---|---|---:|
 | [![](https://img.youtube.com/vi/LZBgDaeRwcU/hqdefault.jpg)](https://youtube.com/shorts/LZBgDaeRwcU) | [1990円フリースで社会現象を起こした男](https://youtube.com/shorts/LZBgDaeRwcU) | 8,832 |
 | [![](https://img.youtube.com/vi/BfcNnLQDvv0/hqdefault.jpg)](https://youtube.com/shorts/BfcNnLQDvv0) | [刑務所で1000冊読んだ男](https://youtube.com/shorts/BfcNnLQDvv0) | 5,198 |
 | [![](https://img.youtube.com/vi/AdqXXJzcSN4/hqdefault.jpg)](https://youtube.com/shorts/AdqXXJzcSN4) | [カモノハシは、生物学の常識を全部破る動物](https://youtube.com/shorts/AdqXXJzcSN4) | 5,104 |
 | [![](https://img.youtube.com/vi/lT05IM-V5Y0/hqdefault.jpg)](https://youtube.com/shorts/lT05IM-V5Y0) | [ドイツ人観光客が日本のトイレで泣いた理由](https://youtube.com/shorts/lT05IM-V5Y0) | 4,353 |
-| [![](https://img.youtube.com/vi/x7NvYVZbPEY/hqdefault.jpg)](https://youtube.com/shorts/x7NvYVZbPEY) | [ニュース系ショート（実写アバター + 日付バッジ）](https://youtube.com/shorts/x7NvYVZbPEY) | — |
 
 **実績（2026-06-07 時点）**
 
@@ -115,7 +127,7 @@ claude
 | やること | 内容 |
 |---|---|
 | **画像** | [aistudio.google.com](https://aistudio.google.com/apikey) で `GEMINI_API_KEY` を無料発行 → `.env.example` をコピーして `.env` を作り、貼る |
-| **音声** | [Aivis Speech](https://hub.aivis-project.com/)（日本語TTS・無料）をダウンロードしてローカル起動。立ち上げておくと Claude がそこに喋らせて音声を作る |
+| **音声** | **Irodori TTS**（日本語TTS・無料・男性ボイス）をローカル起動（ポート 10104）。立ち上げておくと Claude がそこに喋らせて音声を作る。※日本語の音声は **Irodori に統一**（Aivis は今後使いません） |
 | **指示書** | ジャンル別の「作り方」(Skill) はリポジトリに同梱済み。`/biography-webtoon` のように `/` で呼べます |
 
 ここまでで「動画を作る」ところまで動きます。**アップロードしたい人だけ ③ へ。**
@@ -225,9 +237,10 @@ Claude ＞ 修正しました。では生成します
 
 | Skill | 役割 |
 |---|---|
+| `/stock-video-shorts` | **汎用ショート（デフォルト）** — ストック動画＋Remotion（解説系/TOP5） |
 | `/biography-webtoon` | 偉人伝（アニメ調・人物の人生を圧縮） |
 | `/news-shorts` | ニュース系（実写・アバター冒頭・日付バッジ） |
-| `/youtube-shorts` | 汎用ショート（テーマ自由） |
+| `/youtube-shorts` | 汎用ショート（**静止画・アニメ調**で作りたいとき） |
 | `/cautionary-tale-webtoon` | 失敗談（住宅・お金・美容などの「後悔→回避法」） |
 | `/novel-to-webtoon` | 既存小説の縦スクロール webtoon 化 |
 | `/webtoon-scenario-design` | パネル設計のルール集 |
@@ -279,9 +292,12 @@ claude mcp list
 
 | 役割 | デフォルト | メモ |
 |---|---|---|
-| 画像生成 | Gemini 2.5 Flash Image (nanobanana) | $0.039/枚、Batch で 50% off。安定・速い |
-| 日本語音声 | Aivis Speech（ローカル・無料） | 英語は Kokoro、その他言語は Qwen3-TTS |
-| 動画合成 | ffmpeg | 字幕焼き付け・効果音ミックス |
+| 動画合成（デフォルト） | **Remotion**（React で動画を書く） | ストック動画＋アイコン/数式/字幕アニメを合成。`concept-explainer` / `toplist` |
+| ストック動画素材 | **Pixabay** / **Pexels**（無料API）・**Envato**（月額定額） | 9:16 にクロップして背景に。無料APIが基本、Envato は高品質・有料サブスク |
+| 画像生成（静止画方式） | Gemini 2.5 Flash Image (nanobanana) | $0.039/枚、Batch で 50% off。アニメ調にしたいとき |
+| 日本語音声 | **Irodori TTS**（ローカル・無料・男性ボイス） | 日本語は Irodori に統一（**Aivis は不使用**）。英語は Kokoro、その他言語は Qwen3-TTS |
+| 動画合成（静止画方式） | ffmpeg | 字幕焼き付け・効果音ミックス |
+| 効果音 / BGM | mixkit（SFX・帰属不要）／ Kevin MacLeod（BGM・CC-BY） | 合成は Remotion 側。BGM のクレジットは下記参照 |
 | アップロード | YouTube Data API v3 | quota 超過時は Playwright 経由でフォールバック |
 | 分析 | PostgreSQL + Redash（docker） | 再生数を日次同期して可視化 |
 | ニュース系の冒頭アバター（任意） | HeyGen Photo Avatar | 5秒のトーキングヘッド |
