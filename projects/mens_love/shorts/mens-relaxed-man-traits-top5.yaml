@@ -1,0 +1,59 @@
+id: mens-relaxed-man-traits-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 余裕がある男の特徴 TOP5
+  subtitle: ""
+  narration: 一緒にいて安心する、余裕がある男の特徴トップ5。
+  duration_sec: 2.5
+  stock_query: confident relaxed man portrait
+outro:
+  ja_main: 余裕は自分を満たすことから
+  ja_sub: 焦らず整える人が信頼される
+  duration_sec: 2.0
+  sfx_prompt: warm finale chime brief
+scene_change_sfx: short whoosh transition swoosh quick
+entries:
+  - rank: 5
+    ja_name: 即レスを焦らない
+    en_name: Not rushing every reply
+    caption: 返信に振り回されない
+    narration: 第5位、即レスを焦らないこと。連絡に追われず自分のペースを保てる男性は、心に余白があるように見え、落ち着いた印象を与えやすいと言われています。
+    stock_query: relaxed man checking phone calmly cafe
+    sfx_prompt: bright chime
+  - rank: 4
+    ja_name: 否定から入らない
+    en_name: Not starting with denial
+    caption: まず受け止める
+    narration: 第4位、否定から入らないこと。相手の意見をいったん受け止めてから話せる男性は、議論を勝ち負けにせず、心の余裕を感じさせやすいと言われています。
+    stock_query: man listening woman talking nodding cafe
+    sfx_prompt: bright chime
+  - rank: 3
+    ja_name: 沈黙を怖がらない
+    en_name: Comfortable with silence
+    caption: 間を埋めようとしない
+    narration: 第3位、沈黙を怖がらないこと。無理に話を続けようとせず、静かな時間も自然体で過ごせる男性は、一緒にいて気を使わせないと感じてもらいやすいです。
+    stock_query: couple sitting quietly comfortable park bench
+    sfx_prompt: bright chime
+  - rank: 2
+    ja_name: 自分の機嫌は自分でとる
+    en_name: Manages his own mood
+    caption: 感情を相手にぶつけない
+    narration: 第2位、自分の機嫌は自分でとること。疲れや苛立ちを相手にぶつけず、自分で立て直せる男性は、安定して安心できる存在だと感じてもらいやすいと言われています。
+    stock_query: calm man relaxed smiling outdoors
+    sfx_prompt: bright chime
+  - rank: 1
+    ja_name: 結果を急がない
+    en_name: Not rushing the outcome
+    caption: 相手の時間を尊重する
+    narration: そして第1位、結果を急がないこと。距離を一気に詰めようとせず、相手のペースを尊重して待てる男性に、人は安心と余裕を感じやすいと言われています。
+    stock_query: confident man smiling relaxed conversation date
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '余裕がある男の特徴 TOP5、1位は結果を急がないこと #Shorts'
+  description: |
+    一緒にいて安心する、余裕がある男の特徴 TOP5。
+    即レスを焦らない・否定から入らない・自分の機嫌は自分でとるなど、恋愛心理に基づいた落ち着きの作り方を解説。
+    1位は結果を急がず相手のペースを尊重すること。
+    #Shorts #恋愛 #モテ #男性心理 #自分磨き
+  hook_caption: 1位は結果を急がないこと

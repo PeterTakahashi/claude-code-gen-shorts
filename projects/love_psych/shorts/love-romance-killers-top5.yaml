@@ -1,0 +1,59 @@
+id: love-romance-killers-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 恋が冷めるNG行動 TOP5
+  subtitle: ""
+  narration: 気づかないうちに愛情を削っていく、恋が冷めるNG行動・トップ5。
+  duration_sec: 2.5
+  stock_query: couple arguing tense conversation cafe upset
+outro:
+  ja_main: 1位は批判と見下し
+  ja_sub: 四騎士の法則
+  duration_sec: 2.0
+  sfx_prompt: warm finale chime, intimate ambient, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 感謝を言わなくなる
+    en_name: Lack of Gratitude
+    caption: 当たり前にしてしまう
+    narration: 第5位、感謝を言わなくなる。ありがとうを伝え合うカップルほど関係満足度が高いと示されており、感謝の欠如は静かに愛情を削ります。
+    stock_query: couple sitting silent ignoring each other home evening
+    sfx_prompt: soft gentle chime
+  - rank: 4
+    ja_name: スマホばかり見る
+    en_name: Phubbing
+    caption: 会話中に画面を見る
+    narration: 第4位、スマホばかり見る。会話中に相手より画面を優先するファビングは、関係満足度を下げることが研究で示されています。
+    stock_query: woman looking at phone ignoring man dinner table
+    sfx_prompt: soft warm chime
+  - rank: 3
+    ja_name: 過度な束縛
+    en_name: Controlling Behavior
+    caption: 行動を縛りすぎる
+    narration: 第3位、過度な束縛。相手の自由を奪う統制的な行動は安心感ではなく不満と距離を生むと、関係研究で指摘されています。
+    stock_query: man checking woman phone jealous tense argument
+    sfx_prompt: bright warm chime
+  - rank: 2
+    ja_name: ネガティブが伝染する
+    en_name: Emotional Contagion
+    caption: 不機嫌が連鎖する
+    narration: 第2位、ネガティブが伝染する。不機嫌や愚痴は感情伝染で相手にも移り、ふたりの空気を重くしていくと言われています。
+    stock_query: couple frowning bad mood tense uncomfortable conversation
+    sfx_prompt: confident rising chime
+  - rank: 1
+    ja_name: 批判と見下し
+    en_name: The Four Horsemen
+    caption: 人格を否定する言い方
+    narration: そして第1位、批判と見下し。相手の人格を責める態度は、ゴットマンが別れを予測する四騎士の法則の中でも最も危険とされています。
+    stock_query: couple serious argument woman upset man dismissive
+    sfx_prompt: dramatic warm finale chime
+ja:
+  title: '恋が冷めるNG行動 TOP5、1位は批判と見下し #Shorts'
+  description: |
+    気づかないうちに愛情を削る、恋が冷めるNG行動 TOP5。
+    1位は批判と見下し、ゴットマンの四騎士の法則。
+    心理学で別れにつながると示された行動を30秒で。
+    #Shorts #恋愛心理 #恋愛 #心理学 #別れる原因
+  hook_caption: 1位は批判と見下し

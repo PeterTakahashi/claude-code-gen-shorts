@@ -1,0 +1,69 @@
+id: physics-coldest-extremes-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 宇宙で最も冷たいもの TOP5
+  subtitle: ""
+  narration: 想像を絶するほど冷たい、極限の低温ランキング、トップ5。
+  duration_sec: 2.5
+  stock_query: frozen ice crystals macro blue cinematic
+outro:
+  ja_main: 絶対零度より冷たい場所は存在しない
+  ja_sub: チャンネル登録で次の物理雑学へ
+  duration_sec: 2.0
+  sfx_prompt: deep finale chime brief
+scene_change_sfx: short whoosh transition swoosh quick
+entries:
+  - rank: 5
+    ja_name: ドライアイス
+    en_name: Dry ice (solid CO2)
+    value: -79
+    value_unit: ℃
+    caption: 触れると一瞬で凍る
+    narration: 第5位、ドライアイス。二酸化炭素が固まったもので、表面はおよそマイナス79度。液体にならず直接気体へと昇華します。
+    stock_query: dry ice fog vapor dark background
+    sfx_prompt: icy crackle whoosh
+  - rank: 4
+    ja_name: 南極の最低気温
+    en_name: Antarctic record low
+    value: -89
+    value_unit: ℃
+    caption: 地表で記録された最低気温
+    narration: 第4位、南極の最低気温。1983年、ボストーク基地でマイナス89度が観測されました。地表で記録された最も低い気温です。
+    stock_query: antarctica ice blizzard wind aerial
+    sfx_prompt: cold wind gust
+  - rank: 3
+    ja_name: 液体窒素
+    en_name: Liquid nitrogen
+    value: -196
+    value_unit: ℃
+    caption: 一瞬でバナナが凍る
+    narration: 第3位、液体窒素。沸点はおよそマイナス196度。花やバナナを浸すと、瞬時にカチカチに凍りつきます。
+    stock_query: liquid nitrogen pouring smoke laboratory
+    sfx_prompt: bubbling hiss chill
+  - rank: 2
+    ja_name: 宇宙の温度
+    en_name: Cosmic microwave background
+    value: -270
+    value_unit: ℃
+    caption: 何もない宇宙空間の温度
+    narration: 第2位、宇宙の温度。星のない宇宙空間は、宇宙背景放射によりおよそマイナス270度。絶対零度のすぐ近くです。
+    stock_query: deep space stars nebula cold blue
+    sfx_prompt: airy ethereal shimmer
+  - rank: 1
+    ja_name: 絶対零度
+    en_name: Absolute zero
+    value: -273
+    value_unit: ℃
+    caption: これより冷たい温度はない
+    narration: そして第1位、絶対零度。マイナス273.15度。原子の運動が最小になる究極の低温で、これより冷たい温度は存在しません。
+    stock_query: frozen blue ice crystal abstract macro
+    sfx_prompt: dramatic frozen finale chime
+ja:
+  title: '宇宙で最も冷たいもの TOP5、1位は究極の低温… #Shorts'
+  description: |
+    極限の低温ランキング TOP5。
+    1位はこれ以上冷たくなれない絶対零度、マイナス273度。
+    液体窒素から宇宙の温度まで、30秒で。
+    #Shorts #物理 #雑学 #science #ランキング
+  hook_caption: 1位は究極の低温マイナス273度

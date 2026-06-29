@@ -1,0 +1,68 @@
+id: animals-migration-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 世界一長旅をする動物 TOP5
+  subtitle: ""
+  narration: 世界一長旅をする動物、トップ5。
+  duration_sec: 2.5
+  stock_query: migrating wild animals long journey nature
+outro:
+  ja_main: 1位はキョクアジサシ
+  ja_sub: 年間およそ7万km
+  duration_sec: 2.0
+  sfx_prompt: soaring finale chime, gentle wind, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: オオカバマダラ
+    en_name: Monarch Butterfly
+    value: 4800
+    value_unit: km
+    caption: 数世代かけて大陸縦断
+    narration: 第5位、オオカバマダラ。数世代かけて、およそ4800キロを旅する蝶です。
+    stock_query: monarch butterfly migration swarm
+    sfx_prompt: soft fluttering wings, gentle breeze
+  - rank: 4
+    ja_name: ザトウクジラ
+    en_name: Humpback Whale
+    value: 8000
+    value_unit: km
+    caption: 餌場と繁殖地を8000km
+    narration: 第4位、ザトウクジラ。餌場と繁殖地の間を、およそ8000キロ回遊します。
+    stock_query: humpback whale swimming ocean
+    sfx_prompt: humpback whale song, deep ocean ambient
+  - rank: 3
+    ja_name: オサガメ
+    en_name: Leatherback Turtle
+    value: 20000
+    value_unit: km
+    caption: 太平洋を横断する巨大ガメ
+    narration: 第3位、オサガメ。太平洋を横断し、年間およそ2万キロを泳ぎ続けます。
+    stock_query: leatherback sea turtle swimming underwater
+    sfx_prompt: underwater ambient, slow gliding water movement
+  - rank: 2
+    ja_name: ハイイロミズナギドリ
+    en_name: Sooty Shearwater
+    value: 64000
+    value_unit: km
+    caption: 太平洋を8の字に縦断
+    narration: 第2位、ハイイロミズナギドリ。太平洋を8の字に飛び、年間およそ6万4000キロを移動します。
+    stock_query: sooty shearwater seabird flying over ocean
+    sfx_prompt: seabird calls, wind over open sea
+  - rank: 1
+    ja_name: キョクアジサシ
+    en_name: Arctic Tern
+    value: 70000
+    value_unit: km
+    caption: 北極と南極を毎年往復
+    narration: そして第1位、キョクアジサシ。北極と南極を往復し、年間およそ7万キロ。動物界で最も長い渡りです。
+    stock_query: arctic tern flying coast
+    sfx_prompt: tern calls, cold ocean wind, soaring whoosh
+ja:
+  title: '世界一長旅をする動物 TOP5、1位はキョクアジサシ #Shorts'
+  description: |
+    世界一長い距離を移動する動物 TOP5。1位はキョクアジサシ、年間およそ7万km。
+    地球を旅する生き物ランキングを30秒で。
+    #Shorts #動物 #ランキング #渡り
+  hook_caption: 1位は年間7万kmを移動

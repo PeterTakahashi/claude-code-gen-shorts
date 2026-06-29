@@ -1,0 +1,60 @@
+id: health-blood-vessel-foods-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 血管に良い食べ物 TOP5
+  subtitle: ""
+  narration: 血管に良いと言われる食べ物、トップ5。
+  duration_sec: 2.5
+  stock_query: fresh healthy vegetables and fish on table
+outro:
+  ja_main: 1位は青魚
+  ja_sub: 毎日の食事が血管を支える
+  duration_sec: 2.0
+  sfx_prompt: warm gentle finale chime, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: トマト
+    en_name: Tomatoes
+    caption: リコピンを含む赤い野菜
+    narration: 第5位、トマト。赤い色のもとリコピンを含み、彩りよく食事に取り入れやすい野菜です。サラダや煮込みで手軽に楽しめる、一般的な健康食材のひとつ。
+    stock_query: fresh ripe red tomatoes close up
+    sfx_prompt: light fresh produce tap, crisp
+  - rank: 4
+    ja_name: ナッツ類
+    en_name: Nuts
+    caption: 良質な脂質を含むおやつ
+    narration: 第4位、ナッツ類。アーモンドやくるみは良質な脂質を含み、間食として少量つまむのにぴったり。食べすぎない範囲で楽しむのが、よく勧められる食べ方です。
+    stock_query: assorted nuts almonds walnuts bowl
+    sfx_prompt: soft nut shake in bowl, light
+  - rank: 3
+    ja_name: 緑黄色野菜
+    en_name: Green leafy vegetables
+    caption: 葉物をたっぷり食卓に
+    narration: 第3位、緑黄色野菜。ほうれん草や小松菜などの葉物は、毎日の食卓に取り入れやすい定番。野菜中心の食事は、健康的な食生活の土台とされています。
+    stock_query: fresh green leafy vegetables spinach
+    sfx_prompt: crisp leafy vegetable rustle, light
+  - rank: 2
+    ja_name: 大豆製品
+    en_name: Soy foods
+    caption: 納豆や豆腐の植物性たんぱく
+    narration: 第2位、大豆製品。納豆や豆腐は植物性たんぱくを含み、和食に欠かせない食材です。手軽に一品増やせるのも、続けやすい食習慣のポイント。
+    stock_query: japanese tofu and natto soy food
+    sfx_prompt: soft kitchen plate set, gentle
+  - rank: 1
+    ja_name: 青魚
+    en_name: Oily fish
+    caption: サバ・イワシなどの脂ののった魚
+    narration: そして第1位、青魚。サバやイワシ、サンマなど脂ののった魚は、和食でなじみ深い食材です。週に数回、魚を食事に取り入れるのは、広く勧められる一般的な習慣です。
+    stock_query: grilled mackerel fish healthy meal
+    sfx_prompt: light sizzling fish pan, fresh
+ja:
+  title: '血管に良い食べ物 TOP5、1位は身近な○○ #Shorts'
+  description: |
+    血管に良いと言われる、一般的な食べ物 TOP5。
+    トマト、ナッツ、緑黄色野菜、大豆製品、そして1位は青魚。
+    毎日の食事で意識したい食材を30秒でチェック。
+    ※一般的な健康情報です。体調に不安がある場合は医師にご相談ください。
+    #Shorts #健康 #長寿
+  hook_caption: 1位は食卓の定番○○

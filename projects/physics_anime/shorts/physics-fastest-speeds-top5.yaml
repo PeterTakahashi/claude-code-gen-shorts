@@ -1,0 +1,68 @@
+id: physics-fastest-speeds-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 宇宙で速いもの TOP5
+  subtitle: ""
+  narration: 宇宙で最も速いもの、トップ5。
+  duration_sec: 2.5
+  stock_query: fast motion light streaks space abstract
+outro:
+  ja_main: 1位は光
+  ja_sub: 秒速30万km
+  duration_sec: 2.0
+  sfx_prompt: bright finale chime, cosmic shimmer, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 宇宙ステーション
+    en_name: Orbital Velocity (ISS)
+    value: 7.8
+    value_unit: km/s
+    caption: 秒速7.8km、地球を90分で一周
+    narration: 第5位、人工衛星の速さ。秒速7.8キロ。これだけ速いと地球の重力に引かれても落ちず、90分で地球を一周します。
+    stock_query: space station orbit earth view
+    sfx_prompt: smooth satellite hum, airy whoosh
+  - rank: 4
+    ja_name: 地球の公転
+    en_name: Earth's Orbital Speed
+    value: 30
+    value_unit: km/s
+    caption: 秒速30km、太陽を一年で一周
+    narration: 第4位、地球そのものの速さ。私たちは秒速30キロで太陽の周りを回っています。新幹線の約400倍の速さです。
+    stock_query: planet earth rotating space
+    sfx_prompt: deep space rumble, slow swoosh
+  - rank: 3
+    ja_name: 太陽系の公転
+    en_name: Solar System Galactic Orbit
+    value: 230
+    value_unit: km/s
+    caption: 秒速230km、銀河を2億年で一周
+    narration: 第3位、太陽系の速さ。太陽は秒速230キロで銀河の中心を回っています。一周するのに、なんと2億年かかります。
+    stock_query: milky way galaxy stars rotating
+    sfx_prompt: vast cosmic drone, low swell
+  - rank: 2
+    ja_name: 太陽風
+    en_name: Solar Wind
+    value: 700
+    value_unit: km/s
+    caption: 秒速700km、太陽から噴き出す粒子
+    narration: 第2位、太陽風。太陽から噴き出す粒子の流れで、速いときは秒速700キロ。これが地球に届くとオーロラが光ります。
+    stock_query: solar flare sun plasma eruption
+    sfx_prompt: high energy plasma hiss, sharp whoosh
+  - rank: 1
+    ja_name: 光
+    en_name: Speed of Light
+    value: 299792
+    value_unit: km/s
+    caption: 秒速30万km、自然界の最高速度
+    narration: そして第1位、光。秒速およそ30万キロ。1秒で地球を7周半します。これより速いものは、この宇宙には存在しません。
+    stock_query: light beam fiber optic fast streak
+    sfx_prompt: brilliant light burst, fast shimmer whoosh
+ja:
+  title: '宇宙で速いもの TOP5、1位は光速 #Shorts'
+  description: |
+    宇宙で最も速いもの TOP5。1位は秒速30万kmの光。
+    人工衛星から太陽風、そして自然界の限界速度・光まで30秒で。
+    #Shorts #物理 #雑学
+  hook_caption: 1位は秒速30万kmの光

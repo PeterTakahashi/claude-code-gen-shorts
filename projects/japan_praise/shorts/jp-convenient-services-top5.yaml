@@ -1,0 +1,59 @@
+id: jp-convenient-services-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 外国人が驚く日本の便利サービス TOP5
+  subtitle: ""
+  narration: 外国人が驚く日本の便利なサービス、トップ5。
+  duration_sec: 2.5
+  stock_query: tokyo convenience store night bright interior
+outro:
+  ja_main: 1位はコンビニ
+  ja_sub: 24時間なんでも揃う日常の拠点
+  duration_sec: 2.0
+  sfx_prompt: deep finale chime brief, soft register beep
+scene_change_sfx: short whoosh transition swoosh quick
+entries:
+  - rank: 5
+    ja_name: 自動販売機
+    en_name: Vending Machines
+    caption: 街中どこでも飲み物が買える
+    narration: 第5位、自動販売機。街のいたるところに設置され、温かい飲み物まで買える普及率は世界トップクラスです。
+    stock_query: rows of vending machines japan street
+    sfx_prompt: vending machine button beep, can drop
+  - rank: 4
+    ja_name: 宅配便
+    en_name: Takkyubin Delivery
+    caption: 時間指定も再配達も当たり前
+    narration: 第4位、宅配便。時間帯を指定でき、不在でも再配達してくれる丁寧さに、多くの外国人が驚きます。
+    stock_query: delivery driver parcel japan street truck
+    sfx_prompt: doorbell chime, paper rustle
+  - rank: 3
+    ja_name: 温水洗浄便座
+    en_name: Washlet Toilets
+    caption: トイレまでハイテクな国
+    narration: 第3位、温水洗浄便座。公共のトイレにも普及した快適さは、訪れた外国人が必ず話題にする日本らしさです。
+    stock_query: modern japanese toilet clean bathroom
+    sfx_prompt: soft electronic beep, gentle water
+  - rank: 2
+    ja_name: 駅の自動化
+    en_name: Smart Stations
+    caption: ICカード一枚で全国を移動
+    narration: 第2位、駅の便利さ。ICカード一枚で改札も買い物も済み、正確な時刻表とともにスムーズに移動できます。
+    stock_query: tokyo train station ticket gate ic card
+    sfx_prompt: ticket gate beep, station ambient
+  - rank: 1
+    ja_name: コンビニ
+    en_name: Convenience Stores
+    caption: 24時間なんでも揃う拠点
+    narration: そして第1位、コンビニ。食事も支払いもチケットも、24時間いつでも揃う便利さは世界が憧れる日常です。
+    stock_query: japan convenience store interior shelves night
+    sfx_prompt: dramatic finale chime, register beep
+ja:
+  title: '外国人が驚く日本の便利サービス TOP5、1位はコンビニ #Shorts'
+  description: |
+    海外の人が感動する日本の便利すぎるサービストップ5。
+    1位は24時間なんでも揃うコンビニ。
+    宅配便・温水洗浄便座・駅の自動化まで、日本の日常のすごさを30秒で。
+    #Shorts #日本 #海外の反応 #便利 #日本礼賛
+  hook_caption: 1位は24時間のコンビニ

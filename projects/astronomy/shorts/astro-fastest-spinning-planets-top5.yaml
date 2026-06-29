@@ -1,0 +1,69 @@
+id: astro-fastest-spinning-planets-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 自転が最も速い惑星 TOP5
+  subtitle: ""
+  narration: 自転が最も速い惑星、トップ5。
+  duration_sec: 2.5
+  stock_query: planets rotating solar system space
+outro:
+  ja_main: 1位は木星
+  ja_sub: 自転わずか約10時間
+  duration_sec: 2.0
+  sfx_prompt: deep cosmic finale chime, awe ambient, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 地球
+    en_name: Earth
+    value: 24
+    value_unit: 時間
+    caption: 自転周期24時間、私たちの一日
+    narration: 第5位、地球。自転周期は24時間。これが、私たちの一日の長さです。
+    stock_query: earth rotating from space blue planet
+    sfx_prompt: gentle ambient chime
+  - rank: 4
+    ja_name: 天王星
+    en_name: Uranus
+    value: 17.2
+    value_unit: 時間
+    caption: 約17時間、横倒しで回転
+    narration: 第4位、天王星。自転周期は約17時間。横倒しのまま、高速で回転している惑星です。
+    stock_query: uranus planet pale blue space
+    sfx_prompt: soft airy whoosh chime
+  - rank: 3
+    ja_name: 海王星
+    en_name: Neptune
+    value: 16.1
+    value_unit: 時間
+    caption: 約16時間、青い巨大惑星
+    narration: 第3位、海王星。自転周期は約16時間。深い青色の巨大惑星が、高速で自転しています。
+    stock_query: neptune blue planet deep space
+    sfx_prompt: deep cool ambient chime
+  - rank: 2
+    ja_name: 土星
+    en_name: Saturn
+    value: 10.7
+    value_unit: 時間
+    caption: 約10.7時間、巨体が高速回転
+    narration: 第2位、土星。自転周期はおよそ10.7時間。あの巨大な体を、一日かからず一回転させます。
+    stock_query: saturn planet rings space
+    sfx_prompt: smooth resonant chime
+  - rank: 1
+    ja_name: 木星
+    en_name: Jupiter
+    value: 9.9
+    value_unit: 時間
+    caption: 約10時間、太陽系最速の自転
+    narration: そして第1位、木星。自転周期はわずか約10時間。太陽系最大の惑星が、最速で自転しています。
+    stock_query: jupiter planet great red spot space
+    sfx_prompt: dramatic finale chime, deep resonance
+ja:
+  title: '自転が最も速い惑星 TOP5、1位は太陽系最大の木星 #Shorts'
+  description: |
+    自転が最も速い惑星をランキング形式で解説。
+    24時間の地球から、わずか約10時間で一回転する木星まで。
+    巨大な惑星ほど速く回るという、意外な事実に驚きます。
+    #Shorts #宇宙 #ランキング #惑星 #太陽系
+  hook_caption: 1位は約10時間で一回転する木星

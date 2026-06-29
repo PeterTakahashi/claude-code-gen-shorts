@@ -1,0 +1,60 @@
+id: animals-nocturnal-hunters-top5
+composition: remotion-toplist
+voice_style_id: 1310138977
+voice_speed: 1.4
+title:
+  text: 夜行性ハンター TOP5
+  subtitle: ""
+  narration: 闇夜を支配する最強ハンター、トップ5。
+  duration_sec: 2.5
+  stock_query: nocturnal predator hunting at night nature
+outro:
+  ja_main: 1位はフクロウ
+  ja_sub: 無音飛行の暗殺者
+  duration_sec: 2.0
+  sfx_prompt: short cinematic finale chime, success ding, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: アカギツネ
+    en_name: Red Fox
+    caption: 雪の下の獲物も聴き分ける
+    narration: 第5位、アカギツネ。優れた聴覚で、雪の下に隠れた獲物の位置を正確に突き止め、飛び込んで仕留めます。
+    stock_query: red fox hunting in snow
+    sfx_prompt: fox pounce on snow, soft crunch, quiet night ambience
+  - rank: 4
+    ja_name: ブチハイエナ
+    en_name: Spotted Hyena
+    caption: 狩りの大半を夜に行う
+    narration: 第4位、ブチハイエナ。死肉あさりのイメージとは裏腹に、獲物の多くを夜の闇に紛れて自ら狩る優秀なハンターです。
+    stock_query: spotted hyena africa
+    clip_offset_sec: 4
+    sfx_prompt: hyena cackle call, night savanna ambience
+  - rank: 3
+    ja_name: コウモリ
+    en_name: Bat
+    caption: 超音波で暗闇でも命中
+    narration: 第3位、コウモリ。超音波を発して跳ね返りを聞き取り、真っ暗闇でも飛ぶ虫を正確に捕らえます。
+    stock_query: bats flying at night
+    sfx_prompt: bat wings flutter, high-pitched echolocation clicks
+  - rank: 2
+    ja_name: ヒョウ
+    en_name: Leopard
+    caption: 夜の視力は人間の数倍
+    narration: 第2位、ヒョウ。夜間の視力は人間をはるかに上回り、闇に溶け込んで音もなく獲物に忍び寄ります。
+    stock_query: leopard prowling in the dark
+    sfx_prompt: leopard low growl, stealthy steps in grass
+  - rank: 1
+    ja_name: フクロウ
+    en_name: Owl
+    caption: 無音飛行、完全な闇の狩人
+    narration: そして第1位、フクロウ。羽音を消した無音飛行と、左右非対称の耳で、完全な暗闇でも獲物を一撃で仕留めます。
+    stock_query: owl flying at night
+    sfx_prompt: owl hoot, silent wing whoosh, night forest ambience
+ja:
+  title: '夜行性ハンター TOP5、闇夜の最強は #Shorts'
+  description: |
+    夜の闇を支配する最強ハンター TOP5。1位はフクロウ、無音飛行で完全な暗闇でも狩りをします。
+    フクロウ・ヒョウ・コウモリ・ハイエナ・キツネの夜の狩りを30秒で。
+    #Shorts #動物 #ランキング #夜行性
+  hook_caption: 1位は完全な闇で狩るハンター

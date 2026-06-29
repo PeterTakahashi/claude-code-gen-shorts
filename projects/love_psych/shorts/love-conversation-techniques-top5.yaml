@@ -1,0 +1,59 @@
+id: love-conversation-techniques-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 好かれる会話術 TOP5
+  subtitle: ""
+  narration: 会話だけで相手に好かれる、心理学的テクニックトップ5。
+  duration_sec: 2.5
+  stock_query: happy couple talking laughing coffee shop
+outro:
+  ja_main: 1位は自己開示の返報性
+  ja_sub: 打ち明けるほど距離が縮む
+  duration_sec: 2.0
+  sfx_prompt: warm finale chime, intimate ambient, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: あいづちと傾聴
+    en_name: Active Listening
+    caption: 話すより、ちゃんと聴く
+    narration: 第5位、あいづちと傾聴。自分が話すより相手の話に関心を向けて聴く人ほど、好意を持たれやすいと心理学では言われています。
+    stock_query: woman listening attentively nodding conversation cafe
+    sfx_prompt: soft gentle chime
+  - rank: 4
+    ja_name: オウム返し
+    en_name: Reflective Listening
+    caption: 相手の言葉を繰り返す
+    narration: 第4位、オウム返し。相手の言葉をそのまま返すバックトラッキングは、「理解してもらえた」という安心感を生むと言われています。
+    stock_query: two people talking smiling eye contact restaurant
+    sfx_prompt: soft warm chime
+  - rank: 3
+    ja_name: 名前を呼ぶ
+    en_name: Name Effect
+    caption: 人は自分の名前に弱い
+    narration: 第3位、名前を呼ぶこと。人は自分の名前を呼ばれると好意や親近感を抱きやすいと言われ、ネームコーリング効果と呼ばれます。
+    stock_query: man woman friendly conversation laughing outdoor
+    sfx_prompt: bright cheerful chime
+  - rank: 2
+    ja_name: 質問を重ねる
+    en_name: Question-Asking
+    caption: 深掘りの質問が好感を生む
+    narration: 第2位、質問を重ねること。相手の話に follow-up の質問を返す人ほど好かれやすいと、ハーバードの研究でも報告されています。
+    stock_query: couple deep conversation eye contact cafe table
+    sfx_prompt: confident rising chime
+  - rank: 1
+    ja_name: 自己開示の返報性
+    en_name: Self-Disclosure Reciprocity
+    caption: 打ち明けると相手も打ち明ける
+    narration: そして第1位、自己開示の返報性。自分の本音を少しずつ打ち明けると相手も打ち明け返し、距離が一気に縮むと言われています。
+    stock_query: couple intimate honest conversation holding hands
+    sfx_prompt: dramatic warm finale chime
+ja:
+  title: '好かれる会話術 TOP5、1位は自己開示の返報性 #Shorts'
+  description: |
+    会話だけで相手に好かれる心理学テクニック TOP5。
+    1位は自己開示の返報性。打ち明けるほど距離が縮む。
+    今日から使える科学的な会話術を30秒で。
+    #Shorts #恋愛心理 #会話術 #心理学 #恋愛
+  hook_caption: 1位は自己開示の返報性

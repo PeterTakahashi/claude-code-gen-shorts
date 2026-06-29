@@ -1,0 +1,59 @@
+id: money-saver-habits-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: お金が貯まる人の習慣 TOP5
+  subtitle: ""
+  narration: お金が貯まる人の習慣、トップ5。
+  duration_sec: 2.5
+  stock_query: piggy bank saving coins money
+outro:
+  ja_main: 1位は先取り貯蓄
+  ja_sub: 仕組みで自動的に貯める
+  duration_sec: 2.0
+  sfx_prompt: bright finale chime, uplifting, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 支出の把握
+    en_name: Tracking Spending
+    caption: 何に使ったかを見える化
+    narration: 第5位、支出の把握。家計簿やアプリで、お金の流れを見える化することが、すべての土台になります。
+    stock_query: person budgeting app smartphone notebook
+    sfx_prompt: soft pen tap, gentle page turn
+  - rank: 4
+    ja_name: 衝動買いを避ける
+    en_name: Avoiding Impulse Buys
+    caption: 一晩おいてから判断する
+    narration: 第4位、衝動買いを避ける。欲しいと思っても、一晩おいてから本当に必要か判断する人ほど、ムダが減る傾向があります。
+    stock_query: shopping cart online store screen
+    sfx_prompt: light cash register click, soft beep
+  - rank: 3
+    ja_name: 固定費の最適化
+    en_name: Optimizing Fixed Costs
+    caption: 大きな支出から見直す
+    narration: 第3位、固定費の最適化。通信費や保険など、毎月かかる大きな支出から見直すと、効果が長く続きます。
+    stock_query: household bills calculator desk review
+    sfx_prompt: paper rustle, calculator key press
+  - rank: 2
+    ja_name: 長期で考える
+    en_name: Long-term Thinking
+    caption: 時間を味方につける
+    narration: 第2位、長期で考える。短期の値動きに一喜一憂せず、時間を味方につける視点を持つ人ほど、資産を育てやすくなります。
+    stock_query: stock market chart screen long term
+    sfx_prompt: subtle rising tone, soft chime
+  - rank: 1
+    ja_name: 先取り貯蓄
+    en_name: Pay Yourself First
+    caption: 給料日に自動でよける
+    narration: そして第1位、先取り貯蓄。給料が入ったら、使う前に一定額を自動でよける。意志に頼らず仕組みで貯めるのが、最強の習慣です。
+    stock_query: bank savings deposit automatic transfer
+    sfx_prompt: bright coin drop, positive ding
+ja:
+  title: 'お金が貯まる人の習慣 TOP5 #Shorts'
+  description: |
+    お金が貯まる人が自然とやっている習慣 TOP5 を30秒で。1位は意志に頼らない「先取り貯蓄」。
+    今日から真似できる、お金が貯まる行動を優先度順に紹介します。
+    ※一般的な情報であり、特定の商品や投資成果を保証するものではありません。
+    #Shorts #お金 #貯金 #節約
+  hook_caption: 1位は仕組みで貯める習慣

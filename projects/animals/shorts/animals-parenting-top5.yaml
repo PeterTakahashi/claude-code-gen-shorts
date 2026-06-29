@@ -1,0 +1,65 @@
+id: animals-parenting-top5
+composition: remotion-toplist
+voice_style_id: 1310138977
+voice_speed: 1.4
+title:
+  text: 子育てがすごい動物 TOP5
+  subtitle: ""
+  narration: 愛がすごすぎる、子育ての達人たち、トップ5。
+  duration_sec: 2.5
+  stock_query: animal parents with their babies nature
+outro:
+  ja_main: 1位はコウテイペンギン
+  ja_sub: 極寒で4ヶ月絶食して卵を守る
+  duration_sec: 2.0
+  sfx_prompt: short cinematic finale chime, success ding, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: イリエワニ
+    en_name: Saltwater Crocodile
+    caption: 牙で赤ちゃんを優しく運ぶ
+    narration: 第5位、イリエワニ。獰猛なハンターですが、生まれた赤ちゃんを鋭い牙の口で傷つけず、優しく水辺まで運びます。
+    stock_query: saltwater crocodile in water
+    sfx_prompt: crocodile water splash, soft low growl
+  - rank: 4
+    ja_name: タツノオトシゴ
+    en_name: Seahorse
+    caption: 妊娠するのはオスのほう
+    narration: 第4位、タツノオトシゴ。妊娠して出産するのはオスで、お腹の袋で卵を守り、数百匹もの赤ちゃんを産み出します。
+    stock_query: seahorse swimming ocean
+    sfx_prompt: gentle underwater bubbles, soft chime
+  - rank: 3
+    ja_name: ゾウ
+    en_name: Elephant
+    value: 22
+    value_unit: ヶ月
+    caption: 妊娠22ヶ月、群れで子育て
+    narration: 第3位、ゾウ。妊娠期間はおよそ22ヶ月と長く、群れのメスたちが協力して一頭の子どもを大切に育てます。
+    stock_query: elephant herd with baby calf
+    sfx_prompt: elephant trumpet, herd footsteps on dry ground
+  - rank: 2
+    ja_name: オランウータン
+    en_name: Orangutan
+    value: 8
+    value_unit: 年
+    caption: 8年間も子に寄り添う母
+    narration: 第2位、オランウータン。母親は子どもをおよそ8年間も世話し続けます。これは人間以外で最も長い子育てです。
+    stock_query: orangutan mother and baby
+    sfx_prompt: orangutan call, gentle jungle ambience
+  - rank: 1
+    ja_name: コウテイペンギン
+    en_name: Emperor Penguin
+    value: -60
+    value_unit: ℃
+    caption: 氷点下60度で卵を守る父
+    narration: そして第1位、コウテイペンギン。オスは氷点下60度の極寒の中、四ヶ月間も絶食して、足の上で卵を温め続けます。
+    stock_query: emperor penguin with chick antarctica
+    sfx_prompt: emperor penguin call, antarctic blizzard wind
+ja:
+  title: '子育てがすごい動物 TOP5、愛が深すぎる #Shorts'
+  description: |
+    子育てがすごすぎる動物 TOP5。1位はコウテイペンギン、氷点下60度の極寒で4ヶ月絶食して卵を守ります。
+    ペンギン・オランウータン・ゾウ・タツノオトシゴ・ワニの感動の子育てを30秒で。
+    #Shorts #動物 #ランキング #子育て
+  hook_caption: 1位は氷点下60度で卵を守る父

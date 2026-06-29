@@ -500,7 +500,7 @@ const RankScene: React.FC<{
           </div>
         ) : null}
       </AbsoluteFill>
-      <CaptionBand text={seg.caption} y={1380} />
+      <CaptionBand text={seg.caption} y={value ? 1500 : 1380} />
       <Audio src={staticFile(seg.narration_file)} />
       {seg.sfx_file ? (
         <Audio src={staticFile(seg.sfx_file)} volume={0.45} />

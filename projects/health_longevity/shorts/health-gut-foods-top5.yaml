@@ -1,0 +1,60 @@
+id: health-gut-foods-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 腸に良い食べ物 TOP5
+  subtitle: ""
+  narration: 腸に良い食べ物、トップ5。
+  duration_sec: 2.5
+  stock_query: healthy fermented foods vegetables table
+outro:
+  ja_main: 1位はヨーグルト
+  ja_sub: 毎日の腸活を手軽に
+  duration_sec: 2.0
+  sfx_prompt: bright gentle finale chime, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: バナナ
+    en_name: Banana
+    caption: 食物繊維とオリゴ糖が豊富
+    narration: 第5位、バナナ。食物繊維とオリゴ糖を含み、手軽に食べられる。朝食に取り入れやすい、腸にやさしい果物です。
+    stock_query: fresh bananas healthy breakfast
+    sfx_prompt: soft fruit peel sound, light
+  - rank: 4
+    ja_name: 海藻
+    en_name: Seaweed
+    caption: 水溶性食物繊維がたっぷり
+    narration: 第4位、海藻。わかめやめかぶには水溶性食物繊維が多く含まれます。和食に欠かせない、お腹にうれしい食材です。
+    stock_query: seaweed wakame japanese dish bowl
+    sfx_prompt: light water ripple, fresh ambient
+  - rank: 3
+    ja_name: 納豆
+    en_name: Natto fermented soybeans
+    caption: 発酵食品で善玉菌をサポート
+    narration: 第3位、納豆。発酵食品で、食物繊維もたっぷり。毎日の食事に取り入れやすい、定番の腸活フードです。
+    stock_query: natto fermented soybeans bowl rice
+    sfx_prompt: sticky stir sound, soft bowl tap
+  - rank: 2
+    ja_name: 味噌・キムチ
+    en_name: Miso and kimchi
+    caption: 発酵パワーで毎日の腸活
+    narration: 第2位、味噌やキムチ。発酵食品を毎日少しずつ食べる。和食や韓国料理で手軽に続けられる腸活の味方です。
+    stock_query: kimchi fermented vegetables jar
+    sfx_prompt: light jar open, fresh crunchy ambient
+  - rank: 1
+    ja_name: ヨーグルト
+    en_name: Yogurt
+    caption: 善玉菌を手軽にチャージ
+    narration: そして第1位、ヨーグルト。善玉菌を手軽にとれる、腸活の定番。毎日続けやすいのが、一番のおすすめポイントです。
+    stock_query: yogurt bowl berries healthy breakfast
+    sfx_prompt: soft spoon scoop, gentle bright chime
+ja:
+  title: '腸に良い食べ物 TOP5、1位は毎日続けやすい定番 #Shorts'
+  description: |
+    お腹の調子を整えたい人に。一般的に腸に良いとされる食べ物 TOP5。
+    バナナ、海藻、納豆、味噌・キムチ、そして1位はヨーグルト。
+    発酵食品と食物繊維で手軽に腸活を30秒でチェック。
+    ※一般的な健康情報です。体調に不安がある場合は医師にご相談ください。
+    #Shorts #健康 #腸活
+  hook_caption: 1位は毎日続けやすい○○

@@ -1,0 +1,69 @@
+id: sports-iron-man-records-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 驚異の連続出場・鉄人記録 TOP5
+  subtitle: ""
+  narration: 驚異の連続出場、鉄人記録トップ5。
+  duration_sec: 2.5
+  stock_query: stadium crowd cheering sports arena lights
+outro:
+  ja_main: 1位はカル・リプケンJr
+  ja_sub: 2632試合連続出場
+  duration_sec: 2.0
+  sfx_prompt: triumphant finale chime, stadium ambient, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: ブレット・ファーヴ
+    en_name: Brett Favre
+    value: 297
+    value_unit: 試合
+    caption: NFLのQBで297試合連続先発
+    narration: 第5位、ブレット・ファーヴ。アメフトの司令塔として、297試合連続で先発出場した鉄人です。
+    stock_query: american football quarterback throwing stadium
+    sfx_prompt: hard football tackle impact, crowd roar
+  - rank: 4
+    ja_name: A.C.グリーン
+    en_name: A.C. Green
+    value: 1192
+    value_unit: 試合
+    caption: NBA歴代1位の1192試合連続出場
+    narration: 第4位、A.C.グリーン。バスケNBAで、1192試合連続出場というリーグ記録を打ち立てました。
+    stock_query: basketball player dunking court arena
+    sfx_prompt: basketball bounce and net swish, squeak
+  - rank: 3
+    ja_name: 金本知憲
+    en_name: Tomoaki Kanemoto
+    value: 1492
+    value_unit: 試合
+    caption: 連続フルイニング出場の世界記録
+    narration: 第3位、金本知憲。1492試合連続フルイニング出場という、ギネス世界記録を達成しました。
+    stock_query: baseball batter swinging stadium night
+    sfx_prompt: baseball bat crack hit, crowd cheer
+  - rank: 2
+    ja_name: 衣笠祥雄
+    en_name: Sachio Kinugasa
+    value: 2215
+    value_unit: 試合
+    caption: 日本プロ野球の連続出場記録
+    narration: 第2位、衣笠祥雄。日本プロ野球で2215試合連続出場。鉄人と呼ばれた不屈の男です。
+    stock_query: baseball player fielding ground stadium
+    sfx_prompt: baseball glove catch thud, infield ambient
+  - rank: 1
+    ja_name: カル・リプケンJr
+    en_name: Cal Ripken Jr.
+    value: 2632
+    value_unit: 試合
+    caption: 2632試合連続、MLB世界記録
+    narration: そして第1位、カル・リプケンJr。2632試合連続出場という、メジャーリーグの世界記録。誰も破れない鉄人の金字塔です。
+    stock_query: baseball stadium crowd celebration night
+    sfx_prompt: huge stadium ovation, triumphant ambient
+ja:
+  title: '驚異の連続出場・鉄人記録 TOP5、1位は2632試合連続 #Shorts'
+  description: |
+    ケガも疲れも乗り越え、出場し続けた鉄人たちの連続出場記録 TOP5。
+    1位はメジャーリーグの2632試合連続出場・カル・リプケンJr。
+    不屈の鉄人伝説を30秒で。
+    #Shorts #スポーツ #伝説 #ランキング #鉄人
+  hook_caption: 1位は2632試合連続出場

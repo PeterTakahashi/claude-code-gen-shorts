@@ -1,0 +1,67 @@
+id: astro-hottest-objects-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 宇宙で最も高温の天体 TOP5
+  subtitle: ""
+  narration: 宇宙で最も高温の天体、トップ5。
+  duration_sec: 2.5
+  stock_query: hot blue star sun closeup space
+outro:
+  ja_main: 1位はビッグバン直後の宇宙
+  ja_sub: 想像を絶する超高温
+  duration_sec: 2.0
+  sfx_prompt: deep cosmic finale chime, awe ambient, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 太陽の表面
+    en_name: Sun's Surface
+    value: 5500
+    value_unit: ℃
+    caption: 約5500度、地上の炎を超える
+    narration: 第5位、太陽の表面。温度は約5500度。地球上のどんな炎よりも、はるかに高温です。
+    stock_query: sun surface solar flare closeup
+    sfx_prompt: soft solar hum, warm chime
+  - rank: 4
+    ja_name: 青色巨星
+    en_name: Blue Giant Star
+    value: 40000
+    value_unit: ℃
+    caption: 表面約4万度、青白く輝く
+    narration: 第4位、青色巨星の表面。温度は約4万度。青白く輝く、宇宙でもとりわけ熱い恒星です。
+    stock_query: blue giant star glowing deep space
+    sfx_prompt: bright shimmering chime, energetic
+  - rank: 3
+    ja_name: 太陽の中心核
+    en_name: Sun's Core
+    value: 15000000
+    value_unit: ℃
+    caption: 約1500万度、核融合の炉
+    narration: 第3位、太陽の中心核。温度はおよそ1500万度。ここで核融合が起き、太陽は輝き続けています。
+    stock_query: sun core nuclear fusion concept space
+    sfx_prompt: deep rumbling pulse, intense
+  - rank: 2
+    ja_name: 超新星爆発
+    en_name: Supernova
+    value: 100000000000
+    value_unit: ℃
+    caption: 約1000億度、星の最期の閃光
+    narration: 第2位、超新星爆発。星が一生を終える瞬間、その中心は約1000億度に達します。
+    stock_query: supernova explosion deep space
+    sfx_prompt: huge explosion boom, energy burst
+  - rank: 1
+    ja_name: ビッグバン直後の宇宙
+    en_name: The Early Universe
+    caption: 宇宙誕生の瞬間、超高温の塊
+    narration: そして第1位、ビッグバン直後の宇宙。誕生の瞬間、宇宙全体が、想像を絶する超高温に満ちていました。
+    stock_query: big bang early universe cosmic explosion
+    sfx_prompt: dramatic cosmic finale boom, vast reverb
+ja:
+  title: '宇宙で最も高温の天体 TOP5、1位は宇宙誕生の瞬間 #Shorts'
+  description: |
+    宇宙で最も高温の天体をランキング形式で解説。
+    太陽の表面から超新星爆発、そしてビッグバン直後の超高温の宇宙まで。
+    桁外れの熱さに、思わず鳥肌が立ちます。
+    #Shorts #宇宙 #ランキング #太陽 #超新星
+  hook_caption: 1位はビッグバン直後の超高温

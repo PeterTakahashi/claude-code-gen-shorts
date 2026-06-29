@@ -1,0 +1,58 @@
+id: mens-cleanliness-habits-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 清潔感を上げる習慣 TOP5
+  subtitle: ""
+  narration: 女性が惹かれる、清潔感を上げる習慣トップ5。
+  duration_sec: 2.5
+  stock_query: well groomed confident man portrait smiling
+outro:
+  ja_main: 1位は爪と手元のケア
+  ja_sub: 一番見られている細部
+  duration_sec: 2.0
+  sfx_prompt: bright finale chime, uplifting, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 髪型を整える
+    en_name: Tidy Hairstyle
+    caption: 寝癖ゼロ、定期的にカット
+    narration: 第5位、髪型を整える。寝癖や伸びっぱなしの髪は清潔感を一気に下げます。月に一度のカットと朝のセットで印象は大きく変わります。
+    stock_query: man getting haircut barbershop
+    sfx_prompt: scissors snip, light hair styling sound
+  - rank: 4
+    ja_name: 体型と姿勢
+    en_name: Posture And Fitness
+    caption: 背筋を伸ばすだけで好印象
+    narration: 第4位、体型と姿勢。激しい筋トレは不要です。背筋を伸ばして立つだけで、自信があり清潔な印象を与えられます。
+    stock_query: man standing good posture confident
+    sfx_prompt: subtle posture straighten swoosh
+  - rank: 3
+    ja_name: 服のサイズとシワ
+    en_name: Well Fitted Clothes
+    caption: ジャストサイズ、アイロン必須
+    narration: 第3位、服のサイズとシワ。体に合ったジャストサイズで、シワのない服を選ぶこと。高い服より、手入れされた服のほうが清潔感は上です。
+    stock_query: man ironing clean shirt
+    sfx_prompt: fabric smoothing, light steam iron sound
+  - rank: 2
+    ja_name: 口元のケア
+    en_name: Oral Care
+    caption: 歯の白さと口臭対策
+    narration: 第2位、口元のケア。会話で必ず見られる部分です。歯磨きと歯科の定期検診、口臭ケアを習慣にするだけで好感度は大きく上がります。
+    stock_query: man smiling white teeth close up
+    sfx_prompt: gentle sparkle clean chime
+  - rank: 1
+    ja_name: 爪と手元
+    en_name: Clean Nails And Hands
+    caption: 短く整えた爪が決め手
+    narration: そして第1位、爪と手元。女性は意外なほど手元を見ています。爪を短く整え、ささくれをケアするだけで、細部まで気を配れる人だと伝わります。
+    stock_query: clean trimmed fingernails hands close up
+    sfx_prompt: soft finishing sparkle, polished chime
+ja:
+  title: '清潔感を上げる習慣 TOP5、女性が一番見るのは #Shorts'
+  description: |
+    女性が惹かれる「清潔感」を上げる習慣 TOP5。高い服やイケメンより、日々の手入れで印象は決まります。
+    1位は意外と見られている爪と手元のケア。今日からできる清潔感アップ術を30秒で。
+    #Shorts #恋愛 #モテ
+  hook_caption: 女性が一番見ているのは手元

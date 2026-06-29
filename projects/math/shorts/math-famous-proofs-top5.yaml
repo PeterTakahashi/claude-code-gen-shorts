@@ -1,0 +1,58 @@
+id: math-famous-proofs-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 伝説の証明 TOP5
+  subtitle: ""
+  narration: 数学史を変えた、伝説の証明トップ5。
+  duration_sec: 2.5
+  stock_query: mathematics chalkboard equations proof
+outro:
+  ja_main: 1位はフェルマーの最終定理
+  ja_sub: 余白が足りない、358年の難問
+  duration_sec: 2.0
+  sfx_prompt: bright finale chime, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: ルート2は無理数
+    en_name: Irrationality of √2
+    caption: 分数で表せないことの背理法
+    narration: 第5位、ルート2は無理数。もし分数で表せると仮定すると矛盾が生じる、という背理法の名作です。
+    stock_query: numbers data flowing dark abstract
+    sfx_prompt: soft marimba note, light
+  - rank: 4
+    ja_name: 素数は無限
+    en_name: Infinitude of Primes
+    caption: ユークリッドのエレガントな証明
+    narration: 第4位、素数は無限にある。ユークリッドは、素数が有限だと仮定すると新しい素数が作れてしまう、と鮮やかに示しました。
+    stock_query: prime numbers mathematics abstract glowing
+    sfx_prompt: warm bell tone, brief
+  - rank: 3
+    ja_name: 四色定理
+    en_name: Four Color Theorem
+    caption: 史上初、コンピュータによる証明
+    narration: 第3位、四色定理。どんな地図も四色で塗り分けられるという主張で、1976年、史上初めてコンピュータを使って証明されました。
+    stock_query: colorful map regions abstract geometric animation
+    sfx_prompt: playful pluck sound, quick
+  - rank: 2
+    ja_name: ポアンカレ予想
+    en_name: Poincaré Conjecture
+    caption: 解いた天才は賞を辞退した
+    narration: 第2位、ポアンカレ予想。ペレルマンが証明しましたが、フィールズ賞も百万ドルの賞金も受け取らず、姿を消しました。
+    stock_query: topology sphere shapes abstract 3d animation
+    sfx_prompt: crystalline ping, sharp
+  - rank: 1
+    ja_name: フェルマーの最終定理
+    en_name: Fermat's Last Theorem
+    caption: 余白が足りない、358年の難問
+    narration: そして第1位、フェルマーの最終定理。余白が足りないと書き残された謎は、約358年後、ワイルズによってついに証明されました。
+    stock_query: ancient mathematics manuscript equations abstract
+    sfx_prompt: warm finale chord, awe
+ja:
+  title: '伝説の証明 TOP5、1位は358年の難問フェルマー #Shorts'
+  description: |
+    数学史を変えた伝説の証明 TOP5。1位は余白の謎から358年、ワイルズが解いたフェルマーの最終定理。
+    ルート2の無理性・素数の無限・四色定理・ポアンカレ予想まで、天才たちの証明を30秒で。
+    #Shorts #数学 #雑学
+  hook_caption: 1位は358年解けなかった難問

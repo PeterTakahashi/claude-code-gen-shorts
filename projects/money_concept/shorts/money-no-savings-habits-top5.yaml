@@ -1,0 +1,59 @@
+id: money-no-savings-habits-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: お金が貯まらない人の習慣 TOP5
+  subtitle: ""
+  narration: お金が貯まらない人に共通する習慣、トップ5。
+  duration_sec: 2.5
+  stock_query: empty wallet no money hands
+outro:
+  ja_main: 1位は先に使ってしまう
+  ja_sub: 先取り貯金で仕組み化を
+  duration_sec: 2.0
+  sfx_prompt: bright finale chime, satisfying, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 支出を把握していない
+    en_name: Not Tracking Spending
+    caption: 何にいくら使ったか曖昧
+    narration: 第5位、支出を把握していない。何にいくら使ったか分からないままだと、ムダに気づけません。まずは見える化が出発点です。
+    stock_query: person budgeting calculator desk
+    sfx_prompt: soft question chime, light tap
+  - rank: 4
+    ja_name: コンビニ通いが多い
+    en_name: Frequent Convenience Buys
+    caption: 少額のついで買いが積み重なる
+    narration: 第4位、少額のついで買いが多い。一回は小さくても、積み重なると大きな金額になります。回数を意識するだけで変わります。
+    stock_query: convenience store shopping checkout
+    sfx_prompt: cash register ding, light pop
+  - rank: 3
+    ja_name: 目的のない買い物
+    en_name: Impulse Buying
+    caption: セールやポイントで衝動買い
+    narration: 第3位、目的のない買い物。セールやポイントに釣られて、必要でないものまで買ってしまいがちです。本当に要るか一呼吸おきましょう。
+    stock_query: shopping bags impulse purchase
+    sfx_prompt: bubbly pop, light swirl
+  - rank: 2
+    ja_name: 固定費を放置
+    en_name: Ignoring Fixed Costs
+    caption: 毎月の引き落としを見直さない
+    narration: 第2位、固定費を放置している。毎月自動で引き落とされる支出ほど見直されにくく、ムダが残りやすい部分です。
+    stock_query: household bills budgeting calculator desk
+    sfx_prompt: subtle low chime, soft click
+  - rank: 1
+    ja_name: 余ったら貯金
+    en_name: Saving What's Left
+    caption: 使った後に貯めようとする
+    narration: そして第1位、余ったら貯金。使った残りを貯めようとすると、たいてい残りません。先に貯める分を取り分ける、先取り貯金で仕組み化するのが王道です。
+    stock_query: piggy bank saving coins
+    sfx_prompt: bright digital chime, positive ding
+ja:
+  title: 'お金が貯まらない人の習慣 TOP5 #Shorts'
+  description: |
+    なぜか貯まらない人に共通する習慣を、優先度順にTOP5で30秒解説。
+    一つでも当てはまったら改善のチャンス。仕組みで貯める考え方を紹介します。
+    ※一般的な情報であり、特定の商品やサービスを推奨するものではありません。
+    #Shorts #お金 #貯金 #節約
+  hook_caption: 1位は余ったら貯金

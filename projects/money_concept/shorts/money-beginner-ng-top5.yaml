@@ -1,0 +1,59 @@
+id: money-beginner-ng-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 投資初心者のNG行動 TOP5
+  subtitle: ""
+  narration: 初心者がやりがちな、投資のNG行動トップ5。
+  duration_sec: 2.5
+  stock_query: stock market chart screen
+outro:
+  ja_main: 1位は一発逆転狙い
+  ja_sub: 長く続けることが最大の武器
+  duration_sec: 2.0
+  sfx_prompt: bright finale chime, satisfying, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 値動きの見すぎ
+    en_name: Checking Prices Too Often
+    caption: 毎日チェックで心が疲れる
+    narration: 第5位、値動きの見すぎ。価格を一日に何度も確認すると、短期の上下に振り回されて、冷静な判断がしにくくなりがちです。
+    stock_query: person worried looking at smartphone stock app
+    sfx_prompt: nervous soft beep, light tension
+  - rank: 4
+    ja_name: 一つに集中投資
+    en_name: No Diversification
+    caption: 卵は一つのカゴに盛らない
+    narration: 第4位、一つに集中投資。資産や銘柄を一点に偏らせると、そこが下がったときの影響が大きくなります。分散が基本です。
+    stock_query: eggs in one basket concept
+    sfx_prompt: soft thud, gentle warning tone
+  - rank: 3
+    ja_name: 雰囲気で買う
+    en_name: Buying on Hype
+    caption: 話題やSNSだけで判断
+    narration: 第3位、雰囲気で買う。話題になっているからという理由だけで判断すると、仕組みを理解しないまま買ってしまいがちです。
+    stock_query: person scrolling social media trends phone
+    sfx_prompt: bubbly pop, light swirl
+  - rank: 2
+    ja_name: 狼狽売り
+    en_name: Panic Selling
+    caption: 暴落で慌てて手放す
+    narration: 第2位、狼狽売り。価格が下がった不安だけで慌てて売ると、回復の局面を逃しやすくなります。方針を先に決めておくことが大切です。
+    stock_query: red declining stock market chart screen
+    sfx_prompt: dramatic low drop, tense sting
+  - rank: 1
+    ja_name: 一発逆転狙い
+    en_name: Get-Rich-Quick Mindset
+    caption: 短期で大きく増やそうとする
+    narration: そして第1位、一発逆転狙い。短期間で大きく増やそうとするほどリスクも高まります。時間をかけてコツコツ続ける姿勢が、初心者にとって最大の武器です。
+    stock_query: piggy bank saving coins
+    sfx_prompt: bright digital chime, positive ding
+ja:
+  title: '投資初心者がやりがちなNG行動 TOP5 #Shorts'
+  description: |
+    投資を始めたばかりの人がつまずきやすいNG行動を、優先度順にTOP5で30秒解説。
+    避けるだけで失敗が減る、考え方レベルのポイントだけを紹介します。
+    ※一般的な情報であり、特定の銘柄や商品を推奨するものではありません。
+    #Shorts #お金 #投資 #初心者
+  hook_caption: 1位は一発逆転狙い

@@ -1,0 +1,69 @@
+id: sports-winning-streaks-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 不滅の連勝記録 TOP5
+  subtitle: ""
+  narration: スポーツ史に残る、不滅の連勝記録トップ5。
+  duration_sec: 2.5
+  stock_query: stadium crowd cheering sport competition
+outro:
+  ja_main: 1位は555連勝
+  ja_sub: ジャハンギル・カーン
+  duration_sec: 2.0
+  sfx_prompt: epic finale chime brief
+scene_change_sfx: short whoosh transition swoosh quick
+entries:
+  - rank: 5
+    ja_name: ロッキー・マルシアノ
+    en_name: Rocky Marciano
+    value: 49
+    value_unit: 戦無敗
+    caption: 唯一の無敗のまま引退した王者
+    narration: 第5位、ロッキー・マルシアノ。ヘビー級王者として49戦無敗のまま引退した、ボクシング史上唯一の無敗チャンピオンです。
+    stock_query: boxing match two fighters ring
+    sfx_prompt: boxing bell and crowd cheer
+  - rank: 4
+    ja_name: 双葉山
+    en_name: Futabayama
+    value: 69
+    value_unit: 連勝
+    caption: 大相撲の最高連勝記録
+    narration: 第4位、双葉山。1936年から続いた69連勝は、今も大相撲の最高連勝記録として破られていません。
+    stock_query: sumo wrestlers match dohyo
+    sfx_prompt: heavy stomp and crowd roar
+  - rank: 3
+    ja_name: エドウィン・モーゼス
+    en_name: Edwin Moses
+    value: 122
+    value_unit: 連勝
+    caption: 9年以上122レース無敗
+    narration: 第3位、エドウィン・モーゼス。400メートルハードルで、9年以上にわたり122レース連続無敗を続けました。
+    stock_query: hurdles race athletics track stadium
+    sfx_prompt: starting gun and track crowd cheer
+  - rank: 2
+    ja_name: エステル・フェルヘール
+    en_name: Esther Vergeer
+    value: 470
+    value_unit: 連勝
+    caption: 引退まで10年間負け知らず
+    narration: 第2位、エステル・フェルヘール。車いすテニスで、引退するまでの約10年間、470連勝という前人未到の記録を残しました。
+    stock_query: wheelchair tennis player court
+    sfx_prompt: tennis ball hit and applause
+  - rank: 1
+    ja_name: ジャハンギル・カーン
+    en_name: Jahangir Khan
+    value: 555
+    value_unit: 連勝
+    caption: 史上最長の連勝記録
+    narration: そして第1位、ジャハンギル・カーン。スクワッシュで5年以上、555連勝。あらゆるスポーツで史上最長とされる、伝説の連勝記録です。
+    stock_query: squash player court racket
+    sfx_prompt: racket swing whoosh and crowd cheer
+ja:
+  title: '不滅の連勝記録 TOP5、1位は555連勝 #Shorts'
+  description: |
+    スポーツ史に残る、誰も超えられない連勝記録 TOP5。
+    1位はスクワッシュで5年以上負けなし、555連勝の大記録。
+    無敗の伝説を30秒で。
+    #Shorts #スポーツ #伝説 #連勝記録 #ランキング
+  hook_caption: 1位は555連勝

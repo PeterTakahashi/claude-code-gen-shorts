@@ -1,0 +1,58 @@
+id: mens-praise-ways-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 女性が喜ぶ褒め方 TOP5
+  subtitle: ""
+  narration: 女性が本当に喜ぶ、褒め方トップ5。
+  duration_sec: 2.5
+  stock_query: man complimenting woman cafe conversation smiling
+outro:
+  ja_main: 1位は内面を褒める
+  ja_sub: 努力や考え方に気づく
+  duration_sec: 2.0
+  sfx_prompt: warm finale chime, heartfelt, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 具体的に褒める
+    en_name: Be Specific
+    caption: 「かわいい」より細部を
+    narration: 第5位、具体的に褒める。ただ「かわいい」ではなく、どこがどう良いのかを伝えること。具体的なほど、ちゃんと見てくれていると感じてもらえます。
+    stock_query: two people talking smiling cafe
+    sfx_prompt: light positive ding
+  - rank: 4
+    ja_name: 変化に気づく
+    en_name: Notice Changes
+    caption: 髪型やネイルの変化を一言
+    narration: 第4位、変化に気づく。髪型やネイル、小さな変化に気づいて一言添えるだけで、関心を向けてくれていると伝わり、特別感が生まれます。
+    stock_query: woman new hairstyle smiling happy
+    sfx_prompt: gentle sparkle notice chime
+  - rank: 3
+    ja_name: 第三者の前で褒める
+    en_name: Praise In Public
+    caption: みんなの前でさりげなく
+    narration: 第3位、第三者の前で褒める。二人きりより、友人や同僚がいる場でさりげなく褒められると、信頼が増し、嬉しさも倍になります。
+    stock_query: group of friends laughing together
+    sfx_prompt: warm group laughter ambient
+  - rank: 2
+    ja_name: 比較せずに褒める
+    en_name: Praise Without Comparing
+    caption: 「誰より」ではなく「あなたが」
+    narration: 第2位、比較せずに褒める。「他の人より」ではなく、その人自身の良さを伝えること。他人と比べない褒め言葉ほど、心に深く響きます。
+    stock_query: man listening woman attentively conversation
+    sfx_prompt: soft sincere tone chime
+  - rank: 1
+    ja_name: 内面を褒める
+    en_name: Praise Inner Qualities
+    caption: 努力や考え方を認める
+    narration: そして第1位、内面を褒める。外見ではなく、努力や優しさ、考え方を認めること。内面を見てくれる人には、女性は深い安心と信頼を感じます。
+    stock_query: couple deep meaningful conversation smiling
+    sfx_prompt: heartfelt warm finishing chime
+ja:
+  title: '女性が喜ぶ褒め方 TOP5、本当に響くのは #Shorts'
+  description: |
+    女性が本当に喜ぶ褒め方 TOP5。お世辞ではなく、ちゃんと伝わる褒め方には順番があります。
+    1位は外見ではなく内面を褒めること。今日から使える褒め方のコツを30秒で。
+    #Shorts #恋愛 #モテ
+  hook_caption: 本当に響くのは内面を褒める一言

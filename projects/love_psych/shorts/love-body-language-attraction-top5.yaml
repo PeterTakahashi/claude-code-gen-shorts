@@ -1,0 +1,59 @@
+id: love-body-language-attraction-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 惹きつけるボディランゲージ TOP5
+  subtitle: ""
+  narration: 言葉より雄弁に好意を伝える、惹きつけるボディランゲージ・トップ5。
+  duration_sec: 2.5
+  stock_query: man woman flirting eye contact smiling cafe
+outro:
+  ja_main: 1位は軽いボディタッチ
+  ja_sub: ミダスタッチ効果
+  duration_sec: 2.0
+  sfx_prompt: warm finale chime, intimate ambient, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: オープンな姿勢
+    en_name: Open Posture
+    caption: 腕を組まない、体を開く
+    narration: 第5位、オープンな姿勢。腕や脚を組まず体を相手に開くと、心を許しているサインと受け取られやすいと言われています。
+    stock_query: relaxed man woman open posture talking park bench
+    sfx_prompt: soft gentle chime
+  - rank: 4
+    ja_name: アイコンタクト
+    en_name: Eye Contact
+    caption: 見つめ合うと惹かれ合う
+    narration: 第4位、アイコンタクト。見つめ合う時間が長いほど好意や親密さが高まると、複数の心理実験で示されています。
+    stock_query: man woman intense eye contact close conversation
+    sfx_prompt: soft warm chime
+  - rank: 3
+    ja_name: 前傾姿勢
+    en_name: Leaning In
+    caption: 体を相手に寄せる
+    narration: 第3位、前傾姿勢。相手のほうへ体を少し傾ける仕草は、関心と好意のサインとして伝わりやすいと言われています。
+    stock_query: happy couple laughing together coffee shop conversation
+    sfx_prompt: bright warm chime
+  - rank: 2
+    ja_name: デュシェンヌ・スマイル
+    en_name: Duchenne Smile
+    caption: 目元まで笑う本物の笑顔
+    narration: 第2位、デュシェンヌ・スマイル。口元だけでなく目元まで動く本物の笑顔は、信頼と魅力を強く高めると言われています。
+    stock_query: woman genuine warm smile eyes crinkle laughing
+    sfx_prompt: confident rising chime
+  - rank: 1
+    ja_name: 軽いボディタッチ
+    en_name: Midas Touch Effect
+    caption: 一瞬の接触で好感が上がる
+    narration: そして第1位、軽いボディタッチ。腕などへの一瞬の触れ合いが好感や承諾率を高めることが、ミダスタッチ効果として知られています。
+    stock_query: woman lightly touching man arm laughing date
+    sfx_prompt: dramatic warm finale chime
+ja:
+  title: '惹きつけるボディランゲージ TOP5、1位は軽いボディタッチ #Shorts'
+  description: |
+    言葉より雄弁に好意を伝えるボディランゲージ TOP5。
+    1位は軽いボディタッチ、ミダスタッチ効果。
+    科学的に魅力が上がる非言語テクニックを30秒で。
+    #Shorts #恋愛心理 #ボディランゲージ #心理学 #恋愛
+  hook_caption: 1位は軽いボディタッチ

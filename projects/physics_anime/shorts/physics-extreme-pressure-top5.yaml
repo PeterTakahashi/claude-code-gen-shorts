@@ -1,0 +1,65 @@
+id: physics-extreme-pressure-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 想像を絶する高圧 TOP5
+  subtitle: ""
+  narration: 物体を押しつぶす、とてつもない圧力のランキング、トップ5。
+  duration_sec: 2.5
+  stock_query: deep ocean dark abyss pressure cinematic
+outro:
+  ja_main: 中性子星の前では地球の核さえ軽い
+  ja_sub: チャンネル登録で次の物理雑学へ
+  duration_sec: 2.0
+  sfx_prompt: deep finale chime brief
+scene_change_sfx: short whoosh transition swoosh quick
+entries:
+  - rank: 5
+    ja_name: 深海の底
+    en_name: Mariana Trench
+    value: 1100
+    value_unit: 気圧
+    caption: 海面の約1100倍の圧力
+    narration: 第5位、深海の底。マリアナ海溝の最深部では、海面のおよそ1100倍、1100気圧もの水圧が体にのしかかります。
+    stock_query: deep sea abyss dark underwater
+    sfx_prompt: deep low rumble pressure
+  - rank: 4
+    ja_name: 地球の中心
+    en_name: Earth's inner core
+    value: 360
+    value_unit: 万気圧
+    caption: 鉄でさえ固まる超高圧
+    narration: 第4位、地球の中心。およそ360万気圧。この圧力のもとでは、高温でも鉄が固体のまま存在しています。
+    stock_query: planet earth core cross section glowing
+    sfx_prompt: heavy seismic boom
+  - rank: 3
+    ja_name: ダイヤモンドアンビル
+    en_name: Diamond anvil cell
+    caption: 実験室で作る最高の圧力
+    narration: 第3位、ダイヤモンドアンビル。2つのダイヤで挟み、実験室では数百万気圧を超える圧力を作り出し、物質の新しい姿を調べます。
+    stock_query: diamond gemstone macro light refraction
+    sfx_prompt: sharp metallic press clang
+  - rank: 2
+    ja_name: 太陽の中心
+    en_name: Solar core
+    value: 2500
+    value_unit: 億気圧
+    caption: 核融合を起こす圧力
+    narration: 第2位、太陽の中心。およそ2500億気圧。この凄まじい圧力と高温が、水素をヘリウムに変える核融合を支えています。
+    stock_query: sun surface solar flare closeup
+    sfx_prompt: roaring fusion swell
+  - rank: 1
+    ja_name: 中性子星の中心
+    en_name: Neutron star core
+    caption: スプーン一杯が数億トン
+    narration: そして第1位、中性子星の中心。原子がつぶれて中性子だけが詰まり、スプーン一杯がおよそ数億トン。宇宙で最も極端な高圧です。
+    stock_query: neutron star pulsar space abstract
+    sfx_prompt: dramatic cosmic finale chime
+ja:
+  title: '想像を絶する高圧 TOP5、1位は宇宙最強… #Shorts'
+  description: |
+    とてつもない圧力のランキング TOP5。
+    1位はスプーン一杯が数億トンになる中性子星の中心。
+    深海から太陽の中心まで、30秒で。
+    #Shorts #物理 #雑学 #science #ランキング
+  hook_caption: 1位は宇宙で最も極端な高圧

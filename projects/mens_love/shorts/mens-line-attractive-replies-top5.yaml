@@ -1,0 +1,59 @@
+id: mens-line-attractive-replies-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: LINEでモテる返し TOP5
+  subtitle: ""
+  narration: 好印象につながる、LINEでモテる返しトップ5。
+  duration_sec: 2.5
+  stock_query: man smiling looking at smartphone
+outro:
+  ja_main: 返信は量より心地よさ
+  ja_sub: 相手が返しやすい一言を
+  duration_sec: 2.0
+  sfx_prompt: warm finale chime brief
+scene_change_sfx: short whoosh transition swoosh quick
+entries:
+  - rank: 5
+    ja_name: 相手の言葉を拾って返す
+    en_name: Echoing her words
+    caption: ちゃんと読んでる感
+    narration: 第5位、相手の言葉を拾って返すこと。送られた内容の一部に触れてから返信すると、きちんと読んでくれていると伝わり、安心感を持ってもらいやすいと言われています。
+    stock_query: man reading text message smiling cafe
+    sfx_prompt: bright chime
+  - rank: 4
+    ja_name: 質問で会話を渡す
+    en_name: Passing the turn with a question
+    caption: 一方通行にしない
+    narration: 第4位、質問で会話を渡すこと。自分の話で終わらせず、軽い質問を添えると、相手も返信しやすくなり、やり取りが自然に続きやすいと言われています。
+    stock_query: woman smiling replying to phone message
+    sfx_prompt: bright chime
+  - rank: 3
+    ja_name: 共感を一言そえる
+    en_name: Adding a word of empathy
+    caption: わかる、を先に
+    narration: 第3位、共感を一言そえること。アドバイスより先に、それは大変だったね、と気持ちに触れる返しは、話を受け止めてもらえたと感じてもらいやすいです。
+    stock_query: man texting warm expression home
+    sfx_prompt: bright chime
+  - rank: 2
+    ja_name: 短くテンポよく返す
+    en_name: Keeping replies short and light
+    caption: 重くしない
+    narration: 第2位、短くテンポよく返すこと。長文で気持ちを詰め込みすぎず、軽やかにやり取りできると、相手の負担が減り、続けたいと思ってもらいやすいと言われています。
+    stock_query: woman laughing looking at phone couch
+    sfx_prompt: bright chime
+  - rank: 1
+    ja_name: ポジティブで締める
+    en_name: Closing on a positive note
+    caption: 次が楽しみになる
+    narration: そして第1位、ポジティブで締めること。また話そう、楽しみにしてる、と前向きな一言で終えると、次のやり取りへの良い余韻が残りやすいと言われています。
+    stock_query: man smiling happily holding smartphone
+    sfx_prompt: dramatic finale chime
+ja:
+  title: 'LINEでモテる返し TOP5、1位はポジティブで締めること #Shorts'
+  description: |
+    好印象につながる、LINEでモテる返し TOP5。
+    相手の言葉を拾う・質問で会話を渡す・共感を一言そえるなど、恋愛心理に基づいた返信のコツを解説。
+    1位はポジティブな一言で締めて良い余韻を残すこと。
+    #Shorts #恋愛 #モテ #男性心理 #LINE
+  hook_caption: 1位はポジティブで締めること
