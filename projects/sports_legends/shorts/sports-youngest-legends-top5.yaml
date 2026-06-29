@@ -1,0 +1,69 @@
+id: sports-youngest-legends-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 史上最年少の偉業 TOP5
+  subtitle: ""
+  narration: 史上最年少の偉業、トップ5。
+  duration_sec: 2.5
+  stock_query: young athlete celebrating victory stadium
+outro:
+  ja_main: 1位はナディア・コマネチ
+  ja_sub: 14歳で五輪10点満点
+  duration_sec: 2.0
+  sfx_prompt: bright triumphant finale chime, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: タイガー・ウッズ
+    en_name: Tiger Woods
+    value: 21
+    value_unit: 歳
+    caption: 21歳でマスターズ最年少優勝
+    narration: 第5位、タイガー・ウッズ。21歳で、ゴルフのマスターズを史上最年少で制覇しました。
+    stock_query: golfer swinging club green course
+    sfx_prompt: golf club swing and ball strike, light crowd
+  - rank: 4
+    ja_name: マイク・タイソン
+    en_name: Mike Tyson
+    value: 20
+    value_unit: 歳
+    caption: 20歳で史上最年少ヘビー級王者
+    narration: 第4位、マイク・タイソン。20歳で、ボクシング史上最年少のヘビー級世界王者になりました。
+    stock_query: boxer punching ring spotlight
+    sfx_prompt: heavy boxing glove impact, crowd roar
+  - rank: 3
+    ja_name: ボリス・ベッカー
+    en_name: Boris Becker
+    value: 17
+    value_unit: 歳
+    caption: 17歳でウィンブルドン最年少V
+    narration: 第3位、ボリス・ベッカー。17歳で、テニスのウィンブルドンを史上最年少で優勝しました。
+    stock_query: tennis player serving court grass
+    sfx_prompt: tennis ball racket hit, applause
+  - rank: 2
+    ja_name: ペレ
+    en_name: Pelé
+    value: 17
+    value_unit: 歳
+    caption: 17歳でW杯優勝・決勝ゴール
+    narration: 第2位、ペレ。17歳で、サッカーのワールドカップで優勝し、決勝でもゴールを決めました。
+    stock_query: soccer player scoring goal stadium crowd
+    sfx_prompt: soccer ball kick and net, roaring crowd
+  - rank: 1
+    ja_name: ナディア・コマネチ
+    en_name: Nadia Comăneci
+    value: 14
+    value_unit: 歳
+    caption: 14歳で五輪史上初の10点満点
+    narration: そして第1位、ナディア・コマネチ。14歳で、オリンピック体操史上初の10点満点を記録した、伝説の少女です。
+    stock_query: gymnast balance beam routine arena
+    sfx_prompt: graceful gymnastics landing, awe ambient cheer
+ja:
+  title: '史上最年少の偉業 TOP5、1位は14歳の伝説 #Shorts'
+  description: |
+    まだ十代で世界を驚かせた、史上最年少の偉業 TOP5。
+    1位は14歳でオリンピック史上初の10点満点を出したナディア・コマネチ。
+    神童たちの伝説を30秒で。
+    #Shorts #スポーツ #伝説 #ランキング #神童
+  hook_caption: 1位は14歳の伝説

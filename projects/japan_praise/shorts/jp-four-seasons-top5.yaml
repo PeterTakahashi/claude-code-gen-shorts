@@ -1,0 +1,59 @@
+id: jp-four-seasons-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 外国人が感動する日本の四季 TOP5
+  subtitle: ""
+  narration: 外国人が感動する、日本の四季の絶景、トップ5。
+  duration_sec: 2.5
+  stock_query: japan four seasons landscape nature
+outro:
+  ja_main: 1位は満開の桜
+  ja_sub: 一年で数日だけの絶景
+  duration_sec: 2.0
+  sfx_prompt: gentle finale chime, serene ambient, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 梅雨の紫陽花
+    en_name: Hydrangea in the Rainy Season
+    caption: 雨に濡れて青く輝く初夏の花
+    narration: 第5位、梅雨の紫陽花。6月、しとしと降る雨の中で青や紫に色づく花は、雨季すら美しい風景に変えます。
+    stock_query: japan hydrangea flowers rain temple
+    sfx_prompt: gentle rain ambient, soft drops
+  - rank: 4
+    ja_name: 冬の雪景色
+    en_name: Winter Snowscape
+    caption: 雪化粧した寺と温泉のある町
+    narration: 第4位、冬の雪景色。雪化粧した古都の寺や、湯けむりの上がる温泉街は、まるで絵画のようだと外国人を驚かせます。
+    stock_query: japan snow temple winter kyoto
+    sfx_prompt: soft wind, quiet snow ambient
+  - rank: 3
+    ja_name: 夏の花火大会
+    en_name: Summer Fireworks Festival
+    caption: 浴衣で楽しむ夜空の大輪
+    narration: 第3位、夏の花火大会。浴衣を着て夜空に咲く何千発もの花火を楽しむ夏祭りは、日本ならではの体験です。
+    stock_query: japan summer fireworks festival night
+    sfx_prompt: fireworks boom and crackle, crowd ambient
+  - rank: 2
+    ja_name: 秋の紅葉
+    en_name: Autumn Leaves
+    caption: 山も寺も赤と黄に染まる
+    narration: 第2位、秋の紅葉。11月、寺や山々が赤や黄色に染まる景色は、日本の秋を代表する絶景として世界中から人が訪れます。
+    stock_query: japan autumn leaves momiji temple
+    sfx_prompt: gentle wind, rustling leaves
+  - rank: 1
+    ja_name: 春の桜
+    en_name: Cherry Blossoms
+    caption: 一年で数日だけ咲き誇る
+    narration: そして第1位、春の桜。一年でわずか数日だけ満開になり、はらはらと散っていく桜は、日本の美意識そのものとして外国人を魅了します。
+    stock_query: japan cherry blossom sakura spring
+    sfx_prompt: gentle finale chime, petals breeze ambient
+ja:
+  title: '外国人が感動する日本の四季 TOP5、1位は満開の桜 #Shorts'
+  description: |
+    外国人が感動する日本の四季の絶景 TOP5。
+    1位は一年で数日だけ咲き誇る春の桜。
+    紅葉、花火、雪景色まで、四季のある国・日本の美しさを30秒で。
+    #Shorts #日本 #海外の反応 #四季 #日本礼賛
+  hook_caption: 1位は数日だけの絶景、満開の桜

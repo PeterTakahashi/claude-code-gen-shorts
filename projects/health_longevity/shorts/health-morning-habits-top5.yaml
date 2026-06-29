@@ -1,0 +1,60 @@
+id: health-morning-habits-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 朝にやると良い習慣 TOP5
+  subtitle: ""
+  narration: 朝にやると良いと言われる習慣、トップ5。
+  duration_sec: 2.5
+  stock_query: person stretching by window morning sunlight
+outro:
+  ja_main: 1位は朝日を浴びる
+  ja_sub: 朝の整え方で一日が変わる
+  duration_sec: 2.0
+  sfx_prompt: warm gentle finale chime, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 軽くストレッチする
+    en_name: Do light stretching
+    caption: 体をゆっくり伸ばして目覚める
+    narration: 第5位、軽くストレッチ。起きてすぐ体をゆっくり伸ばすと、気持ちよく一日を始めやすくなります。無理のない範囲で続けやすい、定番の朝習慣です。
+    stock_query: person stretching at home morning
+    sfx_prompt: soft calm ambient, gentle
+  - rank: 4
+    ja_name: 朝食をとる
+    en_name: Eat breakfast
+    caption: 一日のリズムを整える
+    narration: 第4位、朝食をとる。朝にきちんと食べることは、生活リズムを整える基本的な習慣として広く知られています。自分に合った量で続けるのが大切です。
+    stock_query: healthy breakfast bowl on table morning
+    sfx_prompt: light kitchen plate clink, gentle
+  - rank: 3
+    ja_name: 軽く体を動かす
+    en_name: Move your body lightly
+    caption: 散歩や家事でこまめに動く
+    narration: 第3位、軽く体を動かす。朝の散歩や家事でこまめに動くと、一日を活動的に始めやすくなります。無理のない運動を続けるのは、元気な人に共通する習慣です。
+    stock_query: person walking morning park sunlight
+    sfx_prompt: light footsteps outdoors, fresh morning ambient
+  - rank: 2
+    ja_name: コップ一杯の水を飲む
+    en_name: Drink a glass of water
+    caption: 起きたら水分をひとくち
+    narration: 第2位、コップ一杯の水。起きたらまず水分をとることは、習慣にしやすいシンプルな心がけです。毎朝の小さな積み重ねが、一日の調子づくりを支えます。
+    stock_query: pouring glass of water morning kitchen
+    sfx_prompt: soft water pour, light clink
+  - rank: 1
+    ja_name: 朝日を浴びる
+    en_name: Get morning sunlight
+    caption: 起きたらカーテンを開ける
+    narration: そして第1位、朝日を浴びる。起きたらカーテンを開けて光を取り入れる。朝に自然光を浴びることは、生活リズムを整える習慣として最もよく勧められています。
+    stock_query: morning sunlight through window curtains
+    sfx_prompt: warm bright ambient, gentle morning
+ja:
+  title: '朝にやると良い習慣 TOP5、1位は起きてすぐの○○ #Shorts'
+  description: |
+    一日を気持ちよく始める、一般的な朝の習慣 TOP5。
+    ストレッチ、朝食、軽い運動、水分補給、そして1位は朝日を浴びること。
+    今日から真似できる朝ルーティンを30秒でチェック。
+    ※一般的な健康情報です。体調に不安がある場合は医師にご相談ください。
+    #Shorts #健康 #長寿
+  hook_caption: 1位は起きてすぐの○○

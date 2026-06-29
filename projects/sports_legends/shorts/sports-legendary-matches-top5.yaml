@@ -1,0 +1,59 @@
+id: sports-legendary-matches-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 伝説の一戦 TOP5
+  subtitle: ""
+  narration: 世界を熱狂させた、伝説の一戦トップ5。
+  duration_sec: 2.5
+  stock_query: stadium crowd cheering sport night
+outro:
+  ja_main: 1位はWBC決勝
+  ja_sub: 日本が世界一
+  duration_sec: 2.0
+  sfx_prompt: epic finale chime brief
+scene_change_sfx: short whoosh transition swoosh quick
+entries:
+  - rank: 5
+    ja_name: マイアミの奇跡
+    en_name: Miracle of Miami
+    caption: 日本がブラジルを撃破
+    narration: 第5位、マイアミの奇跡。1996年アトランタ五輪で、日本がサッカー王国ブラジルを1対0で破った、歴史的な番狂わせです。
+    stock_query: soccer players celebrating goal stadium
+    sfx_prompt: soccer crowd roar cheer
+  - rank: 4
+    ja_name: イスタンブールの奇跡
+    en_name: Miracle of Istanbul
+    caption: 0対3から大逆転優勝
+    narration: 第4位、イスタンブールの奇跡。2005年チャンピオンズリーグ決勝で、前半0対3だったリバプールが後半に3点を返し、PK戦を制しました。
+    stock_query: soccer stadium crowd night lights
+    sfx_prompt: stadium roar and whistle
+  - rank: 3
+    ja_name: ミラクル・オン・アイス
+    en_name: Miracle on Ice
+    caption: 学生チームが無敵ソ連を撃破
+    narration: 第3位、ミラクル・オン・アイス。1980年レークプラシッド五輪で、アメリカの学生中心チームが、無敵を誇ったソ連を破った奇跡の一戦です。
+    stock_query: ice hockey game arena action
+    sfx_prompt: ice hockey crowd cheer and horn
+  - rank: 2
+    ja_name: なでしこ世界一
+    en_name: Nadeshiko Japan World Champions
+    caption: PK戦の末に初の世界一
+    narration: 第2位、なでしこジャパンの世界一。2011年女子ワールドカップ決勝で、アメリカをPK戦の末に破り、日本に初の優勝をもたらしました。
+    stock_query: women soccer players celebrating trophy
+    sfx_prompt: crowd cheer and celebration
+  - rank: 1
+    ja_name: WBC2023 決勝
+    en_name: WBC 2023 Final
+    caption: 最後の三振で世界一
+    narration: そして第1位、WBC2023の決勝。日本がアメリカを3対2で破り、最後は大谷翔平がトラウトを三振に取って、世界一を決めました。
+    stock_query: baseball pitcher throwing stadium night
+    sfx_prompt: baseball bat crack and stadium roar
+ja:
+  title: '伝説の一戦 TOP5、1位はWBC2023決勝 #Shorts'
+  description: |
+    世界を熱狂させた、スポーツ史に残る伝説の一戦 TOP5。
+    1位は大谷翔平の三振で幕を閉じた、WBC2023の決勝。
+    鳥肌の名勝負を30秒で。
+    #Shorts #スポーツ #伝説 #名勝負 #ランキング
+  hook_caption: 1位はWBC決勝

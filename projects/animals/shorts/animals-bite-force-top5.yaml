@@ -1,0 +1,68 @@
+id: animals-bite-force-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 噛む力が最強の動物 TOP5
+  subtitle: ""
+  narration: 噛む力が最強の動物、トップ5。
+  duration_sec: 2.5
+  stock_query: powerful wild predator teeth jaws
+outro:
+  ja_main: 1位はイリエワニ
+  ja_sub: 噛む力3700PSI
+  duration_sec: 2.0
+  sfx_prompt: heavy jaw snap finale, deep impact thud, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: ライオン
+    en_name: Lion
+    value: 650
+    value_unit: PSI
+    caption: 百獣の王の一撃、650PSI
+    narration: 第5位、ライオン。噛む力はおよそ650PSI。百獣の王の一撃です。
+    stock_query: lion roaring close up teeth
+    sfx_prompt: powerful lion roar, deep growl
+  - rank: 4
+    ja_name: ブチハイエナ
+    en_name: Spotted Hyena
+    value: 1100
+    value_unit: PSI
+    caption: 骨ごと噛み砕く顎
+    narration: 第4位、ブチハイエナ。噛む力はおよそ1100PSI。獲物の骨ごと噛み砕きます。
+    stock_query: spotted hyena feeding savanna
+    sfx_prompt: hyena cackle, bone crunch, low growl
+  - rank: 3
+    ja_name: カバ
+    en_name: Hippopotamus
+    value: 1800
+    value_unit: PSI
+    caption: 巨大な口で1800PSI
+    narration: 第3位、カバ。噛む力はおよそ1800PSI。哺乳類で最強クラスの顎です。
+    stock_query: hippopotamus open mouth river
+    sfx_prompt: deep hippo bellow, water splash
+  - rank: 2
+    ja_name: アメリカアリゲーター
+    en_name: American Alligator
+    value: 2980
+    value_unit: PSI
+    caption: 実測2980PSIの大顎
+    narration: 第2位、アメリカアリゲーター。実測された噛む力は、なんと2980PSIです。
+    stock_query: american alligator close up jaws
+    sfx_prompt: alligator hiss, heavy jaw snap, water splash
+  - rank: 1
+    ja_name: イリエワニ
+    en_name: Saltwater Crocodile
+    value: 3700
+    value_unit: PSI
+    caption: 実測史上最強3700PSI
+    narration: そして第1位、イリエワニ。実測された噛む力は3700PSI。地球上で最も強い顎を持つ動物です。
+    stock_query: saltwater crocodile jaws water
+    sfx_prompt: massive crocodile jaw snap, deep growl, water explosion
+ja:
+  title: '噛む力が最強の動物 TOP5、1位はイリエワニ #Shorts'
+  description: |
+    噛む力が最強の動物 TOP5。1位はイリエワニ、実測で噛む力3700PSI。
+    最強の顎を持つ生き物ランキングを30秒で。
+    #Shorts #動物 #ランキング #噛む力
+  hook_caption: 1位の噛む力は3700PSI

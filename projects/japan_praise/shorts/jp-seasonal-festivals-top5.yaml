@@ -1,0 +1,59 @@
+id: jp-seasonal-festivals-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 外国人が感動する日本の祭り TOP5
+  subtitle: ""
+  narration: 外国人が感動する日本の祭り、トップ5。
+  duration_sec: 2.5
+  stock_query: japanese summer festival lantern crowd night
+outro:
+  ja_main: 1位は青森ねぶた祭
+  ja_sub: 巨大な灯籠が街を練り歩く
+  duration_sec: 2.0
+  sfx_prompt: deep finale chime brief, festival taiko echo
+scene_change_sfx: short whoosh transition swoosh quick
+entries:
+  - rank: 5
+    ja_name: 秩父夜祭
+    en_name: Chichibu Night Festival
+    caption: 冬の夜空を彩る花火と山車
+    narration: 第5位、秩父夜祭。冬の澄んだ夜空に花火が上がり、豪華な山車が坂を引かれる、冬を代表する祭りです。
+    stock_query: japanese winter festival float fireworks night
+    sfx_prompt: distant fireworks boom, crowd cheer
+  - rank: 4
+    ja_name: 祇園祭
+    en_name: Gion Matsuri
+    caption: 京都の夏を彩る千年の山鉾
+    narration: 第4位、京都の祇園祭。千年以上続く伝統行事で、絢爛な山鉾が古都の街を巡行します。
+    stock_query: kyoto gion festival float parade summer
+    sfx_prompt: traditional flute, festival ambient
+  - rank: 3
+    ja_name: 阿波踊り
+    en_name: Awa Odori
+    caption: 徳島の街が踊りで埋まる夏
+    narration: 第3位、徳島の阿波踊り。鳴り物に合わせて踊り手が街を埋め尽くす、活気あふれる夏の風物詩です。
+    stock_query: japanese dance festival street performers summer
+    sfx_prompt: taiko drum rhythm, hand clap
+  - rank: 2
+    ja_name: 札幌雪まつり
+    en_name: Sapporo Snow Festival
+    caption: 巨大な雪像が並ぶ冬の祭典
+    narration: 第2位、札幌雪まつり。精巧な巨大雪像が立ち並び、世界中から観光客が集まる冬の祭典です。
+    stock_query: sapporo snow festival ice sculpture winter
+    sfx_prompt: gentle winter ambient, crowd murmur
+  - rank: 1
+    ja_name: 青森ねぶた祭
+    en_name: Aomori Nebuta Festival
+    caption: 巨大な灯籠が夜を練り歩く
+    narration: そして第1位、青森ねぶた祭。光り輝く巨大な灯籠が夜の街を練り歩き、その迫力は外国人を圧倒します。
+    stock_query: aomori nebuta festival giant lantern night
+    sfx_prompt: dramatic finale chime, taiko drum crescendo
+ja:
+  title: '外国人が感動する日本の祭り TOP5、1位は青森ねぶた #Shorts'
+  description: |
+    海外の人が一度は見たい日本の祭りトップ5。
+    1位は巨大な灯籠が夜を練り歩く青森ねぶた祭。
+    祇園祭・阿波踊り・雪まつりまで、日本の四季の祭りを30秒で。
+    #Shorts #日本 #海外の反応 #祭り #日本礼賛
+  hook_caption: 1位は巨大灯籠の青森ねぶた祭

@@ -263,10 +263,90 @@ def download(url: str, dest: Path) -> None:
                     f.write(chunk)
 
 
-def crop_vertical(src: Path, dst: Path, w: int = 1080, h: int = 1920) -> None:
-    """Center-crop the source to 9:16 (1080x1920 by default) using ffmpeg."""
-    # scale to cover, then crop center
-    vf = f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}"
+def _probe_dims(src: Path) -> tuple[int, int]:
+    """Return (width, height) of the source video, or (0, 0) on failure."""
+    try:
+        out = subprocess.run(
+            ["ffprobe", "-v", "error", "-select_streams", "v:0",
+             "-show_entries", "stream=width,height", "-of", "csv=p=0:s=x", str(src)],
+            check=True, capture_output=True, text=True,
+        ).stdout.strip()
+        w, h = out.split("x")[:2]
+        return int(w), int(h)
+    except Exception:
+        return 0, 0
+
+
+def _detect_subject_center_x(frame_path: Path, query: str) -> float | None:
+    """Use Gemini vision on a single frame to locate the query's main subject.
+    Returns its normalized horizontal centre (0..1), or None if not found / unavailable.
+    Only the FIRST frame is inspected (subject barely moves in a few-second clip),
+    keeping the recognition cost to one call per clip."""
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        return None
+    try:
+        from google import genai
+        from google.genai import types
+
+        client = genai.Client(api_key=key)
+        prompt = (
+            f'This is a single frame from a stock video found with the search query: "{query}". '
+            "Locate the MAIN subject of that query in the image. "
+            'Respond with ONLY a JSON object {"xmin":N,"xmax":N} giving the subject\'s horizontal '
+            "extent as integers 0-1000 (left=0, right=1000). "
+            "If that subject is NOT clearly visible in this frame, respond with exactly: null"
+        )
+        resp = client.models.generate_content(
+            model="gemini-2.5-flash",
+            contents=[
+                types.Part.from_bytes(data=frame_path.read_bytes(), mime_type="image/jpeg"),
+                prompt,
+            ],
+        )
+        txt = (resp.text or "").strip()
+        if txt.startswith("```"):
+            txt = txt.strip("`")
+            if txt.lower().startswith("json"):
+                txt = txt[4:]
+        txt = txt.strip()
+        if txt.lower() == "null" or not txt:
+            return None
+        bb = json.loads(txt)
+        cx = (float(bb["xmin"]) + float(bb["xmax"])) / 2.0 / 1000.0
+        return max(0.0, min(1.0, cx))
+    except Exception as ex:  # noqa: BLE001
+        print(f"  [warn] subject detect failed: {ex}", file=sys.stderr, flush=True)
+        return None
+
+
+def crop_vertical(src: Path, dst: Path, w: int = 1080, h: int = 1920, query: str | None = None) -> None:
+    """Crop the source to 9:16 (1080x1920). When `query` is given, detect the
+    subject on the first frame and position the crop window so the subject stays
+    in frame (instead of a blind centre-crop)."""
+    vf = f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}"  # default: centre
+    if query:
+        ow, oh = _probe_dims(src)
+        # subject-aware horizontal crop only matters for landscape-ish clips
+        scaled_w = round(ow * h / oh) if oh else 0
+        scaled_w -= scaled_w % 2
+        if scaled_w > w:
+            frame = dst.with_name(dst.stem + "_ff.jpg")
+            try:
+                subprocess.run(
+                    ["ffmpeg", "-y", "-ss", "0", "-i", str(src), "-map", "0:v:0",
+                     "-vframes", "1", str(frame)],
+                    check=True, capture_output=True,
+                )
+                center = _detect_subject_center_x(frame, query) if frame.exists() else None
+            except Exception:
+                center = None
+            finally:
+                frame.unlink(missing_ok=True)
+            if center is not None:
+                x = int(max(0, min(scaled_w - w, round(center * scaled_w - w / 2))))
+                vf = f"scale={scaled_w}:{h},crop={w}:{h}:{x}:0"
+                print(f"  subject@{center:.2f} -> crop x={x}/{scaled_w - w}", flush=True)
     cmd = [
         "ffmpeg",
         "-y",
@@ -326,7 +406,7 @@ def main() -> int:
                     v_path = out_dir / v_name
                     if not v_path.exists():
                         try:
-                            crop_vertical(raw_path, v_path)
+                            crop_vertical(raw_path, v_path, query=args.query)
                         except subprocess.CalledProcessError as ex:
                             v_path.unlink(missing_ok=True)
                             print(f"  [warn] crop failed for {h['id'][:8]}, skipping clip: {ex}",
@@ -371,7 +451,7 @@ def main() -> int:
             v_name = f"v_{i:02d}_{h['source']}_{h['id']}.mp4"
             v_path = out_dir / v_name
             if not v_path.exists():
-                crop_vertical(raw_path, v_path)
+                crop_vertical(raw_path, v_path, query=args.query)
             h["vertical_file"] = v_name
 
     meta_path = out_dir / "_meta.json"

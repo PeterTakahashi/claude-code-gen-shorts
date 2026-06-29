@@ -1,0 +1,58 @@
+id: math-genius-mathematicians-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 歴史上の天才数学者 TOP5
+  subtitle: ""
+  narration: 歴史を変えた天才数学者、トップ5。
+  duration_sec: 2.5
+  stock_query: mathematics chalkboard equations handwriting
+outro:
+  ja_main: 1位はガウス
+  ja_sub: 数学の王と呼ばれた男
+  duration_sec: 2.0
+  sfx_prompt: grand finale chime, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: アルキメデス
+    en_name: Archimedes
+    caption: 古代ギリシャ、円周率と積分の先駆者
+    narration: 第5位、アルキメデス。紀元前の古代ギリシャで、円周率を精密に評価し、積分の考え方を先取りしました。
+    stock_query: ancient greek geometry circle compass abstract
+    sfx_prompt: deep historic gong, brief
+  - rank: 4
+    ja_name: ラマヌジャン
+    en_name: Srinivasa Ramanujan
+    caption: 独学のインドの天才、無数の公式
+    narration: 第4位、ラマヌジャン。インドのほぼ独学の天才で、数千もの驚くべき公式を直感的に書き残しました。
+    stock_query: handwritten formulas notebook mathematics abstract
+    sfx_prompt: shimmering mystic tone, brief
+  - rank: 3
+    ja_name: ニュートン
+    en_name: Isaac Newton
+    caption: 微積分を創始した物理と数学の巨人
+    narration: 第3位、ニュートン。ライプニッツとは独立に微分積分を創始し、近代科学の土台を築きました。
+    stock_query: calculus equations physics motion abstract
+    sfx_prompt: resonant bell, brief
+  - rank: 2
+    ja_name: オイラー
+    en_name: Leonhard Euler
+    caption: 史上最多の業績、e^iπ+1=0
+    narration: 第2位、オイラー。史上最も多くの論文を残し、最も美しい等式と呼ばれる、eのiパイ乗足す1イコール0を導きました。
+    stock_query: complex numbers mathematics abstract glowing
+    sfx_prompt: elegant chime, brief
+  - rank: 1
+    ja_name: ガウス
+    en_name: Carl Friedrich Gauss
+    caption: 数学の王、整数論から幾何まで
+    narration: そして第1位、ガウス。整数論から幾何学まで幅広く革新し、数学の王と呼ばれました。少年期に1から100の和を一瞬で答えた逸話も有名です。
+    stock_query: number theory mathematics abstract elegant
+    sfx_prompt: grand finale chord, awe
+ja:
+  title: '歴史上の天才数学者 TOP5、数学の王は誰 #Shorts'
+  description: |
+    歴史を変えた天才数学者 TOP5。1位は「数学の王」ガウス。
+    アルキメデス・ラマヌジャン・ニュートン・オイラーまで、数学史の巨人を30秒で。
+    #Shorts #数学 #雑学
+  hook_caption: 1位は数学の王と呼ばれた天才

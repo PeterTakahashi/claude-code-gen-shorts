@@ -1,0 +1,69 @@
+id: astro-brightest-stars-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 夜空で最も明るい恒星 TOP5
+  subtitle: ""
+  narration: 太陽を除いて、夜空で最も明るく輝く恒星、トップ5。
+  duration_sec: 2.5
+  stock_query: bright stars night sky deep space
+outro:
+  ja_main: 1位はシリウス
+  ja_sub: 全天で最も明るい恒星
+  duration_sec: 2.0
+  sfx_prompt: deep finale chime, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: ベガ
+    en_name: Vega
+    value: 0.03
+    value_unit: 等級
+    caption: こと座、夏の夜空に輝く青白い星
+    narration: 第5位、ベガ。見かけの等級は0.03、こと座の青白い星で、七夕の織姫星としても知られています。等級は小さいほど明るい星です。
+    stock_query: blue white bright star night sky
+    sfx_prompt: soft sparkling chime
+  - rank: 4
+    ja_name: アークトゥルス
+    en_name: Arcturus
+    value: -0.05
+    value_unit: 等級
+    caption: うしかい座、オレンジ色の巨星
+    narration: 第4位、アークトゥルス。等級はマイナス0.05、うしかい座にあるオレンジ色に輝く巨星です。
+    stock_query: orange giant star deep space
+    sfx_prompt: soft chime
+  - rank: 3
+    ja_name: アルファ・ケンタウリ
+    en_name: Alpha Centauri
+    value: -0.27
+    value_unit: 等級
+    caption: 太陽系に最も近い恒星系
+    narration: 第3位、アルファ・ケンタウリ。等級はマイナス0.27、太陽系から最も近い、約4.3光年先にある恒星系です。
+    stock_query: binary stars glowing space
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: カノープス
+    en_name: Canopus
+    value: -0.74
+    value_unit: 等級
+    caption: りゅうこつ座、南天の白い超巨星
+    narration: 第2位、カノープス。等級はマイナス0.74、りゅうこつ座にある白く輝く超巨星で、南の空の目印です。
+    stock_query: brilliant white star night sky
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: シリウス
+    en_name: Sirius
+    value: -1.46
+    value_unit: 等級
+    caption: おおいぬ座、全天で最も明るい恒星
+    narration: そして第1位、シリウス。等級はマイナス1.46、おおいぬ座にあり、太陽を除けば全天で最も明るく輝く恒星です。
+    stock_query: brightest star twinkling night sky
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '夜空で最も明るい恒星 TOP5、1位はおおいぬ座のシリウス #Shorts'
+  description: |
+    太陽を除いて、夜空で最も明るく輝く恒星をランキング形式で解説。
+    こと座のベガから全天一明るいシリウスまで、見かけの等級で比較しました。
+    今夜、空を見上げたくなるはずです。
+    #Shorts #宇宙 #星 #天文 #ランキング
+  hook_caption: 1位は全天一明るいシリウス

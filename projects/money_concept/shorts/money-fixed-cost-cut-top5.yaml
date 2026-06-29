@@ -1,0 +1,59 @@
+id: money-fixed-cost-cut-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 見直すべき固定費 TOP5
+  subtitle: ""
+  narration: 今すぐ見直すべき固定費、トップ5。
+  duration_sec: 2.5
+  stock_query: household bills budgeting calculator desk
+outro:
+  ja_main: 1位は通信費
+  ja_sub: 一度見直せば毎月効く
+  duration_sec: 2.0
+  sfx_prompt: bright finale chime, satisfying, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: サブスク
+    en_name: Subscriptions
+    caption: 使っていない月額を棚卸し
+    narration: 第5位、サブスク。動画や音楽の月額サービスは、気づかないうちに増えがちです。使っていないものを一度すべて洗い出してみましょう。
+    stock_query: person using smartphone subscription apps screen
+    sfx_prompt: soft notification chime, light tap
+  - rank: 4
+    ja_name: 電気・ガス
+    en_name: Utilities
+    caption: 料金プランや契約先の比較を
+    narration: 第4位、電気とガス。契約プランや会社を比較するだけで、使い方を変えずに負担を抑えられる場合があります。
+    stock_query: home electricity meter utility
+    sfx_prompt: subtle electric hum, soft click
+  - rank: 3
+    ja_name: 保険
+    en_name: Insurance
+    caption: 必要な保障だけに絞る
+    narration: 第3位、保険。本当に必要な保障に絞ることが基本です。重複や過剰な特約がないか、定期的に確認しましょう。
+    stock_query: insurance documents signing desk
+    sfx_prompt: paper rustle, soft pen stroke
+  - rank: 2
+    ja_name: 住居費
+    en_name: Housing Cost
+    caption: 家賃やローンは金額が大きい
+    narration: 第2位、住居費。家賃やローンは金額が大きいぶん、見直せたときの効果も大きい固定費です。
+    stock_query: apartment keys rent house model
+    sfx_prompt: warm low chime, key jingle
+  - rank: 1
+    ja_name: 通信費
+    en_name: Mobile & Internet
+    caption: 料金プランの見直しで負担減
+    narration: そして第1位、通信費。スマホやネットの料金プランは、見直すと毎月の負担を継続的に抑えやすい代表的な固定費です。
+    stock_query: smartphone mobile plan screen hand
+    sfx_prompt: bright digital chime, positive ding
+ja:
+  title: '今すぐ見直すべき固定費 TOP5 #Shorts'
+  description: |
+    家計改善の第一歩は固定費の見直しから。効果が続きやすい固定費 TOP5 を30秒で。
+    一度見直すだけで毎月効いてくる支出を、優先度順に紹介します。
+    ※一般的な情報であり、特定の契約や商品を推奨するものではありません。
+    #Shorts #お金 #節約 #家計
+  hook_caption: 1位は毎月効く固定費

@@ -1,0 +1,68 @@
+id: physics-hottest-things-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 宇宙で一番熱いもの TOP5
+  subtitle: ""
+  narration: 宇宙で一番熱いもの、トップ5。
+  duration_sec: 2.5
+  stock_query: extreme heat fire plasma glowing abstract
+outro:
+  ja_main: 1位は超新星爆発
+  ja_sub: 1000億℃
+  duration_sec: 2.0
+  sfx_prompt: explosive finale boom, deep shimmer, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 溶岩
+    en_name: Lava
+    value: 1200
+    value_unit: ℃
+    caption: 1200℃、地球の地下から噴き出す
+    narration: 第5位、溶岩。およそ1200℃。岩を溶かすほどの熱さですが、これでもランキングでは最下位です。
+    stock_query: volcano lava flow eruption
+    sfx_prompt: deep lava bubbling rumble, fiery hiss
+  - rank: 4
+    ja_name: 太陽の表面
+    en_name: Sun's Surface
+    value: 5500
+    value_unit: ℃
+    caption: 5500℃、あらゆる物質が気体になる
+    narration: 第4位、太陽の表面。約5500℃。この温度では、地球上のどんな金属も一瞬で蒸発してしまいます。
+    stock_query: sun surface closeup solar
+    sfx_prompt: roaring solar fire, warm drone
+  - rank: 3
+    ja_name: 稲妻
+    en_name: Lightning Bolt
+    value: 30000
+    value_unit: ℃
+    caption: 3万℃、太陽の表面の5倍
+    narration: 第3位、稲妻。瞬間的に3万℃。なんと太陽の表面の5倍も熱く、空気を一気に膨らませてゴロゴロという雷の音が鳴ります。
+    stock_query: lightning storm slow motion
+    sfx_prompt: sharp thunder crack, electric zap
+  - rank: 2
+    ja_name: 太陽の中心
+    en_name: Sun's Core
+    value: 15000000
+    value_unit: ℃
+    caption: 1500万℃、核融合が起きる炉
+    narration: 第2位、太陽の中心。1500万℃。ここで水素がぶつかり合う核融合が起き、太陽は光り続けています。
+    stock_query: nuclear fusion plasma core abstract
+    sfx_prompt: intense fusion hum, deep energy swell
+  - rank: 1
+    ja_name: 超新星爆発
+    en_name: Supernova
+    value: 100000000000
+    value_unit: ℃
+    caption: 1000億℃、星の最期の大爆発
+    narration: そして第1位、超新星爆発。星が一生を終えるときの大爆発で、中心は1000億℃に達します。このとき、金や銀などの重い元素が生まれます。
+    stock_query: supernova explosion star space
+    sfx_prompt: massive cosmic explosion boom, deep shockwave
+ja:
+  title: '宇宙で一番熱いもの TOP5、1位は1000億℃ #Shorts'
+  description: |
+    宇宙で一番熱いもの TOP5。1位は1000億℃に達する超新星爆発。
+    溶岩から太陽の中心、星の最期の大爆発まで30秒で。
+    #Shorts #物理 #雑学
+  hook_caption: 1位は1000億℃の大爆発

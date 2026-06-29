@@ -1,0 +1,60 @@
+id: health-longevity-habits-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 長寿の人がやっている習慣 TOP5
+  subtitle: ""
+  narration: 長寿の人がやっている習慣、トップ5。
+  duration_sec: 2.5
+  stock_query: happy elderly people active outdoors
+outro:
+  ja_main: 1位はよく歩くこと
+  ja_sub: 毎日の積み重ねが体をつくる
+  duration_sec: 2.0
+  sfx_prompt: warm gentle finale chime, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 腹八分目を意識する
+    en_name: Eat until 80% full
+    caption: 食べすぎを避けて適量を保つ
+    narration: 第5位、腹八分目。満腹まで食べず、腹八分目を意識する。食べすぎを控えるのは、長寿地域に共通する一般的な食習慣です。
+    stock_query: small healthy portion meal plate
+    sfx_prompt: soft bowl tap, light kitchen ambient
+  - rank: 4
+    ja_name: 人とつながる
+    en_name: Stay socially connected
+    caption: 家族や友人との交流を大切に
+    narration: 第4位、人とのつながり。家族や友人と会話し、孤立を避ける。良好な人間関係は心の健康を支える習慣として知られています。
+    stock_query: elderly friends laughing talking together
+    sfx_prompt: warm friendly chatter ambient, brief
+  - rank: 3
+    ja_name: 質の良い睡眠をとる
+    en_name: Get quality sleep
+    caption: 毎日6〜8時間を目安に
+    narration: 第3位、質の良い睡眠。毎日およそ6から8時間、規則正しく眠る。睡眠は体と頭を整える基本的な生活習慣です。
+    stock_query: person sleeping peacefully bedroom morning light
+    sfx_prompt: soft calm ambient, gentle breathing
+  - rank: 2
+    ja_name: 野菜中心の食事
+    en_name: Eat plenty of vegetables
+    caption: 緑黄色野菜や豆をたっぷり
+    narration: 第2位、野菜中心の食事。緑黄色野菜や豆、海藻をしっかり食べる。植物性食品の多い食事は、健康的な食生活の土台です。
+    stock_query: fresh colorful vegetable salad bowl
+    sfx_prompt: crisp fresh vegetable chop, light
+  - rank: 1
+    ja_name: 毎日よく歩く
+    en_name: Walk every day
+    caption: こまめに動く習慣が要
+    narration: そして第1位、毎日よく歩くこと。日常的に体を動かし、こまめに歩く。無理のない運動を続けることは、元気に長生きする人に最も共通する習慣です。
+    stock_query: elderly person walking park morning
+    sfx_prompt: light footsteps outdoors, fresh morning ambient
+ja:
+  title: '長寿の人がやっている習慣 TOP5、1位は意外と身近 #Shorts'
+  description: |
+    元気に長生きする人に共通する、一般的な生活習慣 TOP5。
+    腹八分目、人とのつながり、睡眠、野菜中心の食事、そして1位はよく歩くこと。
+    毎日の積み重ねを30秒でチェック。
+    ※一般的な健康情報です。体調に不安がある場合は医師にご相談ください。
+    #Shorts #健康 #長寿
+  hook_caption: 1位は毎日の○○だった

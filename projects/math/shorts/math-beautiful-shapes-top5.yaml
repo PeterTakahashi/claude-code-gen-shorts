@@ -1,0 +1,58 @@
+id: math-beautiful-shapes-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 美しい図形 TOP5
+  subtitle: ""
+  narration: 数学が生んだ、美しすぎる図形トップ5。
+  duration_sec: 2.5
+  stock_query: mathematics chalkboard geometry equations
+outro:
+  ja_main: 1位は黄金比の螺旋
+  ja_sub: 自然界にも現れる比
+  duration_sec: 2.0
+  sfx_prompt: bright finale chime, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: コッホ雪片
+    en_name: Koch Snowflake
+    caption: 周の長さは無限、面積は有限
+    narration: 第5位、コッホ雪片。辺を折り続けて作るフラクタルで、周の長さは無限なのに、面積は有限のまま収まります。
+    stock_query: fractal snowflake animation abstract
+    sfx_prompt: soft marimba note, light
+  - rank: 4
+    ja_name: メビウスの帯
+    en_name: Möbius Strip
+    caption: 表と裏の区別がない一枚の面
+    narration: 第4位、メビウスの帯。帯を一回ひねってつなぐと、表と裏の区別が消え、面も縁もたった一つになります。
+    stock_query: mobius strip loop abstract 3d animation
+    sfx_prompt: warm bell tone, brief
+  - rank: 3
+    ja_name: ペンローズ・タイル
+    en_name: Penrose Tiling
+    caption: 二種類の菱形で永遠に繰り返さない
+    narration: 第3位、ペンローズ・タイル。二種類の菱形で平面を埋め尽くせるのに、模様は決して周期的に繰り返しません。
+    stock_query: geometric tiling pattern abstract animation
+    sfx_prompt: playful pluck sound, quick
+  - rank: 2
+    ja_name: 正多面体
+    en_name: Platonic Solids
+    caption: この世にたった5種類だけ
+    narration: 第2位、正多面体。すべての面と角が等しい立体は、正四面体から正二十面体まで、世界にたった五種類しか存在しません。
+    stock_query: platonic solids polyhedron rotating 3d abstract
+    sfx_prompt: crystalline ping, sharp
+  - rank: 1
+    ja_name: 黄金螺旋
+    en_name: Golden Spiral
+    caption: 1:1.618 自然界に潜む比
+    narration: そして第1位、黄金螺旋。一辺の比が約1.618の長方形から描かれる渦巻きで、巻貝や台風の形にもよく似ています。
+    stock_query: golden ratio spiral nature abstract
+    sfx_prompt: warm finale chord, awe
+ja:
+  title: '美しい図形 TOP5、1位は自然界に潜む黄金螺旋 #Shorts'
+  description: |
+    数学が生んだ美しすぎる図形 TOP5。1位は巻貝や台風にも現れる黄金螺旋。
+    コッホ雪片・メビウスの帯・ペンローズタイル・正多面体まで、図形の神秘を30秒で。
+    #Shorts #数学 #雑学
+  hook_caption: 1位は自然界に潜む螺旋

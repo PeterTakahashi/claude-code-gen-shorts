@@ -1,0 +1,58 @@
+id: math-famous-sequences-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 有名な数列 TOP5
+  subtitle: ""
+  narration: 数学で最も有名な数列、トップ5。
+  duration_sec: 2.5
+  stock_query: mathematics chalkboard equations numbers
+outro:
+  ja_main: 1位はフィボナッチ数列
+  ja_sub: 比は黄金比に近づく
+  duration_sec: 2.0
+  sfx_prompt: bright finale chime, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 三角数
+    en_name: Triangular Numbers
+    caption: 1,3,6,10,15… 点を三角形に並べた数
+    narration: 第5位、三角数。1から順に足した和で、1、3、6、10と続きます。点を三角形に並べた数です。
+    stock_query: triangle dots geometric pattern abstract
+    sfx_prompt: soft marimba note, light
+  - rank: 4
+    ja_name: 完全数
+    en_name: Perfect Numbers
+    caption: 6,28,496… 約数の和が自分自身になる
+    narration: 第4位、完全数。自分以外の約数の和が、自分自身に等しい数です。6は1足す2足す3。次は28です。
+    stock_query: numbers data flowing abstract digital
+    sfx_prompt: warm bell tone, brief
+  - rank: 3
+    ja_name: カタラン数
+    en_name: Catalan Numbers
+    caption: 1,1,2,5,14,42… 数え上げの主役
+    narration: 第3位、カタラン数。1、1、2、5、14、42と続き、組み合わせの数え上げで何度も登場します。
+    stock_query: geometric patterns abstract connections network
+    sfx_prompt: playful pluck sound, quick
+  - rank: 2
+    ja_name: 素数
+    en_name: Prime Numbers
+    caption: 2,3,5,7,11… 1と自分でしか割れない
+    narration: 第2位、素数。1とその数自身でしか割り切れない数です。2、3、5、7と続き、無限に存在します。
+    stock_query: prime numbers mathematics abstract glowing
+    sfx_prompt: crystalline ping, sharp
+  - rank: 1
+    ja_name: フィボナッチ数列
+    en_name: Fibonacci Sequence
+    caption: 1,1,2,3,5,8… 隣の比が黄金比に
+    narration: そして第1位、フィボナッチ数列。前の二つを足して続く数で、隣り合う数の比は黄金比、約1.618に近づきます。
+    stock_query: fibonacci spiral golden ratio nature
+    sfx_prompt: warm finale chord, awe
+ja:
+  title: '有名な数列 TOP5、1位は黄金比につながる #Shorts'
+  description: |
+    数学で最も有名な数列 TOP5。1位は自然界にも現れるフィボナッチ数列。
+    三角数・完全数・カタラン数・素数まで、不思議な数の並びを30秒で。
+    #Shorts #数学 #雑学
+  hook_caption: 1位は自然界にも現れる数列

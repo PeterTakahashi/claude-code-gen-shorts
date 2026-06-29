@@ -1,0 +1,59 @@
+id: love-signs-of-interest-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 隠れた脈ありサイン TOP5
+  subtitle: ""
+  narration: 相手が口に出さなくても本心が漏れ出る、隠れた脈ありサイン・トップ5。
+  duration_sec: 2.5
+  stock_query: happy couple laughing eye contact cafe date
+outro:
+  ja_main: 1位は瞳孔が開く
+  ja_sub: 瞳孔散大の効果
+  duration_sec: 2.0
+  sfx_prompt: warm finale chime, intimate ambient, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 仕草のミラーリング
+    en_name: Mirroring Effect
+    caption: 動きが自然に揃う
+    narration: 第5位、仕草のミラーリング。相手が飲み物を口にすると自分も合わせるなど無意識に動作が揃うのは、好意があるとミラーリングが起きやすいためと言われています。
+    stock_query: two people drinking coffee mirroring gestures conversation
+    sfx_prompt: soft gentle chime
+  - rank: 4
+    ja_name: つま先がこちらを向く
+    en_name: Feet Direction Cue
+    caption: 足先は本音を語る
+    narration: 第4位、つま先がこちらを向く。意識しにくい足先が自分のほうへ向くのは、関心や好意が向いているサインとして読み取れると言われています。
+    stock_query: man woman sitting close feet pointing toward each other
+    sfx_prompt: soft warm chime
+  - rank: 3
+    ja_name: 質問と自己開示が増える
+    en_name: Self-Disclosure
+    caption: 深い話をしたがる
+    narration: 第3位、質問と自己開示が増える。プライベートな話を打ち明け合うほど親密さが高まることが、自己開示の研究で示されています。
+    stock_query: man woman deep personal conversation laughing coffee shop
+    sfx_prompt: bright warm chime
+  - rank: 2
+    ja_name: 単純接触で会いたがる
+    en_name: Mere Exposure Effect
+    caption: 会う回数を増やそうとする
+    narration: 第2位、単純接触で会いたがる。何度も顔を合わせるほど好感が高まる単純接触効果を、相手が無意識に求めてくるサインです。
+    stock_query: couple meeting frequently smiling waving greeting
+    sfx_prompt: confident rising chime
+  - rank: 1
+    ja_name: 瞳孔が開く
+    en_name: Pupil Dilation
+    caption: 興味があると瞳が広がる
+    narration: そして第1位、瞳孔が開く。興味のある相手を見ると瞳孔が広がることが瞳孔散大として知られ、本人にも隠せない最大の脈ありサインです。
+    stock_query: close up woman eyes looking at man attracted gaze
+    sfx_prompt: dramatic warm finale chime
+ja:
+  title: '隠れた脈ありサイン TOP5、1位は瞳孔が開く #Shorts'
+  description: |
+    相手が言葉にしなくても本心が漏れる、隠れた脈ありサイン TOP5。
+    1位は瞳孔が開く、瞳孔散大の効果。
+    心理学で裏づけられた脈ありの見抜き方を30秒で。
+    #Shorts #恋愛心理 #脈ありサイン #心理学 #恋愛
+  hook_caption: 1位は瞳孔が開く

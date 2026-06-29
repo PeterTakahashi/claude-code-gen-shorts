@@ -1,0 +1,69 @@
+id: astro-biggest-moons-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 太陽系で最も大きい衛星 TOP5
+  subtitle: ""
+  narration: 惑星より大きいものも、太陽系で最も大きい衛星、トップ5。
+  duration_sec: 2.5
+  stock_query: moons planets solar system space
+outro:
+  ja_main: 1位はガニメデ
+  ja_sub: 水星より大きい太陽系最大の衛星
+  duration_sec: 2.0
+  sfx_prompt: deep finale chime, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 月
+    en_name: Moon
+    value: 3474
+    value_unit: km
+    caption: 地球唯一の衛星
+    narration: 第5位、月。直径は約3474キロ、私たち地球の唯一の衛星で、潮の満ち引きを生み出しています。
+    stock_query: moon surface craters space
+    sfx_prompt: soft chime
+  - rank: 4
+    ja_name: イオ
+    en_name: Io
+    value: 3643
+    value_unit: km
+    caption: 木星の衛星、太陽系一の火山活動
+    narration: 第4位、イオ。直径は約3643キロ、木星の衛星で、太陽系の中で最も活発な火山活動が続いています。
+    stock_query: volcanic moon surface space
+    sfx_prompt: deep rumble, brief
+  - rank: 3
+    ja_name: カリスト
+    en_name: Callisto
+    value: 4821
+    value_unit: km
+    caption: 木星の衛星、無数のクレーター
+    narration: 第3位、カリスト。直径は約4821キロ、木星の衛星で、表面は太陽系で最も多いクレーターに覆われています。
+    stock_query: cratered icy moon space
+    sfx_prompt: soft chime
+  - rank: 2
+    ja_name: タイタン
+    en_name: Titan
+    value: 5150
+    value_unit: km
+    caption: 土星の衛星、メタンの湖と厚い大気
+    narration: 第2位、タイタン。直径は約5150キロ、土星の衛星で、厚い大気を持ち、地表にはメタンの湖や川が広がっています。
+    stock_query: saturn moon thick atmosphere space
+    sfx_prompt: soft chime
+  - rank: 1
+    ja_name: ガニメデ
+    en_name: Ganymede
+    value: 5268
+    value_unit: km
+    caption: 木星の衛星、太陽系最大で水星より大きい
+    narration: そして第1位、ガニメデ。直径は約5268キロ、木星の衛星で太陽系最大、なんと惑星の水星よりも大きいのです。
+    stock_query: large icy moon jupiter space
+    sfx_prompt: dramatic finale chime
+ja:
+  title: '太陽系で最も大きい衛星 TOP5、1位は水星より大きいガニメデ #Shorts'
+  description: |
+    太陽系で最も大きい衛星をランキング形式で解説。
+    地球の月からタイタン、そして惑星の水星より大きいガニメデまで、直径で比較しました。
+    衛星なのに惑星より大きい、その驚きをどうぞ。
+    #Shorts #宇宙 #衛星 #太陽系 #ランキング
+  hook_caption: 1位は水星より大きいガニメデ

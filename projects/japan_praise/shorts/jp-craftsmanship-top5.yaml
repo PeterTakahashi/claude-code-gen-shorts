@@ -1,0 +1,59 @@
+id: jp-craftsmanship-top5
+composition: remotion-toplist
+voice_speed: 1.4
+title:
+  text: 外国人が惚れる日本の職人技 TOP5
+  subtitle: ""
+  narration: 外国人が惚れ込む、日本の職人技、トップ5。
+  duration_sec: 2.5
+  stock_query: japanese craftsman artisan workshop hands
+outro:
+  ja_main: 1位は寿司職人
+  ja_sub: 一人前まで10年以上
+  duration_sec: 2.0
+  sfx_prompt: deep finale chime, respectful ambient, brief
+scene_change_sfx: short whoosh transition swoosh, quick
+entries:
+  - rank: 5
+    ja_name: 盆栽
+    en_name: Bonsai
+    caption: 数十年かけて自然を一鉢に
+    narration: 第5位、盆栽。小さな鉢の中に大自然を表現する技術で、樹齢数百年を超える作品もあり、海外でも愛好家が急増しています。
+    stock_query: japanese bonsai tree close up
+    sfx_prompt: gentle clip snip, quiet garden ambient
+  - rank: 4
+    ja_name: 和菓子
+    en_name: Wagashi Sweets
+    caption: 四季を映す食べる芸術
+    narration: 第4位、和菓子。桜や紅葉など四季を映した繊細な見た目で、食べるのがもったいないほど美しいと外国人を驚かせます。
+    stock_query: japanese wagashi sweets making
+    sfx_prompt: soft kitchen ambient, delicate handling
+  - rank: 3
+    ja_name: 宮大工の木組み
+    en_name: Temple Carpentry
+    caption: 釘を使わず千年もつ建築
+    narration: 第3位、宮大工の木組み。釘を一本も使わず木材を組み合わせる技術で、千年以上倒れない寺社建築を生み出してきました。
+    stock_query: japanese temple wooden joinery construction
+    sfx_prompt: wood plane shaving, workshop ambient
+  - rank: 2
+    ja_name: 日本刀
+    en_name: Japanese Sword
+    caption: 折り返し鍛錬で生まれる名刀
+    narration: 第2位、日本刀。鋼を何度も折り返して鍛える刀鍛冶の技は、世界一美しく切れる刃物として海外の刀匠も憧れます。
+    stock_query: japanese sword forging blacksmith fire
+    sfx_prompt: hammer on hot steel, forge fire ambient
+  - rank: 1
+    ja_name: 寿司職人
+    en_name: Sushi Master
+    caption: 一人前まで10年以上の修業
+    narration: そして第1位、寿司職人。シャリの握りからネタの目利きまで、一人前になるのに10年以上かかる修業の世界に、外国人は心から敬意を抱きます。
+    stock_query: japanese sushi chef hands preparing
+    sfx_prompt: gentle finale chime, knife slice ambient
+ja:
+  title: '外国人が惚れる日本の職人技 TOP5、1位は寿司職人 #Shorts'
+  description: |
+    外国人が惚れ込む日本の職人技 TOP5。
+    1位は一人前まで10年以上かかる寿司職人の世界。
+    日本刀、宮大工、和菓子、盆栽まで、世界が憧れる匠の技を30秒で。
+    #Shorts #日本 #海外の反応 #職人 #日本礼賛
+  hook_caption: 1位は修業10年以上、寿司職人の技
